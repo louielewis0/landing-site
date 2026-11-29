@@ -143,6 +143,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Bloomfield Hills School District questions",
   related: [
+    { href: "/bloomfield-hills-vs-bloomfield-township", label: "Bloomfield Hills vs. Bloomfield Township" },
     { href: "/bloomfield-hills-real-estate-agent", label: "Bloomfield Hills real estate guide" },
     { href: "/best-real-estate-agent-bloomfield-hills", label: "Meet Bloomfield Hills' top broker" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },

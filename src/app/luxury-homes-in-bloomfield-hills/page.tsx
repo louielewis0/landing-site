@@ -91,7 +91,7 @@ const data: GuidePageData = {
           <p>
             At the top of this market, <strong>off-market transactions are common.</strong> Many $2M+ estates change hands
             privately, and the most coveted lakefront properties &ldquo;rarely come to market&rdquo; at all — they move
-            through curated buyer networks and whisper listings. Sellers value discretion; buyers value access.
+            through curated buyer networks and whisper listings (here is <a href="/off-market-luxury-homes-metro-detroit" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>how off-market sales work</a>{" "}under 2026 MLS rules). Sellers value discretion; buyers value access.
             For where Metro Detroit&rsquo;s high-end wealth is growing fastest, see this breakdown in{" "}
             <a href="https://themiledetroit.com/articles/where-metro-detroit-wealthy-gaining-most" target="_blank" rel="noopener noreferrer" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>The Mile Detroit</a>.
           </p>
@@ -140,6 +140,9 @@ const data: GuidePageData = {
   ],
   faqHeading: "Bloomfield Hills luxury home questions",
   related: [
+    { href: "/off-market-luxury-homes-metro-detroit", label: "Off-market luxury homes" },
+    { href: "/bloomfield-hills-vs-bloomfield-township", label: "Bloomfield Hills vs. Bloomfield Township" },
+    { href: "/homes-near-cranbrook", label: "Homes near Cranbrook" },
     { href: "/best-real-estate-agent-bloomfield-hills", label: "Meet Bloomfield Hills' luxury broker" },
     { href: "/bloomfield-hills-real-estate-agent", label: "Bloomfield Hills real estate guide" },
     { href: "/homes-in-the-bloomfield-hills-school-district", label: "Homes in the Bloomfield Hills School District" },

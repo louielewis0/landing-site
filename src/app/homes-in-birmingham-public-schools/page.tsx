@@ -137,6 +137,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Birmingham Public Schools questions",
   related: [
+    { href: "/bloomfield-village", label: "Bloomfield Village" },
     { href: "/birmingham-real-estate-agent", label: "Birmingham real estate guide" },
     { href: "/luxury-homes-in-birmingham", label: "Luxury homes in Birmingham" },
     { href: "/homes-in-the-bloomfield-hills-school-district", label: "Bloomfield Hills School District (vs Birmingham)" },

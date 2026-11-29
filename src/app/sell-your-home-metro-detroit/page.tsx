@@ -233,6 +233,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/downsizing-in-birmingham-bloomfield", label: "Downsizing in Birmingham & Bloomfield" },
     { href: "/home-value", label: "What's my home worth? (free valuation)" },
     { href: "/what-is-my-home-worth-farmington-hills", label: "Farmington Hills home values" },
     { href: "/water-damage-sell-or-restore", label: "Damage to disclose? Restore or sell as-is" },

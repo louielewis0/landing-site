@@ -127,6 +127,8 @@ const data: GuidePageData = {
   ],
   faqHeading: "Oakland County luxury neighborhood questions",
   related: [
+    { href: "/golf-course-homes-oakland-county", label: "Golf course homes in Oakland County" },
+    { href: "/off-market-luxury-homes-metro-detroit", label: "Off-market luxury homes" },
     { href: "/gated-communities-oakland-county", label: "Gated communities in Oakland County" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },
     { href: "/luxury-homes-in-birmingham", label: "Luxury homes in Birmingham" },

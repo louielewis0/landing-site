@@ -311,6 +311,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/downsizing-in-birmingham-bloomfield", label: "Downsizing in Birmingham & Bloomfield" },
     { href: "/luxury-homes-in-birmingham", label: "Luxury homes in Birmingham" },
     { href: "/best-neighborhoods-in-birmingham", label: "Best neighborhoods in Birmingham" },
     { href: "/what-is-my-home-worth-birmingham", label: "What's my Birmingham home worth?" },

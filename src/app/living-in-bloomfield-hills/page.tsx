@@ -130,6 +130,8 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/homes-near-cranbrook", label: "Homes near Cranbrook" },
+    { href: "/bloomfield-village", label: "Bloomfield Village" },
     { href: "/bloomfield-hills-real-estate-agent", label: "Bloomfield Hills real estate & neighborhoods" },
     { href: "/what-is-my-home-worth-bloomfield-hills", label: "What's my Bloomfield Hills home worth?" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },

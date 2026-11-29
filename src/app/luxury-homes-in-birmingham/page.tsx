@@ -131,6 +131,8 @@ const data: GuidePageData = {
   ],
   faqHeading: "Birmingham luxury home questions",
   related: [
+    { href: "/off-market-luxury-homes-metro-detroit", label: "Off-market luxury homes" },
+    { href: "/bloomfield-village", label: "Bloomfield Village" },
     { href: "/best-real-estate-agent-birmingham", label: "Meet Birmingham's luxury broker" },
     { href: "/birmingham-real-estate-agent", label: "Birmingham real estate guide" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },
