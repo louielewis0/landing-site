@@ -136,6 +136,7 @@ const data: GuidePageData = {
   related: [
     { href: "/home-value", label: "Get your home's value (free)" },
     { href: "/selling-an-inherited-house-michigan", label: "Selling an inherited house in Michigan" },
+    { href: "/sell-rental-property-michigan", label: "Selling a rental property in Michigan" },
     { href: "/water-damage-sell-or-restore", label: "Damaged home: sell as-is or restore?" },
     { href: "/cost-of-selling-a-house-in-michigan", label: "Cost of selling a house in Michigan" },
     { href: "/sell-your-home-metro-detroit", label: "Sell your home for more" },

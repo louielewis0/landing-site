@@ -134,6 +134,7 @@ const data: GuidePageData = {
     { href: "/rental-property-roi-calculator", label: "Rental property ROI calculator" },
     { href: "/michigan-property-taxes-explained", label: "Michigan property taxes (uncapping)" },
     { href: "/1031-exchange-michigan", label: "1031 exchange in Michigan" },
+    { href: "/sell-rental-property-michigan", label: "Selling a rental property in Michigan" },
     { href: "/metro-detroit-housing-market-update", label: "Metro Detroit market update" },
     { href: "/contact", label: "Talk to an investment specialist" },
   ],

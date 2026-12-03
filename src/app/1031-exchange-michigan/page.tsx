@@ -165,6 +165,7 @@ const data: GuidePageData = {
   ],
   related: [
     { href: "/1031-exchange-calculator", label: "1031 exchange calculator" },
+    { href: "/sell-rental-property-michigan", label: "Selling a rental property in Michigan" },
     { href: "/rental-property-roi-calculator", label: "Rental property ROI calculator" },
     { href: "/sell-or-rent-calculator", label: "Sell or rent calculator" },
     { href: "/cost-of-selling-a-house-in-michigan", label: "Cost of selling a house in Michigan" },

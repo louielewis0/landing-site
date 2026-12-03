@@ -157,6 +157,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Orchard Lake luxury home questions",
   related: [
+    { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
     { href: "/luxury-homes-in-west-bloomfield", label: "Luxury homes in West Bloomfield" },
     { href: "/luxury-homes-cass-lake", label: "Cass Lake waterfront homes" },
     { href: "/luxury-homes-pine-lake", label: "Pine Lake private country-club homes" },

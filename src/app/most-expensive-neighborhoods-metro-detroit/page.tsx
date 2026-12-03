@@ -162,6 +162,8 @@ const data: GuidePageData = {
     durationISO: "PT1M1S",
   },
   related: [
+    { href: "/luxury-homes-grosse-pointe-shores", label: "Luxury homes in Grosse Pointe Shores" },
+    { href: "/palmer-woods-homes-for-sale", label: "Palmer Woods homes, Detroit" },
     { href: "/richest-neighborhoods-in-detroit", label: "Richest neighborhoods in Detroit (city)" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },
     { href: "/luxury-homes-in-birmingham", label: "Luxury homes in Birmingham" },

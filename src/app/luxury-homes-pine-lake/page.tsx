@@ -121,6 +121,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/wing-lake-homes-bloomfield", label: "Wing Lake homes, Bloomfield" },
     { href: "/luxury-homes-cass-lake", label: "Luxury homes on Cass Lake" },
     { href: "/luxury-homes-in-orchard-lake", label: "Luxury homes in Orchard Lake" },
     { href: "/west-bloomfield-lakefront-homes", label: "West Bloomfield lakefront homes" },

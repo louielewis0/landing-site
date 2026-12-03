@@ -214,6 +214,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/wing-lake-homes-bloomfield", label: "Wing Lake homes, Bloomfield" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },
     { href: "/bloomfield-hills-vs-bloomfield-township", label: "Bloomfield Hills vs. Bloomfield Township" },
     { href: "/quarton-lake-estates-birmingham", label: "Quarton Lake Estates" },

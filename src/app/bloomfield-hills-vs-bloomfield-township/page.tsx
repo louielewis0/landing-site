@@ -210,6 +210,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/wing-lake-homes-bloomfield", label: "Wing Lake homes, Bloomfield" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },
     { href: "/bloomfield-village", label: "Bloomfield Village" },
     { href: "/homes-near-cranbrook", label: "Homes near Cranbrook" },

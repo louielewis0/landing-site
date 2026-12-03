@@ -62,6 +62,13 @@ export default function Page() {
                 long), and what you&rsquo;d earn investing your sale proceeds elsewhere. Those can tip the decision, which is
                 why the honest next step is a personalized analysis. Use this to get in the right ballpark first.
               </p>
+              <p>
+                Already decided to sell a home that&rsquo;s rented out? Read{" "}
+                <a href="/sell-rental-property-michigan" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+                  how to sell a rental property in Michigan
+                </a>{" "}
+                for the tenant, security-deposit and depreciation-recapture rules.
+              </p>
             </>
           ),
         },

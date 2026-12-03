@@ -162,6 +162,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },
     { href: "/home-value", label: "What's my home worth? (free valuation)" },
     { href: "/what-is-my-home-worth-rochester-hills", label: "What's my Rochester Hills home worth?" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },

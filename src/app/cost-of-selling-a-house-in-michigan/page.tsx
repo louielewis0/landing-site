@@ -155,6 +155,7 @@ const data: GuidePageData = {
   ],
   related: [
     { href: "/home-sale-proceeds-calculator", label: "Net proceeds calculator (sellers)" },
+    { href: "/sell-rental-property-michigan", label: "Selling a rental property in Michigan" },
     { href: "/michigan-closing-costs", label: "Michigan closing costs, explained" },
     { href: "/who-pays-realtor-commission-michigan", label: "Who pays the realtor commission?" },
     { href: "/sell-your-home-metro-detroit", label: "Sell your home for more" },

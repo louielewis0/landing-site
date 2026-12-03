@@ -188,9 +188,12 @@ const data: GuidePageData = {
         <>
           <ul style={list}>
             <li>
-              <strong>Historic district rules.</strong>{" "}Palmer Woods, Sherwood Forest, Indian Village, and Boston-Edison
-              are locally designated historic districts, so exterior changes such as windows, roofs, and additions
-              generally need approval from the Detroit Historic District Commission.
+              <strong>Historic district rules.</strong>{" "}Some Detroit neighborhoods, including Indian Village and Boston-Edison, are
+              locally designated historic districts, so exterior changes such as windows, roofs, and additions generally
+              need approval from the Detroit Historic District Commission. Palmer Woods is listed on the National Register
+              but, as of 2025, its association was still weighing local designation. Check the status of any address
+              before you buy; see our{" "}
+              <a href="/palmer-woods-homes-for-sale" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Palmer Woods guide</a>.
             </li>
             <li>
               <strong>Inspect like it&rsquo;s a century old, because it is.</strong>{" "}Budget for specialists to check
@@ -255,7 +258,7 @@ const data: GuidePageData = {
     {
       question: "Do historic district rules apply to these Detroit neighborhoods?",
       answer:
-        "Yes. Palmer Woods, Sherwood Forest, Indian Village, and Boston-Edison are locally designated historic districts, so exterior work such as windows, roofing, and additions generally requires approval from the Detroit Historic District Commission. Ask about past approvals and any open violations before you buy.",
+        "Some do. Indian Village and Boston-Edison are locally designated historic districts, so exterior work such as windows, roofing, and additions generally requires approval from the Detroit Historic District Commission. Palmer Woods is on the National Register of Historic Places, but as of 2025 its association was still considering local designation, so check the current status of any address. Ask about past approvals and any open violations before you buy.",
     },
   ],
   related: [

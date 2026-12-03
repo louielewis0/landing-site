@@ -118,6 +118,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "West Bloomfield lakefront questions",
   related: [
+    { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakes: lakefront buyer's guide" },
     { href: "/luxury-homes-cass-lake", label: "Cass Lake waterfront homes" },
     { href: "/luxury-homes-pine-lake", label: "Pine Lake private country-club homes" },

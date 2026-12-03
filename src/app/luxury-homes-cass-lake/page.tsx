@@ -124,6 +124,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
     { href: "/luxury-homes-in-orchard-lake", label: "Luxury homes in Orchard Lake" },
     { href: "/west-bloomfield-lakefront-homes", label: "West Bloomfield lakefront homes" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakefront market" },

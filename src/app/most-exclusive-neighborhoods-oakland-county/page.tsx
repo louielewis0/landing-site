@@ -127,6 +127,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Oakland County luxury neighborhood questions",
   related: [
+    { href: "/palmer-woods-homes-for-sale", label: "Palmer Woods homes, Detroit" },
     { href: "/golf-course-homes-oakland-county", label: "Golf course homes in Oakland County" },
     { href: "/off-market-luxury-homes-metro-detroit", label: "Off-market luxury homes" },
     { href: "/gated-communities-oakland-county", label: "Gated communities in Oakland County" },

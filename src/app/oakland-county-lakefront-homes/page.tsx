@@ -154,6 +154,9 @@ const data: GuidePageData = {
     durationISO: "PT58S",
   },
   related: [
+    { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
+    { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },
+    { href: "/wing-lake-homes-bloomfield", label: "Wing Lake homes, Bloomfield" },
     { href: "/west-bloomfield-lakefront-homes", label: "West Bloomfield lakefront homes" },
     { href: "/luxury-homes-in-orchard-lake", label: "Luxury homes in Orchard Lake" },
     { href: "/luxury-homes-cass-lake", label: "Cass Lake waterfront homes" },

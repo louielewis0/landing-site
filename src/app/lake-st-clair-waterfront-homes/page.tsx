@@ -125,6 +125,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/luxury-homes-grosse-pointe-shores", label: "Luxury homes in Grosse Pointe Shores" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in Grosse Pointe" },
     { href: "/metro-detroit-lake-living-guide", label: "Metro Detroit lake-living guide" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakefront market" },

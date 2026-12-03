@@ -114,6 +114,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakefront market" },
     { href: "/gated-communities-michigan", label: "Gated communities in Michigan" },
     { href: "/most-exclusive-neighborhoods-oakland-county", label: "Most exclusive neighborhoods in Oakland County" },

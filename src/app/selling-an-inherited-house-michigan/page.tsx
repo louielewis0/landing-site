@@ -149,6 +149,7 @@ const data: GuidePageData = {
   related: [
     { href: "/selling-a-house-during-divorce-michigan", label: "Selling a house during a divorce in Michigan" },
     { href: "/home-sale-proceeds-calculator", label: "Net proceeds calculator (sellers)" },
+    { href: "/sell-rental-property-michigan", label: "Selling a rental property in Michigan" },
     { href: "/sell-your-home-metro-detroit", label: "Sell your home for more" },
     { href: "/michigan-property-taxes-explained", label: "Michigan property taxes explained" },
     { href: "/home-value", label: "What's my home worth? (free valuation)" },
