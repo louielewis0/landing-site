@@ -25,6 +25,14 @@ export default function Page() {
         </>
       }
       h1Text="Michigan Property Tax Uncapping Calculator (2026)"
+      video={{
+        youtubeId: "5AzdH62VgsE",
+        title: "Michigan's Hidden Property Tax Trap (2026): Why the Seller's Tax Bill Isn't Yours",
+        description:
+          "The year after you buy a Michigan home, taxable value uncaps to 50% of market value. On a $1.25M Bloomfield Hills home that's about $22,499 a year as a primary residence and about $8,362 more as a second home.",
+        uploadDate: "2026-12-01",
+        durationISO: "PT33S",
+      }}
       sub="In Michigan, the seller's tax bill is not your tax bill. The year after a sale, the home's taxable value uncaps to half its market value, and on a luxury purchase that can add thousands a year. Enter the price to see your real number before you write an offer."
       bullets={["Official 2026 inflation cap (2.7%)", "Primary vs. second-home millage", "Instant, no email required"]}
       appDescription="A free calculator that estimates a Michigan home buyer's property taxes after uncapping, using the State Equalized Value (50% of market value), local millage, and the Principal Residence Exemption."

@@ -44,6 +44,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-11-28",
   publishedLabel: "November 28, 2026",
+  video: {
+    youtubeId: "Cw_E9uAj82o",
+    title: "Detroit's Richest Neighborhoods (2026): Palmer Woods, Boston-Edison & More",
+    description:
+      "Detroit's richest neighborhoods ranked by U.S. Census income data, led by Palmer Woods, with Sherwood Forest, Indian Village and Boston-Edison.",
+    uploadDate: "2026-11-29",
+    durationISO: "PT33S",
+  },
   sections: [
     {
       heading: "The short answer",

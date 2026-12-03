@@ -24,9 +24,8 @@ export default function Page() {
       }
       h1Text="Home Affordability Calculator (Metro Detroit)"
       video={{
-        src: "/videos/income-to-buy.mp4",
-        poster: "/videos/income-to-buy.png",
-        title: "How Much You Need to Make to Buy a Home in Metro Detroit (2026)",
+        youtubeId: "R0uuX06X_bM",
+        title: "The Salary You Need to Buy a Home in Metro Detroit (2026)",
         description:
           "The income you need to buy a home in Metro Detroit in 2026 by price tier — $250K home ~$73K/yr, $400K ~$115K, $500K ~$142K, $750K ~$211K (20% down, ~6.9% rate, ~28% of income).",
         uploadDate: "2026-11-14",

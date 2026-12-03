@@ -143,9 +143,8 @@ const data: GuidePageData = {
   ],
   faqHeading: "Michigan closing costs — common questions",
   video: {
-    src: "/videos/closing-costs.mp4",
-    poster: "/videos/closing-costs.png",
-    title: "Michigan Closing Costs, Explained (2026): Who Pays What",
+    youtubeId: "09UaTH0re18",
+    title: "What Are Closing Costs in Michigan? Who Pays What (2026)",
     description:
       "What closing costs really run in Michigan and who customarily pays — the 0.86% transfer tax ($8.60 per $1,000), ~4% seller totals, 2–5% buyer totals, and a transfer-tax refund tip for sellers.",
     uploadDate: "2026-11-12",

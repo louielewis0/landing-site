@@ -146,11 +146,10 @@ export default function BestSuburbsGuidePage() {
         </section>
 
         <VideoEmbed
-          src="/videos/best-suburbs.mp4"
-          poster="/videos/best-suburbs.png"
-          title="The 7 Best Metro Detroit Suburbs to Live In (2026), Ranked"
+          youtubeId="6NQJ6a5-6sg"
+          title="Best Suburbs in Metro Detroit (2026 Rankings)"
           description="A ranked guide to Metro Detroit's best suburbs for 2026 — Troy, Rochester Hills, Birmingham, Sterling Heights, West Bloomfield, Bloomfield Hills and Warren — with typical home values and growth."
-          uploadDate="2026-11-11"
+          uploadDate="2026-11-07"
           durationISO="PT58S"
         />
 

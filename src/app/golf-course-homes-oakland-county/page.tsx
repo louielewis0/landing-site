@@ -29,6 +29,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-11-29",
   publishedLabel: "November 29, 2026",
+  video: {
+    youtubeId: "IAWqJjMnEMw",
+    title: "Golf Course Homes in Oakland County, MI (2026): Live on a Championship Course",
+    description:
+      "Golf course homes in Oakland County, Michigan: Oakland Hills Country Club, championship-course communities, and what buyers should know before buying on a fairway.",
+    uploadDate: "2026-11-30",
+    durationISO: "PT33S",
+  },
   sections: [
     {
       heading: "The short answer",

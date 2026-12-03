@@ -29,6 +29,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-10-14",
   publishedLabel: "October 14, 2026",
+  video: {
+    youtubeId: "ODrkamS5skc",
+    title: "Birmingham MI Luxury Condos (2026): What a Downtown Condo Really Costs",
+    description:
+      "What a downtown Birmingham, Michigan luxury condo really costs in 2026: listing counts, median price and price per square foot, and the buildings buyers ask about.",
+    uploadDate: "2026-11-28",
+    durationISO: "PT33S",
+  },
   sections: [
     {
       heading: "The Birmingham condo market at a glance (November 2026)",

@@ -24,9 +24,8 @@ export default function Page() {
       }
       h1Text="Michigan MSHDA Down Payment Assistance Eligibility Checker"
       video={{
-        src: "/videos/down-payment.mp4",
-        poster: "/videos/down-payment.png",
-        title: "$10,000 Toward Your Down Payment (Michigan First-Time Buyers)",
+        youtubeId: "PsJYIqm-LU0",
+        title: "$10,000 Toward Your Down Payment (Michigan 2026): Do You Qualify?",
         description:
           "Michigan first-time buyers can get up to $10,000 toward a down payment through MSHDA's MI 10K DPA — a 0% loan. Here are the four requirements and how to check if you qualify.",
         uploadDate: "2026-11-11",

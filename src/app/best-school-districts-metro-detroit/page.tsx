@@ -147,12 +147,11 @@ export default function SchoolDistrictsGuidePage() {
         </section>
 
         <VideoEmbed
-          src="/videos/school-districts.mp4"
-          poster="/videos/school-districts.png"
+          youtubeId="jSdJChx-0g4"
           title="Best School Districts in Metro Detroit (2026 Rankings)"
           description="The top-ranked Metro Detroit school districts for 2026 (Niche) — Troy, Rochester, Bloomfield Hills, Birmingham and more — and what they mean if you're buying a home."
-          uploadDate="2026-11-11"
-          durationISO="PT1M14S"
+          uploadDate="2026-11-06"
+          durationISO="PT1M15S"
         />
 
         {/* ── Ranked table ── */}

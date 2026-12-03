@@ -29,6 +29,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-10-08",
   publishedLabel: "October 8, 2026",
+  video: {
+    youtubeId: "LFyQ7gqrmFU",
+    title: "What's My Home Worth in Metro Detroit? How to Price It in 2026",
+    description:
+      "How to price a home in Metro Detroit in 2026: comparable sales, condition, and the mistakes that leave money on the table.",
+    uploadDate: "2026-11-06",
+    durationISO: "PT1M30S",
+  },
   sections: [
     {
       heading: "Start with the one number that matters: what your home is worth today",

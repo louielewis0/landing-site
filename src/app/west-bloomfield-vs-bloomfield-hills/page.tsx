@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { plugFaq } from "@/lib/config";
 import SiteShell from "@/components/site/SiteShell";
+import VideoEmbed from "@/components/site/VideoEmbed";
 import { company } from "@/lib/config";
 import { citations, rankedCities } from "@/lib/best-suburbs-guide";
 import { ArrowRight, ChevronRight, CalendarDays, Landmark, Scale, Phone, MapPin } from "lucide-react";
@@ -134,6 +135,14 @@ export default function WestBloomfieldVsBloomfieldHillsPage() {
             </div>
           </div>
         </section>
+
+        <VideoEmbed
+          youtubeId="hkycNn-wRis"
+          title="West Bloomfield vs Bloomfield Hills (2026): They're NOT the Same Place"
+          description="West Bloomfield vs Bloomfield Hills, Michigan: home values, school districts, and why the two are so often confused. Sourced 2026 data."
+          uploadDate="2026-11-27"
+          durationISO="PT33S"
+        />
 
         <section className="bg-cream-2" style={{ padding: "70px 0" }}>
           <div className="container" style={{ maxWidth: 860 }}>

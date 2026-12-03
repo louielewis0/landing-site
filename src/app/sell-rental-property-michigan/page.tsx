@@ -90,6 +90,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-12-03",
   publishedLabel: "December 3, 2026",
+  video: {
+    youtubeId: "yaqUTd7rgZg",
+    title: "Selling a Rental Property in Michigan (2026): Tenants, Taxes & the Cash Offer Trap",
+    description:
+      "Before you take a cash offer on a Michigan rental: depreciation recapture at up to 25%, Michigan's 4.25% income tax, what happens to the lease and security deposit, and why two months of vacancy usually costs less than a cash discount.",
+    uploadDate: "2026-12-03",
+    durationISO: "PT33S",
+  },
   sections: [
     {
       heading: "The short answer",

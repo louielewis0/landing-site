@@ -1,10 +1,16 @@
 const BASE = "https://marketcenterrealty.com";
 
 export type VideoEmbedData = {
-  /** Public path to the self-hosted mp4, e.g. "/videos/most-expensive.mp4" */
-  src: string;
-  /** Public path to the poster/thumbnail image, e.g. "/videos/most-expensive.png" */
-  poster: string;
+  /**
+   * YouTube video ID (e.g. "hkycNn-wRis"). When set, the page embeds the YouTube
+   * video and the VideoObject schema points at it, so the views and the Google
+   * video result accrue to the channel. Takes precedence over src/poster.
+   */
+  youtubeId?: string;
+  /** Public path to the self-hosted mp4, e.g. "/videos/most-expensive.mp4" (used when no youtubeId) */
+  src?: string;
+  /** Public path to the poster/thumbnail image, e.g. "/videos/most-expensive.png" (used when no youtubeId) */
+  poster?: string;
   title: string;
   description: string;
   uploadDate: string; // ISO date, e.g. "2026-11-11" (normalized to a full datetime w/ timezone below)
@@ -20,22 +26,40 @@ function normalizeUploadDate(value: string): string {
   return /^\d{4}-\d{2}-\d{2}$/.test(value) ? `${value}T12:00:00-05:00` : value;
 }
 
+const frame = {
+  width: "100%",
+  aspectRatio: "16 / 9",
+  borderRadius: 16,
+  border: "1px solid var(--line)",
+  background: "#000",
+  display: "block",
+} as const;
+
 /**
- * Renders a self-hosted video player plus VideoObject structured data, turning
- * the host page into a proper "watch page" Google can index — so the page can
- * win a video thumbnail in search results (and the video is crawlable without
- * depending on YouTube).
+ * Renders a video player plus VideoObject structured data, turning the host page
+ * into a proper "watch page" Google can index, so the page can win a video
+ * thumbnail in search results. With a youtubeId it embeds the channel's YouTube
+ * video (embedUrl schema); otherwise it plays the self-hosted mp4 (contentUrl).
  */
-export default function VideoEmbed({ src, poster, title, description, uploadDate, durationISO }: VideoEmbedData) {
+export default function VideoEmbed({ youtubeId, src, poster, title, description, uploadDate, durationISO }: VideoEmbedData) {
+  const media = youtubeId
+    ? {
+        thumbnailUrl: [
+          `https://i.ytimg.com/vi/${youtubeId}/maxresdefault.jpg`,
+          `https://i.ytimg.com/vi/${youtubeId}/hqdefault.jpg`,
+        ],
+        embedUrl: `https://www.youtube.com/embed/${youtubeId}`,
+        url: `https://www.youtube.com/watch?v=${youtubeId}`,
+      }
+    : { thumbnailUrl: [`${BASE}${poster}`], contentUrl: `${BASE}${src}` };
   const schema = {
     "@context": "https://schema.org",
     "@type": "VideoObject",
     name: title,
     description,
-    thumbnailUrl: [`${BASE}${poster}`],
+    ...media,
     uploadDate: normalizeUploadDate(uploadDate),
     duration: durationISO,
-    contentUrl: `${BASE}${src}`,
     publisher: {
       "@type": "Organization",
       name: "Real Estate Market Center",
@@ -46,22 +70,21 @@ export default function VideoEmbed({ src, poster, title, description, uploadDate
     <section className="bg-cream" style={{ padding: "6px 0 44px" }}>
       <div className="container" style={{ maxWidth: 860 }}>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
-        <video
-          controls
-          preload="none"
-          poster={poster}
-          aria-label={title}
-          style={{
-            width: "100%",
-            aspectRatio: "16 / 9",
-            borderRadius: 16,
-            border: "1px solid var(--line)",
-            background: "#000",
-            display: "block",
-          }}
-        >
-          <source src={src} type="video/mp4" />
-        </video>
+        {youtubeId ? (
+          <iframe
+            src={`https://www.youtube.com/embed/${youtubeId}?rel=0`}
+            title={title}
+            loading="lazy"
+            allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerPolicy="strict-origin-when-cross-origin"
+            allowFullScreen
+            style={{ ...frame, borderWidth: 1, borderStyle: "solid", borderColor: "var(--line)" }}
+          />
+        ) : (
+          <video controls preload="none" poster={poster} aria-label={title} style={frame}>
+            <source src={src} type="video/mp4" />
+          </video>
+        )}
       </div>
     </section>
   );

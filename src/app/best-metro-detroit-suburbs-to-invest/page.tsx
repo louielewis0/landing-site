@@ -100,13 +100,12 @@ const data: GuidePageData = {
   ],
   faqHeading: "Investing in Metro Detroit — common questions",
   video: {
-    src: "/videos/invest-metro-detroit.mp4",
-    poster: "/videos/invest-metro-detroit.png",
-    title: "Best Metro Detroit Suburbs to Invest In (2026) — Ranked",
+    youtubeId: "za7EJpR8Zzg",
+    title: "Best Metro Detroit Suburbs to Invest In (2026), Ranked",
     description:
       "Where to invest in Metro Detroit real estate in 2026: Macomb Township (growth), Pontiac (the region's only cash-flow market), Orion Township (GM's $4B plant), and Auburn Hills (student rentals) — plus the property-tax uncapping trap.",
-    uploadDate: "2026-11-23",
-    durationISO: "PT27S",
+    uploadDate: "2026-11-24",
+    durationISO: "PT28S",
   },
   faqs: [
     {

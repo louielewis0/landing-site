@@ -14,6 +14,14 @@ const data: GuidePageData = {
   sub: "Guard-gated estates, private lakes, and controlled-entry enclaves — a verified guide to the real gated communities of Oakland County, from Turtle Lake to Bellagio, with prices and features (and an honest note on which 'gated' listings aren't).",
   publishedISO: "2026-10-05",
   publishedLabel: "October 5, 2026",
+  video: {
+    youtubeId: "fRh9e9s_C0A",
+    title: "Gated Communities in Oakland County, Michigan (2026): The Verified List",
+    description:
+      "The verified list of guard-gated and gated communities in Oakland County, Michigan, including Turtle Lake and Bellagio, and why not every listing labeled gated actually is.",
+    uploadDate: "2026-12-02",
+    durationISO: "PT33S",
+  },
   bullets: ["Verified gate status only", "Guard-gated to controlled entry", "Prices & features"],
   sections: [
     {
