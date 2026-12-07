@@ -109,11 +109,11 @@ export default function RochesterHillsVsBirminghamPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 The surprise up front: <strong>Rochester Hills&rsquo; schools rank higher than
-                Birmingham&rsquo;s</strong> (Rochester #5 vs Birmingham #9, Niche 2026) while costing about
+                Birmingham&rsquo;s</strong>{" "}(Rochester #5 vs Birmingham #9, Niche 2026) while costing about
                 $277,000 less ($480,334 vs $757,616, Zillow June 2026). So Birmingham&rsquo;s premium
                 isn&rsquo;t about schools — it&rsquo;s about the walkable downtown, which is genuinely rare in
-                Michigan. <strong>Choose Rochester Hills</strong> for a top-five district, family space, and
-                trails at a reachable price. <strong>Choose Birmingham</strong> if living on foot in a premier
+                Michigan. <strong>Choose Rochester Hills</strong>{" "}for a top-five district, family space, and
+                trails at a reachable price. <strong>Choose Birmingham</strong>{" "}if living on foot in a premier
                 downtown is the thing you&rsquo;re buying. Everything below is sourced.
               </p>
             </div>

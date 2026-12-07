@@ -36,13 +36,13 @@ export default function Testimonials() {
               <div className="stars">★★★★★</div>
               <p className="testi-quote">&ldquo;{t.quote}&rdquo;</p>
               <div className="testi-who">
-                <b>{t.name}</b> · {t.role}
+                <b>{t.name}</b>{" "}· {t.role}
               </div>
             </div>
           ))}
         </div>
         <div className="areas-more reveal">
-          <a href="/home-value">Request your valuation →</a> or call{" "}
+          <a href="/home-value">Request your valuation →</a>{" "}or call{" "}
           <a href={`tel:${company.phoneTel}`} style={{ fontWeight: 600 }}>
             {company.phone}
           </a>

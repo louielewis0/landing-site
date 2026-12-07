@@ -22,12 +22,12 @@ const data: GuidePageData = {
         <>
           <p>
             Avondale is a compact district headquartered in Auburn Hills that serves <strong>portions of Auburn Hills,
-            Rochester Hills, Troy, and Bloomfield Township</strong> — not any one city in full. And this is where buyers
+            Rochester Hills, Troy, and Bloomfield Township</strong>{" "}— not any one city in full. And this is where buyers
             lose money and get surprised:
           </p>
           <p>
-            <strong>A &ldquo;Rochester Hills&rdquo; address does not guarantee Rochester Community Schools.</strong>
-            Rochester Hills is split between two districts — Rochester Community Schools serves <em>most</em> of it, but the
+            <strong>A &ldquo;Rochester Hills&rdquo; address does not guarantee Rochester Community Schools.</strong>{" "}
+            Rochester Hills is split between two districts — Rochester Community Schools serves <em>most</em>{" "}of it, but the
             southern and southwestern portion (notably the 48309 ZIP around W. Auburn and S. Adams roads) feeds{" "}
             <strong>Avondale</strong>. Parts of Troy, Bloomfield Township, and Auburn Hills are Avondale too. Families
             paying a premium expecting Rochester schools sometimes discover at closing that the home is Avondale — a
@@ -42,14 +42,14 @@ const data: GuidePageData = {
         <>
           <p>
             We'll be straight with you, because that's the point of this page. Avondale is a <strong>solid, diverse,
-            mid-tier district</strong> of about 3,870 students — not an elite one, and a clear step below neighboring
+            mid-tier district</strong>{" "}of about 3,870 students — not an elite one, and a clear step below neighboring
             Rochester Community Schools and Bloomfield Hills Schools in test scores and rankings. That's not a knock; it's
             the honest picture buyers need before they assume one district when they're actually buying into another.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Avondale High School</strong> (Auburn Hills) — GreatSchools ~6/10; graduation rate ~88% (above the state average), though math/reading proficiency sits below state norms.</li>
-            <li><strong>Avondale GATE Magnet</strong> (Gifted &amp; Talented, grades 2–8) — a standout, rated 10/10 on GreatSchools; the district's academic jewel.</li>
-            <li><strong>Avondale Middle School</strong> (~5/10) and elementaries — Woodland and Deerfield (~7/10), R. Grant Graham (~5/10), Auburn (~4/10). Ratings shift year to year.</li>
+            <li><strong>Avondale High School</strong>{" "}(Auburn Hills) — GreatSchools ~6/10; graduation rate ~88% (above the state average), though math/reading proficiency sits below state norms.</li>
+            <li><strong>Avondale GATE Magnet</strong>{" "}(Gifted &amp; Talented, grades 2–8) — a standout, rated 10/10 on GreatSchools; the district's academic jewel.</li>
+            <li><strong>Avondale Middle School</strong>{" "}(~5/10) and elementaries — Woodland and Deerfield (~7/10), R. Grant Graham (~5/10), Auburn (~4/10). Ratings shift year to year.</li>
           </ul>
         </>
       ),
@@ -59,7 +59,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Auburn Hills — the district's core — ran a median roughly <strong>$285K–$335K</strong> in 2025–2026. Across the
+            Auburn Hills — the district's core — ran a median roughly <strong>$285K–$335K</strong>{" "}in 2025–2026. Across the
             full district the band is wider, from entry-level Auburn Hills condos and ranches up to larger homes on the
             southern Rochester Hills and Bloomfield Township edges.
           </p>
@@ -77,7 +77,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Dodge Auburn Park</strong> is the textbook example — a Rochester Hills (48309) subdivision of roughly
+            <strong>Dodge Auburn Park</strong>{" "}is the textbook example — a Rochester Hills (48309) subdivision of roughly
             275 mostly colonial and ranch homes, south of W. Auburn Road, that feeds <strong>Avondale, not Rochester</strong>.
             It's exactly the kind of &ldquo;Rochester Hills&rdquo; neighborhood buyers assume is Rochester schools when it
             isn't.
@@ -96,11 +96,11 @@ const data: GuidePageData = {
           <p>
             Given the Rochester Hills overlap and Auburn Hills being split among multiple districts, the mailing address is
             unreliable here more than almost anywhere in Oakland County. Confirm the <strong>parcel's actual
-            assignment</strong> against the district boundary map or with the district directly before you offer.
+            assignment</strong>{" "}against the district boundary map or with the district directly before you offer.
           </p>
           <p>
             We verify the real district on every Rochester Hills and Auburn Hills listing for our clients — so if a home is
-            Avondale rather than Rochester, you know <em>before</em> you offer, and can weigh the price and the schools with
+            Avondale rather than Rochester, you know <em>before</em>{" "}you offer, and can weigh the price and the schools with
             your eyes open.
           </p>
         </>

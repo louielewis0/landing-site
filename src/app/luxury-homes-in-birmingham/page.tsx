@@ -23,7 +23,7 @@ const data: GuidePageData = {
           <p>
             Birmingham packs downtown condos, historic homes, and multimillion-dollar estates into under five square
             miles, so the &ldquo;median&rdquo; swings widely by source — roughly the <strong>$700Ks to just over
-            $1M</strong> depending on the portal. The number that matters for luxury buyers is where the tier begins: true
+            $1M</strong>{" "}depending on the portal. The number that matters for luxury buyers is where the tier begins: true
             luxury inventory in Birmingham is generally marketed at <strong>$1.5M and up</strong>, with trophy estates
             reaching into the $7M+ range.
           </p>
@@ -40,9 +40,9 @@ const data: GuidePageData = {
         <>
           <p>These tiers are indicative — a working map of the market, not a guarantee for any specific home:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>~$1.5M–$2.5M (entry luxury):</strong> roughly 2,800–4,500 sq ft on a 0.15–0.35 acre lot — quality new construction with premium, smart-home finishes, or a fully renovated historic home. Often in Poppleton Park or in-town.</li>
-            <li><strong>~$2.5M–$4M (estate tier):</strong> roughly 4,000–7,000 sq ft on up to ~0.6 acre — concentrated around Quarton Lake and central in-town. A meaningful share sells off-market.</li>
-            <li><strong>~$4M–$7M+ (trophy):</strong> 6,000–12,000+ sq ft on half-acre-plus lots along the Quarton Lake and Quarton Road corridor. The top sale in early 2026 was around $7.2M, and the majority of this tier never reaches the MLS.</li>
+            <li><strong>~$1.5M–$2.5M (entry luxury):</strong>{" "}roughly 2,800–4,500 sq ft on a 0.15–0.35 acre lot — quality new construction with premium, smart-home finishes, or a fully renovated historic home. Often in Poppleton Park or in-town.</li>
+            <li><strong>~$2.5M–$4M (estate tier):</strong>{" "}roughly 4,000–7,000 sq ft on up to ~0.6 acre — concentrated around Quarton Lake and central in-town. A meaningful share sells off-market.</li>
+            <li><strong>~$4M–$7M+ (trophy):</strong>{" "}6,000–12,000+ sq ft on half-acre-plus lots along the Quarton Lake and Quarton Road corridor. The top sale in early 2026 was around $7.2M, and the majority of this tier never reaches the MLS.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Luxury-segment pricing runs around $550+ per square foot. Figures are directional and move with the market.</p>
         </>
@@ -53,10 +53,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Quarton Lake Estates</strong> — Birmingham's most prestigious address: larger lots, lake views, winding streets, significant historic architecture, and walkable to downtown. Roughly $1.5M to $5M+.</li>
-            <li><strong>Poppleton Park</strong> — classic tree-lined streets, quieter than the downtown core, within the Birmingham school district; a strong entry-luxury and move-up tier (roughly $700K–$1.4M and up).</li>
-            <li><strong>Holy Name</strong> — just east of Old Woodward near Maple; a wide mix of large new builds and renovated older homes, with the top end reaching into luxury.</li>
-            <li><strong>Downtown / Old Woodward &ldquo;In-Town&rdquo;</strong> — a 96 Walk Score walkable core of <a href="/birmingham-condos" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>luxury condos</a> and in-town homes; the walkability itself is the differentiator versus neighboring estate suburbs.</li>
+            <li><strong>Quarton Lake Estates</strong>{" "}— Birmingham's most prestigious address: larger lots, lake views, winding streets, significant historic architecture, and walkable to downtown. Roughly $1.5M to $5M+.</li>
+            <li><strong>Poppleton Park</strong>{" "}— classic tree-lined streets, quieter than the downtown core, within the Birmingham school district; a strong entry-luxury and move-up tier (roughly $700K–$1.4M and up).</li>
+            <li><strong>Holy Name</strong>{" "}— just east of Old Woodward near Maple; a wide mix of large new builds and renovated older homes, with the top end reaching into luxury.</li>
+            <li><strong>Downtown / Old Woodward &ldquo;In-Town&rdquo;</strong>{" "}— a 96 Walk Score walkable core of <a href="/birmingham-condos" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>luxury condos</a>{" "}and in-town homes; the walkability itself is the differentiator versus neighboring estate suburbs.</li>
           </ul>
         </>
       ),
@@ -66,7 +66,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Two things set Birmingham apart from the surrounding estate suburbs. First, <strong>walkability</strong> — the
+            Two things set Birmingham apart from the surrounding estate suburbs. First, <strong>walkability</strong>{" "}— the
             Old Woodward downtown (96 Walk Score) means you can live on foot among dining and retail, which is genuinely
             rare in Michigan and holds its premium. Second, the <strong>top-ranked Birmingham school district</strong>, a
             consistent luxury draw.
@@ -88,7 +88,7 @@ const data: GuidePageData = {
         <>
           <p>
             Here's what most public search sites won't tell you: <strong>a large share of Birmingham's luxury market
-            never hits the MLS.</strong> Roughly 30% of transactions above $2M are off-market, and that rises to more than
+            never hits the MLS.</strong>{" "}Roughly 30% of transactions above $2M are off-market, and that rises to more than
             half in the $4M+ trophy tier. At the top, sellers prioritize privacy and discretion, and the best homes move
             through private networks and pocket listings.
           </p>

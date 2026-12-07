@@ -24,12 +24,12 @@ const data: GuidePageData = {
             Birmingham Public Schools is headquartered in Beverly Hills (not Birmingham) and reaches across far more than
             one city. It serves the City of Birmingham, Beverly Hills, Bingham Farms, and Franklin in full, plus portions
             of Bloomfield Township, Bloomfield Hills, Southfield, Troy, and West Bloomfield. The irregular lines trace back
-            to 1940s consolidations and do <em>not</em> follow today's city boundaries.
+            to 1940s consolidations and do <em>not</em>{" "}follow today's city boundaries.
           </p>
           <p>
-            <strong>The confusion that costs buyers:</strong> Birmingham schools are not the same as Bloomfield Hills
+            <strong>The confusion that costs buyers:</strong>{" "}Birmingham schools are not the same as Bloomfield Hills
             schools. A home with a &ldquo;Bloomfield Hills&rdquo; or &ldquo;Bloomfield Township&rdquo; mailing address may
-            actually be zoned to <em>Birmingham</em> Public Schools — and parts of Troy, Southfield, and West Bloomfield
+            actually be zoned to <em>Birmingham</em>{" "}Public Schools — and parts of Troy, Southfield, and West Bloomfield
             feed Birmingham too. Bloomfield Township alone is split among four districts. The mailing city tells you
             nothing reliable about the school.
           </p>
@@ -42,16 +42,16 @@ const data: GuidePageData = {
         <>
           <p>
             Birmingham Public Schools is one of Michigan's top-ranked districts — Niche 2026 gives it an overall{" "}
-            <strong>A+</strong> and ranks it <strong>#9 in the state</strong> (not #1, despite common claims). Enrollment
+            <strong>A+</strong>{" "}and ranks it <strong>#9 in the state</strong>{" "}(not #1, despite common claims). Enrollment
             is around 7,400 across roughly 15 schools.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Wylie E. Groves High School</strong> (Beverly Hills) — GreatSchools 8/10; Niche A+, ranked ~#12 public high school in Michigan.</li>
-            <li><strong>Ernest W. Seaholm High School</strong> (Birmingham) — GreatSchools 8/10; Niche A, ranked ~#19 in Michigan. Both are excellent.</li>
-            <li><strong>Middle schools:</strong> Berkshire and Derby. <strong>Elementaries (8):</strong> Beverly, Bingham Farms, Greenfield, Harlan, Pembroke, Pierce, Quarton, and West Maple, plus the district-wide Birmingham Covington School (grades 3–8).</li>
+            <li><strong>Wylie E. Groves High School</strong>{" "}(Beverly Hills) — GreatSchools 8/10; Niche A+, ranked ~#12 public high school in Michigan.</li>
+            <li><strong>Ernest W. Seaholm High School</strong>{" "}(Birmingham) — GreatSchools 8/10; Niche A, ranked ~#19 in Michigan. Both are excellent.</li>
+            <li><strong>Middle schools:</strong>{" "}Berkshire and Derby. <strong>Elementaries (8):</strong>{" "}Beverly, Bingham Farms, Greenfield, Harlan, Pembroke, Pierce, Quarton, and West Maple, plus the district-wide Birmingham Covington School (grades 3–8).</li>
           </ul>
           <p>
-            Crucially, <strong>the Groves/Seaholm boundary runs right through the City of Birmingham</strong> — two listings
+            Crucially, <strong>the Groves/Seaholm boundary runs right through the City of Birmingham</strong>{" "}— two listings
             a few blocks apart can feed different high schools. Attendance lines can literally run down the middle of a
             street, so the high school is never a given from the address alone.
           </p>
@@ -64,9 +64,9 @@ const data: GuidePageData = {
         <>
           <p>Because the district spans several communities, prices range widely — all within the same schools:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>City of Birmingham</strong> — Metro Detroit's priciest city; median sale price around <strong>$1.0M–$1.1M</strong> (2026), with luxury into the millions.</li>
-            <li><strong>Beverly Hills</strong> — median home value roughly <strong>$600K</strong>.</li>
-            <li><strong>Bingham Farms</strong> — around <strong>$620K</strong>; <strong>Franklin</strong> — around <strong>$650K</strong>, with larger, semi-rural lots.</li>
+            <li><strong>City of Birmingham</strong>{" "}— Metro Detroit's priciest city; median sale price around <strong>$1.0M–$1.1M</strong>{" "}(2026), with luxury into the millions.</li>
+            <li><strong>Beverly Hills</strong>{" "}— median home value roughly <strong>$600K</strong>.</li>
+            <li><strong>Bingham Farms</strong>{" "}— around <strong>$620K</strong>; <strong>Franklin</strong>{" "}— around <strong>$650K</strong>, with larger, semi-rural lots.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             Practical range: roughly $600K on the lower end (Beverly Hills / Bingham Farms / Franklin) up to $1M–$2M+ in
@@ -80,9 +80,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            As a general pattern (always confirm the specific parcel): <strong>Seaholm</strong> draws from northern and
+            As a general pattern (always confirm the specific parcel): <strong>Seaholm</strong>{" "}draws from northern and
             central Birmingham — the walkable downtown-adjacent neighborhoods, Quarton Lake / Quarton Lake Estates, and
-            Poppleton Park. <strong>Groves</strong> draws from southern Birmingham plus Beverly Hills, Bingham Farms, and
+            Poppleton Park. <strong>Groves</strong>{" "}draws from southern Birmingham plus Beverly Hills, Bingham Farms, and
             Franklin (the larger-lot, more semi-rural communities), along with variable-by-street parts of Bloomfield
             Township.
           </p>
@@ -100,7 +100,7 @@ const data: GuidePageData = {
             against the exact parcel — never the mailing city or neighborhood name.
           </p>
           <p>
-            We verify the district <em>and</em> the assigned high school on every listing before our clients offer, so a
+            We verify the district <em>and</em>{" "}the assigned high school on every listing before our clients offer, so a
             &ldquo;Bloomfield&rdquo; address that's actually Birmingham — or a Birmingham home that feeds the other high
             school than you assumed — never surprises you at closing.
           </p>

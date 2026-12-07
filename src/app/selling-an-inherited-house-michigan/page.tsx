@@ -32,16 +32,16 @@ const data: GuidePageData = {
         <>
           <p>
             When you inherit a house in Michigan, two things usually determine your next steps: <strong>how
-            the home was titled</strong> (which decides whether it must go through probate) and <strong>who has
+            the home was titled</strong>{" "}(which decides whether it must go through probate) and <strong>who has
             legal authority to sell it</strong>. The good news on taxes: inherited property receives a{" "}
-            <strong>stepped-up cost basis</strong> &mdash; so if you sell near the time you inherit, there&rsquo;s
+            <strong>stepped-up cost basis</strong>{" "}&mdash; so if you sell near the time you inherit, there&rsquo;s
             often little or no capital-gains tax.
           </p>
           <p>
-            If the home was held in a <strong>trust</strong>, under a <strong>Lady Bird deed</strong>
+            If the home was held in a <strong>trust</strong>, under a <strong>Lady Bird deed</strong>{" "}
             (enhanced life estate), or in <strong>joint ownership with rights of survivorship</strong>, it may
-            pass <em>outside</em> probate and can often be sold quickly. If it was solely in the deceased&rsquo;s
-            name, it typically goes through <strong>probate</strong> first.
+            pass <em>outside</em>{" "}probate and can often be sold quickly. If it was solely in the deceased&rsquo;s
+            name, it typically goes through <strong>probate</strong>{" "}first.
           </p>
         </>
       ),
@@ -52,19 +52,19 @@ const data: GuidePageData = {
         <>
           <p>Probate is the court process that transfers a deceased person&rsquo;s assets. You may be able to avoid it if:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li>The home was in a <strong>living trust</strong> &mdash; the successor trustee can sell it.</li>
+            <li>The home was in a <strong>living trust</strong>{" "}&mdash; the successor trustee can sell it.</li>
             <li>
-              There&rsquo;s a <strong>Lady Bird deed</strong> (very common in Michigan) or a transfer-on-death
+              There&rsquo;s a <strong>Lady Bird deed</strong>{" "}(very common in Michigan) or a transfer-on-death
               arrangement &mdash; title passes automatically to the named person.
             </li>
             <li>
-              The home was owned <strong>jointly with rights of survivorship</strong> &mdash; it passes to the
+              The home was owned <strong>jointly with rights of survivorship</strong>{" "}&mdash; it passes to the
               surviving owner.
             </li>
           </ul>
           <p style={{ marginTop: 12 }}>
             Otherwise, the estate goes through probate under Michigan&rsquo;s Estates and Protected Individuals
-            Code (EPIC). Michigan offers <strong>informal</strong> and <strong>formal</strong> probate, plus
+            Code (EPIC). Michigan offers <strong>informal</strong>{" "}and <strong>formal</strong>{" "}probate, plus
             simplified procedures for smaller estates. The court appoints a <strong>personal representative</strong>{" "}
             (executor) who is then authorized to sell the home on the estate&rsquo;s behalf.
           </p>
@@ -76,14 +76,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Here&rsquo;s the part that surprises most heirs: you generally <strong>do not</strong> pay tax on
+            Here&rsquo;s the part that surprises most heirs: you generally <strong>do not</strong>{" "}pay tax on
             the home&rsquo;s full appreciation over the decedent&rsquo;s lifetime. Inherited property gets a{" "}
-            <strong>&ldquo;stepped-up basis&rdquo;</strong> &mdash; its cost basis resets to the{" "}
+            <strong>&ldquo;stepped-up basis&rdquo;</strong>{" "}&mdash; its cost basis resets to the{" "}
             <strong>fair market value on the date of death</strong>.
           </p>
           <p>
             In practice, that means if you sell shortly after inheriting, your taxable gain is often{" "}
-            <strong>close to zero</strong> (you&rsquo;re only taxed on appreciation <em>after</em> the date of
+            <strong>close to zero</strong>{" "}(you&rsquo;re only taxed on appreciation <em>after</em>{" "}the date of
             death). Michigan also has <strong>no state inheritance tax or estate tax</strong>. This is a big
             reason many heirs choose to sell sooner rather than later &mdash; but confirm the specifics with a
             CPA, especially if the home was a rental or sat for a while.
@@ -101,11 +101,11 @@ const data: GuidePageData = {
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Sell as-is.</strong> Fastest and lowest-hassle. You skip repairs and clean-out costs and
+              <strong>Sell as-is.</strong>{" "}Fastest and lowest-hassle. You skip repairs and clean-out costs and
               let the buyer handle updates &mdash; you&rsquo;ll just price for condition.
             </li>
             <li>
-              <strong>Do targeted prep.</strong> A clean-out, light paint, and professional photos can lift the
+              <strong>Do targeted prep.</strong>{" "}A clean-out, light paint, and professional photos can lift the
               sale price well beyond their cost. We&rsquo;ll tell you honestly which repairs pay for themselves
               and which don&rsquo;t &mdash; so you never over-invest in a home you&rsquo;re selling.
             </li>

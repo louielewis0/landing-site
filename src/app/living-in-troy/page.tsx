@@ -45,7 +45,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Troy&rsquo;s center of gravity is the <strong>Somerset Collection</strong> &mdash; one of the
+            Troy&rsquo;s center of gravity is the <strong>Somerset Collection</strong>{" "}&mdash; one of the
             region&rsquo;s premier shopping and dining destinations &mdash; along the Big Beaver corridor.
             You&rsquo;ll find excellent, genuinely international dining, the Troy Community Center, parks,
             and the Stage Nature Center. It&rsquo;s more of a refined, convenient suburb than a nightlife
@@ -60,7 +60,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Schools are the headline. <strong>Troy School District</strong> &mdash; anchored by Troy
+            Schools are the headline. <strong>Troy School District</strong>{" "}&mdash; anchored by Troy
             High and Athens High, plus access to the International Academy &mdash; is among the
             strongest in Michigan and a primary reason homes here hold value. Buyers pay a premium for
             the strongest zones, so verify the exact school boundary for any home you&rsquo;re
@@ -77,12 +77,12 @@ const data: GuidePageData = {
           <p>
             Troy&rsquo;s housing is largely 1960s&ndash;80s ranches and colonials alongside newer builds,
             so condition and updates swing price significantly. As of the latest sourced data the
-            typical home value is about <strong>$458,678</strong> (up ~2.2% year over year), with a
-            median of roughly <strong>19 days on market</strong> &mdash; a liquid, in-demand market.
+            typical home value is about <strong>$458,678</strong>{" "}(up ~2.2% year over year), with a
+            median of roughly <strong>19 days on market</strong>{" "}&mdash; a liquid, in-demand market.
           </p>
           <p>
             Curious what a specific home is worth, or what your current one would sell for?{" "}
-            <a href="/what-is-my-home-worth-troy">See Troy home values</a> or run the{" "}
+            <a href="/what-is-my-home-worth-troy">See Troy home values</a>{" "}or run the{" "}
             <a href="/home-affordability-calculator">affordability calculator</a>. You can also track{" "}
             <a href="https://themiledetroit.com/markets/troy" target="_blank" rel="noopener noreferrer">Troy&rsquo;s market trends on The Mile Detroit</a>.
           </p>

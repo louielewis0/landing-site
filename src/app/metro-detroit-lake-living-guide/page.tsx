@@ -98,7 +98,7 @@ export default function LakeLivingGuidePage() {
             <div className="reveal" style={{ borderRadius: "var(--s-radius)", border: "1px solid rgba(217,118,47,0.3)", background: "rgba(217,118,47,0.06)", padding: 30 }}>
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                If you want lake living near Detroit, <strong>West Bloomfield</strong> is the hub — a township
+                If you want lake living near Detroit, <strong>West Bloomfield</strong>{" "}is the hub — a township
                 built around a cluster of lakes where waterfront and lake-access homes are a normal option, at a
                 typical value of $466,635 (Zillow, June 2026). Before you shop, learn the one distinction that
                 decides price more than anything else: <strong>lakefront vs lake-access vs lake-view</strong>.
@@ -139,10 +139,10 @@ export default function LakeLivingGuidePage() {
               <div className="s-eyebrow">Due diligence</div>
               <h2 style={{ fontSize: "clamp(24px, 2.8vw, 32px)", marginBottom: 18 }}>What to check before you buy a lake home</h2>
               <div style={{ display: "grid", gap: 16, fontSize: 15.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                <p><strong>Seawall condition.</strong> A failing seawall is expensive to replace and is <em>not</em> covered by a standard home inspection. Have a marine contractor evaluate it separately before you waive contingencies.</p>
-                <p><strong>Docks and permits.</strong> Confirm what dock and watercraft rights exist, whether permits transfer with the sale, and any HOA rules on boats — these vary lake to lake and can limit how you actually use the water.</p>
-                <p><strong>Flood zone and insurance.</strong> Check the flood-zone status and get a real flood-insurance quote early; on some properties it materially changes the monthly cost.</p>
-                <p><strong>All-sports vs no-wake.</strong> An all-sports lake means powerboats and jet skis — lively, and louder on summer weekends. A no-wake lake is quieter. Neither is better; they&rsquo;re different lifestyles, so match the lake to how you actually want to live.</p>
+                <p><strong>Seawall condition.</strong>{" "}A failing seawall is expensive to replace and is <em>not</em>{" "}covered by a standard home inspection. Have a marine contractor evaluate it separately before you waive contingencies.</p>
+                <p><strong>Docks and permits.</strong>{" "}Confirm what dock and watercraft rights exist, whether permits transfer with the sale, and any HOA rules on boats — these vary lake to lake and can limit how you actually use the water.</p>
+                <p><strong>Flood zone and insurance.</strong>{" "}Check the flood-zone status and get a real flood-insurance quote early; on some properties it materially changes the monthly cost.</p>
+                <p><strong>All-sports vs no-wake.</strong>{" "}An all-sports lake means powerboats and jet skis — lively, and louder on summer weekends. A no-wake lake is quieter. Neither is better; they&rsquo;re different lifestyles, so match the lake to how you actually want to live.</p>
               </div>
             </div>
           </div>

@@ -46,9 +46,9 @@ const data: GuidePageData = {
         <>
           <p>
             The outdoors is the draw: <strong>Bloomer Park, the Clinton River Trail, the Paint Creek
-            Trail, and Dinosaur Hill Nature Preserve</strong> are local staples. Just north, downtown
+            Trail, and Dinosaur Hill Nature Preserve</strong>{" "}are local staples. Just north, downtown
             Rochester delivers walkable dining and shopping and the famous <strong>Big, Bright Light
-            Show</strong> each winter. It&rsquo;s a more nature-and-family lifestyle than Birmingham&rsquo;s
+            Show</strong>{" "}each winter. It&rsquo;s a more nature-and-family lifestyle than Birmingham&rsquo;s
             nightlife scene &mdash; which is exactly why families choose it.
           </p>
         </>
@@ -63,7 +63,7 @@ const data: GuidePageData = {
             district. But here&rsquo;s the catch every buyer should know: parts of the 48309 area feed{" "}
             <strong>Avondale Schools</strong>, not Rochester. Because district affects both price and
             buyer pool, always verify the parcel. See{" "}
-            <a href="/homes-in-rochester-community-schools">Rochester Community Schools</a> and the{" "}
+            <a href="/homes-in-rochester-community-schools">Rochester Community Schools</a>{" "}and the{" "}
             <a href="/homes-in-the-avondale-school-district">Avondale boundary trap</a>.
           </p>
         </>
@@ -75,13 +75,13 @@ const data: GuidePageData = {
         <>
           <p>
             Rochester Hills offers a wide range of subdivisions and build eras, with plenty of newer
-            inventory. The typical home value is about <strong>$469,977</strong> (up ~3.5% year over
+            inventory. The typical home value is about <strong>$469,977</strong>{" "}(up ~3.5% year over
             year), and it&rsquo;s the <strong>fastest-selling market we track &mdash; a median of just ~14
             days</strong>. Well-priced, move-in-ready homes routinely draw multiple offers.
           </p>
           <p>
             <a href="/what-is-my-home-worth-rochester-hills">See Rochester Hills home values</a>{" "}
-            &middot; <a href="/home-affordability-calculator">affordability calculator</a> &middot;{" "}
+            &middot; <a href="/home-affordability-calculator">affordability calculator</a>{" "}&middot;{" "}
             <a href="https://themiledetroit.com/markets/rochester-hills" target="_blank" rel="noopener noreferrer">Rochester Hills market trends on The Mile</a>
           </p>
         </>

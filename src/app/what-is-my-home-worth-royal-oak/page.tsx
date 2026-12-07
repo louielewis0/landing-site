@@ -33,12 +33,12 @@ const data: GuidePageData = {
           <p>
             Two reputable sources tell slightly different parts of the story. Zillow&rsquo;s home-value
             index puts the typical Royal Oak home around <strong>$338,000</strong>, up{" "}
-            <strong>~2.6% year over year</strong>. Redfin&rsquo;s recent median <em>sale</em> price is higher,
-            around <strong>$375,000</strong> (up ~2.7%) &mdash; the difference reflects that the index
+            <strong>~2.6% year over year</strong>. Redfin&rsquo;s recent median <em>sale</em>{" "}price is higher,
+            around <strong>$375,000</strong>{" "}(up ~2.7%) &mdash; the difference reflects that the index
             blends all housing (including condos), while the sale median tracks what actually closed.
           </p>
           <p>
-            Either way, Royal Oak is a clear <strong>seller&rsquo;s market</strong> &mdash; well-priced homes
+            Either way, Royal Oak is a clear <strong>seller&rsquo;s market</strong>{" "}&mdash; well-priced homes
             draw offers within days, with roughly three to four weeks to a signed deal.
           </p>
         </>
@@ -50,20 +50,20 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>The walkable downtown.</strong> A dense, lively core of dining, shopping, and
+              <strong>The walkable downtown.</strong>{" "}A dense, lively core of dining, shopping, and
               nightlife is Royal Oak&rsquo;s signature draw &mdash; and the reason young professionals pay a
               premium to be close to it.
             </li>
             <li>
-              <strong>Woodward-corridor location.</strong> Midway between Detroit and the northern
+              <strong>Woodward-corridor location.</strong>{" "}Midway between Detroit and the northern
               suburbs, with easy access to Birmingham, Ferndale, and downtown Detroit.
             </li>
             <li>
-              <strong>Character housing.</strong> Mature, tree-lined streets of 1920s&ndash;1960s
+              <strong>Character housing.</strong>{" "}Mature, tree-lined streets of 1920s&ndash;1960s
               bungalows, ranches, and colonials &mdash; well-renovated older homes command premiums.
             </li>
             <li>
-              <strong>Schools.</strong> Royal Oak Schools is a solid district (Niche 2026: A&minus;);
+              <strong>Schools.</strong>{" "}Royal Oak Schools is a solid district (Niche 2026: A&minus;);
               small edge areas can fall into neighboring districts, so verify by address.
             </li>
           </ul>
@@ -75,9 +75,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Royal Oak isn&rsquo;t one market. The <strong>downtown area (48067)</strong> is denser with more
+            Royal Oak isn&rsquo;t one market. The <strong>downtown area (48067)</strong>{" "}is denser with more
             condos and attached homes, and that micro-market can swing sharply on small-sample sales.
-            The <strong>north end (48073)</strong> skews more single-family. Lot sizes are compact
+            The <strong>north end (48073)</strong>{" "}skews more single-family. Lot sizes are compact
             citywide, reflecting the walkable pre-war street grid. All of this means a block-level comp
             matters far more than a citywide average.
           </p>

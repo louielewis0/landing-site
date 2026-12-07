@@ -85,7 +85,7 @@ export default function ImportPanel({
             Import expireds from an MLS export
           </h2>
           <p className="text-[13px] text-white/55 mt-2 font-light max-w-2xl">
-            Paste (or pick) a Matrix export <em>or</em> a skip-trace results
+            Paste (or pick) a Matrix export <em>or</em>{" "}a skip-trace results
             file. New addresses become{" "}
             <span className="text-[var(--gold-soft)]">source: Expired</span>{" "}
             seller leads due today. Rows matching an existing lead fill in

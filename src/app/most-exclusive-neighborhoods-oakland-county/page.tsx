@@ -23,12 +23,12 @@ const data: GuidePageData = {
           <p>
             Oakland County is Michigan's wealthiest county, and its luxury market is deep. As a benchmark,{" "}
             <strong>&ldquo;luxury&rdquo; here generally begins around $800,000</strong>, with true estate territory
-            starting near <strong>$1.5 million</strong> and the top enclaves reaching well into eight figures.
+            starting near <strong>$1.5 million</strong>{" "}and the top enclaves reaching well into eight figures.
           </p>
           <p>
             Two data points frame the top of the market: the <strong>Bloomfield Hills corridor — ZIP 48301 — is the
             county's priciest by median value</strong>, while the tiny private-lake City of <strong>Lake Angelus posts the
-            highest typical home value in the entire county</strong> (roughly $1.5M–$1.7M). Below, the neighborhoods and
+            highest typical home value in the entire county</strong>{" "}(roughly $1.5M–$1.7M). Below, the neighborhoods and
             enclaves that define that top tier, ranked.
           </p>
         </>
@@ -39,17 +39,17 @@ const data: GuidePageData = {
       body: (
         <>
           <ol style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 14 }}>
-            <li><strong>City of Bloomfield Hills (incl. the Cranbrook area)</strong> — The county's marquee address. Median sale prices around $1.16M, with luxury inventory into the $5M–$6M range, estate lots of 1.5–2+ acres, Bloomfield Hills Schools, and the historic Cranbrook Educational Community next door.</li>
-            <li><strong>Lake Angelus</strong> — A tiny private-lake city with the highest typical home value in Oakland County (~$1.5M–$1.7M). Direct lakefront runs $2M–$6.5M, with extreme scarcity — often only a handful of listings a year — on a private, all-sports lake.</li>
-            <li><strong>Turtle Lake (Bloomfield Hills)</strong> — Guard-gated, 24-hour security. A 37-lot custom-estate enclave around a private lake, home sites of roughly 0.5 to 7+ acres, with prices from about $2M to $8M+.</li>
-            <li><strong>Heron Bay (Bloomfield Hills)</strong> — Guard-gated lakefront estates on all-sports Upper Long Lake, generally $1.4M–$3M (median around $1.58M). Bloomfield Hills Schools.</li>
-            <li><strong>Quarton Lake Estates (Birmingham)</strong> — Birmingham's most prestigious address: larger lots, lake views, historic architecture, and walkability to downtown. Median around $1.4M, with the largest estates well above.</li>
-            <li><strong>Orchard Lake Village / Pine Lake</strong> — Private all-sports lakefront in one of the county's most affluent small cities. Lakefront estates run roughly $1.2M to $6M, with very low inventory.</li>
-            <li><strong>Pinnacle Reserve (Oakland Township)</strong> — The top tier of new-construction estates in Oakland Township — estate-size lots and 5,500–7,500+ sq ft homes in the roughly $3M–$3.95M range, feeding top Rochester-area schools.</li>
-            <li><strong>Wabeek (Bloomfield Hills)</strong> — A luxury golf community built around the private Wabeek Country Club, spanning several sub-neighborhoods. Inventory ranges widely, with estates reaching into the multi-millions.</li>
-            <li><strong>Franklin (Village of Franklin)</strong> — &ldquo;The Town That Time Forgot&rdquo; — a historic village of large, tree-lined estate lots with deep setbacks and a rural feel. Median in the high-$800Ks, with estate streets reaching $2.5M+.</li>
-            <li><strong>Bingham Farms</strong> — A small, wooded, low-density village with deep-setback estate streets and Birmingham-area schools; typical values around $825K, with top estates near $5M.</li>
-            <li><strong>Island Lake of Novi</strong> — A resort-style community around a private 170-acre lake with a beach, clubhouse, and amenities; more amenity-driven than ultra-estate, with prices roughly $499K to $1.95M.</li>
+            <li><strong>City of Bloomfield Hills (incl. the Cranbrook area)</strong>{" "}— The county's marquee address. Median sale prices around $1.16M, with luxury inventory into the $5M–$6M range, estate lots of 1.5–2+ acres, Bloomfield Hills Schools, and the historic Cranbrook Educational Community next door.</li>
+            <li><strong>Lake Angelus</strong>{" "}— A tiny private-lake city with the highest typical home value in Oakland County (~$1.5M–$1.7M). Direct lakefront runs $2M–$6.5M, with extreme scarcity — often only a handful of listings a year — on a private, all-sports lake.</li>
+            <li><strong>Turtle Lake (Bloomfield Hills)</strong>{" "}— Guard-gated, 24-hour security. A 37-lot custom-estate enclave around a private lake, home sites of roughly 0.5 to 7+ acres, with prices from about $2M to $8M+.</li>
+            <li><strong>Heron Bay (Bloomfield Hills)</strong>{" "}— Guard-gated lakefront estates on all-sports Upper Long Lake, generally $1.4M–$3M (median around $1.58M). Bloomfield Hills Schools.</li>
+            <li><strong>Quarton Lake Estates (Birmingham)</strong>{" "}— Birmingham's most prestigious address: larger lots, lake views, historic architecture, and walkability to downtown. Median around $1.4M, with the largest estates well above.</li>
+            <li><strong>Orchard Lake Village / Pine Lake</strong>{" "}— Private all-sports lakefront in one of the county's most affluent small cities. Lakefront estates run roughly $1.2M to $6M, with very low inventory.</li>
+            <li><strong>Pinnacle Reserve (Oakland Township)</strong>{" "}— The top tier of new-construction estates in Oakland Township — estate-size lots and 5,500–7,500+ sq ft homes in the roughly $3M–$3.95M range, feeding top Rochester-area schools.</li>
+            <li><strong>Wabeek (Bloomfield Hills)</strong>{" "}— A luxury golf community built around the private Wabeek Country Club, spanning several sub-neighborhoods. Inventory ranges widely, with estates reaching into the multi-millions.</li>
+            <li><strong>Franklin (Village of Franklin)</strong>{" "}— &ldquo;The Town That Time Forgot&rdquo; — a historic village of large, tree-lined estate lots with deep setbacks and a rural feel. Median in the high-$800Ks, with estate streets reaching $2.5M+.</li>
+            <li><strong>Bingham Farms</strong>{" "}— A small, wooded, low-density village with deep-setback estate streets and Birmingham-area schools; typical values around $825K, with top estates near $5M.</li>
+            <li><strong>Island Lake of Novi</strong>{" "}— A resort-style community around a private 170-acre lake with a beach, clubhouse, and amenities; more amenity-driven than ultra-estate, with prices roughly $499K to $1.95M.</li>
           </ol>
           <p style={{ fontSize: 12.5, color: "var(--s-muted)", marginTop: 4 }}>
             Prices are directional, drawn from 2025–2026 listing data, and move with the market — get a current valuation
@@ -63,10 +63,10 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            A few things recur across the top of the Oakland County market: <strong>private and gated access</strong>
-            (Turtle Lake, Heron Bay), <strong>private-lake frontage</strong> (Lake Angelus, Pine Lake, Upper Long Lake),{" "}
-            <strong>estate-size lots</strong> of one to several acres, <strong>top-ranked schools</strong> (Bloomfield
-            Hills and Birmingham districts especially), and <strong>scarcity</strong> — the most exclusive enclaves see
+            A few things recur across the top of the Oakland County market: <strong>private and gated access</strong>{" "}
+            (Turtle Lake, Heron Bay), <strong>private-lake frontage</strong>{" "}(Lake Angelus, Pine Lake, Upper Long Lake),{" "}
+            <strong>estate-size lots</strong>{" "}of one to several acres, <strong>top-ranked schools</strong>{" "}(Bloomfield
+            Hills and Birmingham districts especially), and <strong>scarcity</strong>{" "}— the most exclusive enclaves see
             only a handful of sales a year, so the right home rarely stays available long.
           </p>
           <p>

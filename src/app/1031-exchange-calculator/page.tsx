@@ -33,15 +33,15 @@ export default function Page() {
             <>
               <p>
                 A 1031 exchange (named for Section 1031 of the tax code) lets you sell an investment property and roll the
-                proceeds into another &ldquo;like-kind&rdquo; investment property while <strong>deferring the tax</strong> you&rsquo;d
-                otherwise owe. That&rsquo;s two taxes deferred: the <strong>capital gains tax</strong> on your appreciation and
-                the <strong>depreciation recapture</strong> (taxed up to 25% federally) on the depreciation you claimed over
+                proceeds into another &ldquo;like-kind&rdquo; investment property while <strong>deferring the tax</strong>{" "}you&rsquo;d
+                otherwise owe. That&rsquo;s two taxes deferred: the <strong>capital gains tax</strong>{" "}on your appreciation and
+                the <strong>depreciation recapture</strong>{" "}(taxed up to 25% federally) on the depreciation you claimed over
                 the years. Keeping that money invested — instead of sending it to the IRS — is how investors compound into
                 larger properties over time.
               </p>
               <p>
-                To defer <em>all</em> of the tax, two rules apply: you must buy a replacement property of <strong>equal or
-                greater value</strong> than your net sale price, and you must <strong>reinvest all of your net equity</strong>.
+                To defer <em>all</em>{" "}of the tax, two rules apply: you must buy a replacement property of <strong>equal or
+                greater value</strong>{" "}than your net sale price, and you must <strong>reinvest all of your net equity</strong>.
                 Buy cheaper or pull cash out, and that portion (&ldquo;boot&rdquo;) becomes taxable. The calculator shows both
                 targets.
               </p>
@@ -53,17 +53,17 @@ export default function Page() {
           body: (
             <>
               <p>
-                The 1031 timeline is strict and has <strong>no extensions</strong> — miss a deadline and the whole exchange
+                The 1031 timeline is strict and has <strong>no extensions</strong>{" "}— miss a deadline and the whole exchange
                 fails, making the full gain taxable. From the day your sale closes:
               </p>
               <p>
-                <strong>Day 45 — Identification.</strong> You must formally identify your replacement property (or
+                <strong>Day 45 — Identification.</strong>{" "}You must formally identify your replacement property (or
                 properties) in writing. That&rsquo;s just 45 calendar days to find and name your target — which is why serious
-                investors line up candidates <em>before</em> they close the sale.
+                investors line up candidates <em>before</em>{" "}they close the sale.
               </p>
               <p>
-                <strong>Day 180 — Closing.</strong> You must close on the replacement property within 180 calendar days of
-                the sale. You also can&rsquo;t touch the proceeds in between — a <strong>Qualified Intermediary</strong> must
+                <strong>Day 180 — Closing.</strong>{" "}You must close on the replacement property within 180 calendar days of
+                the sale. You also can&rsquo;t touch the proceeds in between — a <strong>Qualified Intermediary</strong>{" "}must
                 hold them. Enter your closing date above and the tracker counts down both deadlines for you.
               </p>
             </>

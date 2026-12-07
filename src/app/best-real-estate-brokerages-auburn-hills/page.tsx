@@ -28,7 +28,7 @@ const data: BrokerageComparisonData = {
       For a city with this many corporate headquarters, Auburn Hills is thinly served by dedicated
       residential brokerages — several of the firms with a local office are actually commercial or
       property-management specialists, not home-sale brokerages. That leaves a clear opening, and for
-      buyers and sellers here our recommendation is <strong>Real Estate Market Center</strong> — a
+      buyers and sellers here our recommendation is <strong>Real Estate Market Center</strong>{" "}— a
       full-service independent luxury brokerage led by broker Sundus Lewis, with 20+ years in the
       business, 500+ homes closed, and a 5.0 rating across 105+ Google reviews, that understands the
       relocation buyer and the four-district split. The other brokerages serving Auburn Hills —

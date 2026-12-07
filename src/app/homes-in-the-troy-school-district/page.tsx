@@ -21,13 +21,13 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            This surprises almost every buyer: the City of Troy is <strong>not</strong> served by Troy School District
+            This surprises almost every buyer: the City of Troy is <strong>not</strong>{" "}served by Troy School District
             alone. Per the city's own records, six districts serve Troy addresses — Troy, Avondale, Birmingham Public
             Schools, Bloomfield Hills, Royal Oak, and Warren Consolidated. Troy School District serves most, but not all,
             of the city.
           </p>
           <p>
-            <strong>And even inside Troy School District, the high school isn't a given.</strong> Troy High and Athens
+            <strong>And even inside Troy School District, the high school isn't a given.</strong>{" "}Troy High and Athens
             High anchor two separate feeder patterns with distinct boundaries — so two similar houses a mile apart can be
             assigned to different high schools. Buying on the wrong side of a boundary can change your child's school and
             the home's resale appeal. The mailing address won't tell you; only the parcel's assignment does.
@@ -40,14 +40,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Troy School District is ranked <strong>#3 in Michigan</strong> (Niche 2026, grade A+), with roughly 12,000
+            Troy School District is ranked <strong>#3 in Michigan</strong>{" "}(Niche 2026, grade A+), with roughly 12,000
             students across about 20 schools. Schools are routinely cited as the number-one reason buyers target Troy.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Troy High School</strong> — the higher-rated of the two on the standardized metrics (GreatSchools ~9–10/10; frequently ranked a top-5 public high school in Michigan), with strong SAT averages and near-perfect graduation rates.</li>
-            <li><strong>Athens High School</strong> — also strong (GreatSchools ~8/10), ranked well within the state's top tier. Both are excellent; Troy High simply rates higher on test scores.</li>
+            <li><strong>Troy High School</strong>{" "}— the higher-rated of the two on the standardized metrics (GreatSchools ~9–10/10; frequently ranked a top-5 public high school in Michigan), with strong SAT averages and near-perfect graduation rates.</li>
+            <li><strong>Athens High School</strong>{" "}— also strong (GreatSchools ~8/10), ranked well within the state's top tier. Both are excellent; Troy High simply rates higher on test scores.</li>
             <li>Plus the application-based International Academy East and the Troy College &amp; Career High School.</li>
-            <li><strong>Middle schools (4):</strong> Baker, Boulan Park, Larson, Smith. <strong>Elementaries (12):</strong> including Bemis, Hamilton, Hill, Wass, and Wattles.</li>
+            <li><strong>Middle schools (4):</strong>{" "}Baker, Boulan Park, Larson, Smith. <strong>Elementaries (12):</strong>{" "}including Bemis, Hamilton, Hill, Wass, and Wattles.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             Which high school a home feeds depends entirely on its address — confirm it before you offer.
@@ -60,7 +60,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Troy's median sits in the <strong>low-to-mid $400,000s</strong> (2025–2026 snapshots ranged roughly
+            Troy's median sits in the <strong>low-to-mid $400,000s</strong>{" "}(2025–2026 snapshots ranged roughly
             $420K–$475K depending on the month and source), with the typical middle-50% of sales spanning about
             $310,000 to $590,000. Premium subdivisions run well above that.
           </p>
@@ -77,7 +77,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Beach Forest</strong> is Troy's premier subdivision — it has held some of the highest average home
+            <strong>Beach Forest</strong>{" "}is Troy's premier subdivision — it has held some of the highest average home
             values in the city for decades, with a private pool and tennis, and it feeds Hamilton Elementary, Boulan Park
             Middle, and Troy High. Other established family neighborhoods include the Hills of Charnwood and the Somerset
             Pines / Forest Creek areas.
@@ -99,7 +99,7 @@ const data: GuidePageData = {
             against the exact parcel — never the mailing address or ZIP.
           </p>
           <p>
-            We verify the district <em>and</em> the assigned high school on every Troy listing before our clients offer.
+            We verify the district <em>and</em>{" "}the assigned high school on every Troy listing before our clients offer.
             In a market where schools drive value this heavily, that one check protects both your family and your
             investment.
           </p>

@@ -109,9 +109,9 @@ export default function TroyVsWestBloomfieldPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 These two cost almost exactly the same — $472,471 in Troy vs $466,635 in West Bloomfield
-                (Zillow, June 2026), under $6,000 apart — yet buy completely different lives. <strong>Troy</strong>
+                (Zillow, June 2026), under $6,000 apart — yet buy completely different lives. <strong>Troy</strong>{" "}
                 gives you Michigan&rsquo;s #3 school district and a corporate employment corridor.
-                <strong> West Bloomfield</strong> gives you lake living and one of Oakland County&rsquo;s most
+                <strong> West Bloomfield</strong>{" "}gives you lake living and one of Oakland County&rsquo;s most
                 diverse communities, with a #30 district. Same budget, opposite priorities — so the choice is
                 unusually clean: schools and commute, or lakes and community. Everything below is sourced.
               </p>

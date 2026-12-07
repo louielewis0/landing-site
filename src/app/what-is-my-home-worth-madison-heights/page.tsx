@@ -32,7 +32,7 @@ const data: GuidePageData = {
         <>
           <p>
             As of the latest sourced data, the typical Madison Heights home sits in the{" "}
-            <strong>$223,000&ndash;$231,000</strong> range (Zillow index ~$223K; recent median sale
+            <strong>$223,000&ndash;$231,000</strong>{" "}range (Zillow index ~$223K; recent median sale
             ~$231K), roughly <strong>flat to slightly down year over year</strong>. But don&rsquo;t mistake
             softer prices for a slow market &mdash; it&rsquo;s the opposite. Homes here are selling in about{" "}
             <strong>two weeks, often with multiple offers</strong>, on healthy volume (~113 sales in a
@@ -47,19 +47,19 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Unbeatable location &amp; access.</strong> Right at the I-75 / I-696 interchange,
+              <strong>Unbeatable location &amp; access.</strong>{" "}Right at the I-75 / I-696 interchange,
               bordering Troy to the north and Royal Oak to the south &mdash; you get proximity to Troy&rsquo;s
               job corridor and Royal Oak&rsquo;s downtown at a lower price point than either.
             </li>
             <li>
-              <strong>Affordability &amp; first-time-buyer demand.</strong> Prices well below Troy or Royal
+              <strong>Affordability &amp; first-time-buyer demand.</strong>{" "}Prices well below Troy or Royal
               Oak draw a deep pool of first-time and value buyers, which keeps well-priced homes moving.
             </li>
             <li>
-              <strong>The school line.</strong> The city is split between two districts &mdash; see below.
+              <strong>The school line.</strong>{" "}The city is split between two districts &mdash; see below.
             </li>
             <li>
-              <strong>Condition premium.</strong> With mostly older, compact post-war homes, updated and
+              <strong>Condition premium.</strong>{" "}With mostly older, compact post-war homes, updated and
               move-in-ready properties stand out and sell at the top of their range.
             </li>
           </ul>
@@ -72,8 +72,8 @@ const data: GuidePageData = {
         <>
           <p>
             Madison Heights is split between two districts, and it matters for value:{" "}
-            <strong>Lamphere Public Schools</strong> serves roughly the northern part of the city
-            (higher-rated), while <strong>Madison District Public Schools</strong> serves the south.
+            <strong>Lamphere Public Schools</strong>{" "}serves roughly the northern part of the city
+            (higher-rated), while <strong>Madison District Public Schools</strong>{" "}serves the south.
             Because buyers price the district, two similar homes on opposite sides of that line can sell
             for different amounts. Always confirm the district for a specific address.
           </p>
@@ -90,7 +90,7 @@ const data: GuidePageData = {
             broker-verified range within 24 hours.
           </p>
           <p>
-            <a href="/home-value">Get your free Madison Heights home valuation &rarr;</a> &middot;{" "}
+            <a href="/home-value">Get your free Madison Heights home valuation &rarr;</a>{" "}&middot;{" "}
             <a href="/madison-heights-real-estate-agent">Madison Heights real estate</a>
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

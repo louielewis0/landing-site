@@ -274,7 +274,7 @@ export default function Hero3D() {
         <h2 className="hero-title" style={{ fontSize: "clamp(36px, 5.4vw, 72px)" }}>
           $100M+ closed.
           <br />
-          <em>20 years</em> on these streets.
+          <em>20 years</em>{" "}on these streets.
         </h2>
         <p className="hero-sub" style={{ margin: "22px auto 0" }}>
           Troy · Rochester Hills · Birmingham · Bloomfield Hills &amp; beyond.

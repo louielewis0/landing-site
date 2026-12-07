@@ -31,7 +31,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Bloomfield Hills is for buyers who want <strong>space, privacy, and prestige</strong> &mdash;
+            Bloomfield Hills is for buyers who want <strong>space, privacy, and prestige</strong>{" "}&mdash;
             executives, established families, and high-net-worth households drawn to large wooded
             lots, architecturally significant homes, and a top school district. It&rsquo;s quiet and
             residential by design: this is estate living, not a walkable-downtown scene. Birmingham&rsquo;s
@@ -45,9 +45,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Life here is defined by <strong>space and setting</strong> &mdash; rolling, wooded parcels,
+            Life here is defined by <strong>space and setting</strong>{" "}&mdash; rolling, wooded parcels,
             private drives, and lakes dotted throughout. The <strong>Cranbrook Educational
-            Community</strong> &mdash; with its art museum, science institute, gardens, and
+            Community</strong>{" "}&mdash; with its art museum, science institute, gardens, and
             architecture &mdash; anchors the area&rsquo;s cultural prestige. Day-to-day dining and shopping
             lean on neighboring Birmingham and Bloomfield Township, which are minutes away.
           </p>
@@ -59,7 +59,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Bloomfield Hills Schools</strong> ranks among the very best public districts in
+            <strong>Bloomfield Hills Schools</strong>{" "}ranks among the very best public districts in
             Michigan and is a major draw for families relocating for education. Private options,
             including Cranbrook Schools, add to the area&rsquo;s reputation. See{" "}
             <a href="/homes-in-the-bloomfield-hills-school-district">homes in the Bloomfield Hills School District</a>.
@@ -73,7 +73,7 @@ const data: GuidePageData = {
         <>
           <p>
             This is an estate market: acre-plus lots, custom homes, and real architectural variety.
-            The typical home value is about <strong>$677,440</strong> (up ~4.5% year over year), but
+            The typical home value is about <strong>$677,440</strong>{" "}(up ~4.5% year over year), but
             the range is wide, with luxury and trophy properties reaching well into the millions.
             It&rsquo;s a <strong>low-volume, high-value market</strong>, so quarterly median prices swing and
             each home is comped almost individually &mdash; and a meaningful share of the top end trades
@@ -82,7 +82,7 @@ const data: GuidePageData = {
           <p>
             <a href="/what-is-my-home-worth-bloomfield-hills">See Bloomfield Hills home values</a>{" "}
             &middot;{" "}
-            <a href="/luxury-homes-in-bloomfield-hills">Bloomfield Hills luxury market guide</a> &middot;{" "}
+            <a href="/luxury-homes-in-bloomfield-hills">Bloomfield Hills luxury market guide</a>{" "}&middot;{" "}
             <a href="https://themiledetroit.com/markets/bloomfield-hills" target="_blank" rel="noopener noreferrer">Bloomfield Hills market trends on The Mile</a>
           </p>
         </>

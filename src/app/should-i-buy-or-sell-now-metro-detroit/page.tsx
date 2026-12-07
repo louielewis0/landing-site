@@ -17,7 +17,7 @@ const data: GuidePageData = {
     <>
       Our honest take &mdash; no hype, no &ldquo;now is always the time to buy.&rdquo; Here&rsquo;s where the
       Metro Detroit market actually stands right now, and a simple framework to decide what&rsquo;s right for
-      <em> your</em> situation.
+      <em> your</em>{" "}situation.
     </>
   ),
   bullets: [
@@ -35,7 +35,7 @@ const data: GuidePageData = {
           <p>
             There is no universal &ldquo;yes&rdquo; or &ldquo;no.&rdquo; Anyone who tells you now is always
             the time to buy (or sell) is selling, not advising. The right move depends on <strong>your
-            timeline, your finances, and why you&rsquo;re moving</strong> &mdash; not on guessing the exact
+            timeline, your finances, and why you&rsquo;re moving</strong>{" "}&mdash; not on guessing the exact
             bottom for rates or prices, which almost nobody does well.
           </p>
           <p>
@@ -52,25 +52,25 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Mortgage rates: ~7.3%.</strong> The 30-year fixed averaged about{" "}
-              <strong>7.32%</strong> in late October 2026, easing slightly from the prior week (
+              <strong>Mortgage rates: ~7.3%.</strong>{" "}The 30-year fixed averaged about{" "}
+              <strong>7.32%</strong>{" "}in late October 2026, easing slightly from the prior week (
               <a href="https://www.freddiemac.com/pmms" {...SRC}>Freddie Mac</a>). Elevated &mdash; but
               roughly flat, not spiking.
             </li>
             <li>
-              <strong>Prices are still rising here.</strong> Metro Detroit was among the strongest U.S.
+              <strong>Prices are still rising here.</strong>{" "}Metro Detroit was among the strongest U.S.
               metros for year-over-year price growth in Redfin&rsquo;s October 2026 data, with the local
               median in the low-$300,000s (
               <a href="https://www.redfin.com/city/5665/MI/Detroit/housing-market" {...SRC}>Redfin</a>).
               Detroit has stayed affordable relative to the national median, which keeps demand steady.
             </li>
             <li>
-              <strong>More choice than a year ago.</strong> Inventory has climbed well off its lows, and
-              homes are taking around <strong>46 days</strong> to sell &mdash; so buyers have more room to
+              <strong>More choice than a year ago.</strong>{" "}Inventory has climbed well off its lows, and
+              homes are taking around <strong>46 days</strong>{" "}to sell &mdash; so buyers have more room to
               breathe and negotiate than during the 2021&ndash;22 frenzy (Redfin, Oct 2026).
             </li>
             <li>
-              <strong>Rates aren&rsquo;t expected to fall off a cliff.</strong> Forecasts disagree &mdash;
+              <strong>Rates aren&rsquo;t expected to fall off a cliff.</strong>{" "}Forecasts disagree &mdash;
               Fannie Mae expects the 30-year to stay in the mid-7s through 2027, while the Mortgage Bankers
               Association is more optimistic (
               <a href="https://www.cnbc.com/2026/10/14/fannie-mae-sharply-raises-mortgage-rate-forecast-for-2027-.html" {...SRC}>
@@ -87,21 +87,21 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>The case for now:</strong> national price growth has cooled to near flat, so you&rsquo;re
+            <strong>The case for now:</strong>{" "}national price growth has cooled to near flat, so you&rsquo;re
             not racing appreciation the way buyers were a few years ago. There&rsquo;s more inventory, less
             competition, and real negotiating room &mdash; including asking the seller for concessions. And
             if rates do drop later, you can refinance; you can&rsquo;t go back and buy the house someone else
             got.
           </p>
           <p>
-            <strong>The honest caution:</strong> at ~7.3%, the monthly payment is the real hurdle, not the
+            <strong>The honest caution:</strong>{" "}at ~7.3%, the monthly payment is the real hurdle, not the
             price. And since forecasters don&rsquo;t expect big rate relief before 2028, &ldquo;waiting for
             rates&rdquo; could mean renting for years while prices keep ticking up here. The move is to
-            focus on the two numbers that actually matter &mdash; your <strong>cash to close</strong> and
-            your <strong>monthly payment</strong> &mdash; and only buy if the payment is comfortable at
+            focus on the two numbers that actually matter &mdash; your <strong>cash to close</strong>{" "}and
+            your <strong>monthly payment</strong>{" "}&mdash; and only buy if the payment is comfortable at
             today&rsquo;s rate. Run it with the{" "}
-            <a href="/home-affordability-calculator">affordability calculator</a> and the{" "}
-            <a href="/rent-vs-buy-calculator">rent vs. buy calculator</a> before you decide.
+            <a href="/home-affordability-calculator">affordability calculator</a>{" "}and the{" "}
+            <a href="/rent-vs-buy-calculator">rent vs. buy calculator</a>{" "}before you decide.
           </p>
         </>
       ),
@@ -113,15 +113,15 @@ const data: GuidePageData = {
           <p>
             It&rsquo;s a reasonably strong time to sell in Metro Detroit: prices are still near their highs
             and demand is steady because the area remains affordable. But higher rates make buyers{" "}
-            <strong>pickier and more price-sensitive</strong> &mdash; homes take around 46 days, not 4 &mdash;
-            so <strong>pricing right and showing well</strong> matter far more than they did in the frenzy.
+            <strong>pickier and more price-sensitive</strong>{" "}&mdash; homes take around 46 days, not 4 &mdash;
+            so <strong>pricing right and showing well</strong>{" "}matter far more than they did in the frenzy.
             Overpricing in this market just means sitting, then cutting.
           </p>
           <p>
-            One thing people forget: if you&rsquo;re selling <em>and</em> buying, you&rsquo;ll face the same
+            One thing people forget: if you&rsquo;re selling <em>and</em>{" "}buying, you&rsquo;ll face the same
             rates and prices on your next home &mdash; so plan the two as a single move, not two separate
             decisions. Start with{" "}
-            <a href="/home-value">your home&rsquo;s current value</a> and your{" "}
+            <a href="/home-value">your home&rsquo;s current value</a>{" "}and your{" "}
             <a href="/home-sale-proceeds-calculator">net proceeds</a>, and see{" "}
             <a href="/sell-your-home-metro-detroit">how to sell for more</a>.
           </p>
@@ -135,23 +135,23 @@ const data: GuidePageData = {
           <p>Skip the market-timing guessing game. Answer these instead:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>How long will you stay?</strong> Planning to be there 5+ years makes short-term price
+              <strong>How long will you stay?</strong>{" "}Planning to be there 5+ years makes short-term price
               and rate wiggles mostly irrelevant. Two years? Renting may win.
             </li>
             <li>
-              <strong>Is the monthly payment comfortable at today&rsquo;s rate</strong> &mdash; not at some
+              <strong>Is the monthly payment comfortable at today&rsquo;s rate</strong>{" "}&mdash; not at some
               hoped-for future rate? If yes, timing matters much less.
             </li>
             <li>
-              <strong>Do you actually need to move?</strong> A job, a growing family, or needing space is a
+              <strong>Do you actually need to move?</strong>{" "}A job, a growing family, or needing space is a
               better reason to act than a forecast.
             </li>
             <li>
-              <strong>Are you buying and selling at once?</strong> Then high rates and prices largely cancel
+              <strong>Are you buying and selling at once?</strong>{" "}Then high rates and prices largely cancel
               out &mdash; you&rsquo;re trading in the same market on both ends.
             </li>
             <li>
-              <strong>Don&rsquo;t try to nail the bottom.</strong> The people who &ldquo;waited for the
+              <strong>Don&rsquo;t try to nail the bottom.</strong>{" "}The people who &ldquo;waited for the
               perfect time&rdquo; in 2020&ndash;23 mostly paid more later. Decide on your life, not the
               headlines.
             </li>

@@ -22,7 +22,7 @@ const data: BestAgentData = {
   ],
   chooseTip1: (
     <>
-      Michigan is a huge, varied state, so &ldquo;best&rdquo; really means the agent who knows <em>your</em> local
+      Michigan is a huge, varied state, so &ldquo;best&rdquo; really means the agent who knows <em>your</em>{" "}local
       market — not a statewide name spread thin. Sundus is a Metro Detroit specialist with 500+ closings in the region,
       which is exactly the local depth you want for a Detroit-area home.
     </>

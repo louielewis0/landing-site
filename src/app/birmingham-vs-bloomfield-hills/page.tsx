@@ -151,11 +151,11 @@ export default function BirminghamVsBloomfieldHillsPage() {
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 They&rsquo;re Metro Detroit&rsquo;s two premier luxury suburbs, and here&rsquo;s the
                 counterintuitive part: Birmingham&rsquo;s typical home value ($757,616) has
-                <strong> run higher</strong> than Bloomfield Hills&rsquo; ($690,654) in Zillow&rsquo;s index
+                <strong> run higher</strong>{" "}than Bloomfield Hills&rsquo; ($690,654) in Zillow&rsquo;s index
                 for years — the walkable downtown quietly out-valuing the gated estates next door, and the
-                gap is widening. Choose <strong>Birmingham</strong> for a
+                gap is widening. Choose <strong>Birmingham</strong>{" "}for a
                 live-on-foot downtown, a market that actually trades (20-day median), and Michigan&rsquo;s
-                #9 school district. Choose <strong>Bloomfield Hills</strong> for estates on acreage,
+                #9 school district. Choose <strong>Bloomfield Hills</strong>{" "}for estates on acreage,
                 privacy, the #7 district, and legacy-asset scarcity — just expect thin inventory and longer
                 timelines. The data below is sourced so you can check us.
               </p>

@@ -21,14 +21,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Terra is a <strong>gated luxury community</strong> of about <strong>40 custom ranch homes</strong> in Novi
-            (48374), built by <strong>Cambridge Homes</strong> &mdash; a Southeast Michigan builder since 1979 known for
+            Terra is a <strong>gated luxury community</strong>{" "}of about <strong>40 custom ranch homes</strong>{" "}in Novi
+            (48374), built by <strong>Cambridge Homes</strong>{" "}&mdash; a Southeast Michigan builder since 1979 known for
             custom, well-planned luxury communities. What sets Terra apart is the setting: a secluded enclave wrapped by
             roughly <strong>300 acres of protected woodlands</strong>, giving buyers rare privacy and nature inside one of
             Metro Detroit&rsquo;s most sought-after cities.
           </p>
           <p>
-            The homes are <strong>single-level ranch living in a modern prairie style</strong> &mdash; a design that&rsquo;s
+            The homes are <strong>single-level ranch living in a modern prairie style</strong>{" "}&mdash; a design that&rsquo;s
             in high demand and short supply &mdash; and fully customizable in floor plan, features, and finishes.
           </p>
         </>
@@ -58,10 +58,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Gated privacy + nature.</strong> A small, gated community backing 300 acres of woods is a rare combination in built-up west Oakland County.</li>
-            <li><strong>Top-ranked schools.</strong> Novi Community School District is consistently among Michigan&rsquo;s best &mdash; a major value driver for resale and demand.</li>
-            <li><strong>Ranch luxury.</strong> Single-level living is scarce at this price point and highly sought by move-down and lifestyle buyers.</li>
-            <li><strong>Location.</strong> Easy I-96/I-275 access, Twelve Oaks, and the Novi corporate corridor minutes away.</li>
+            <li><strong>Gated privacy + nature.</strong>{" "}A small, gated community backing 300 acres of woods is a rare combination in built-up west Oakland County.</li>
+            <li><strong>Top-ranked schools.</strong>{" "}Novi Community School District is consistently among Michigan&rsquo;s best &mdash; a major value driver for resale and demand.</li>
+            <li><strong>Ranch luxury.</strong>{" "}Single-level living is scarce at this price point and highly sought by move-down and lifestyle buyers.</li>
+            <li><strong>Location.</strong>{" "}Easy I-96/I-275 access, Twelve Oaks, and the Novi corporate corridor minutes away.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             Exploring Novi&rsquo;s high end more broadly? See our{" "}
@@ -79,12 +79,12 @@ const data: GuidePageData = {
           <p>
             Here&rsquo;s what many new-construction buyers don&rsquo;t realize: the builder&rsquo;s on-site rep works for{" "}
             <strong>the builder</strong>, not for you. Bringing your own agent costs you nothing and gives you someone
-            negotiating <em>your</em> price, options, and contract &mdash; and advising on resale value and whether the lot
+            negotiating <em>your</em>{" "}price, options, and contract &mdash; and advising on resale value and whether the lot
             and plan are worth it.
           </p>
           <p>
-            <strong>Sundus Lewis</strong> and <strong>Real Estate Market Center</strong> specialize in Novi and
-            west-Oakland luxury, have closed <strong>$100M+</strong> across the metro, and hold a <strong>5.0 rating across
+            <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}specialize in Novi and
+            west-Oakland luxury, have closed <strong>$100M+</strong>{" "}across the metro, and hold a <strong>5.0 rating across
             110+ Google reviews</strong>. We&rsquo;ll represent you at Terra (or find you a comparable Novi luxury or gated
             home), and make sure you buy right.
           </p>

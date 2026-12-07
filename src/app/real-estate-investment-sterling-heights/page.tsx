@@ -28,7 +28,7 @@ const data: GuidePageData = {
             here than in the pricier, prestige-driven markets to the west.
           </p>
           <p>
-            It&rsquo;s also a city people <em>stay</em> in: strong, well-regarded schools (served largely by Utica
+            It&rsquo;s also a city people <em>stay</em>{" "}in: strong, well-regarded schools (served largely by Utica
             Community Schools and Warren Consolidated), established neighborhoods, parks, and shopping keep tenant demand
             and resale both durable &mdash; exactly what you want behind a long-term hold.
           </p>
@@ -40,9 +40,9 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Single-family rentals</strong> &mdash; the core play: durable family-tenant demand and the best resale. The deep brick-ranch and colonial stock rents reliably.</li>
-            <li><strong>Condos &amp; townhomes</strong> &mdash; a lower-entry option with less maintenance; verify the HOA allows rentals before you buy.</li>
-            <li><strong>Value-add / updated resales</strong> &mdash; older homes you can refresh to force equity and lift rent.</li>
+            <li><strong>Single-family rentals</strong>{" "}&mdash; the core play: durable family-tenant demand and the best resale. The deep brick-ranch and colonial stock rents reliably.</li>
+            <li><strong>Condos &amp; townhomes</strong>{" "}&mdash; a lower-entry option with less maintenance; verify the HOA allows rentals before you buy.</li>
+            <li><strong>Value-add / updated resales</strong>{" "}&mdash; older homes you can refresh to force equity and lift rent.</li>
           </ul>
           <p>
             Compare it against the broader region in our{" "}
@@ -58,12 +58,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Like most of Metro Detroit, Sterling Heights leans <strong>appreciation-plus-stability</strong> over big
+            Like most of Metro Detroit, Sterling Heights leans <strong>appreciation-plus-stability</strong>{" "}over big
             monthly cash flow &mdash; so underwrite realistically. Two numbers decide your deal:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>The uncapped tax bill.</strong> When you buy, Michigan resets the taxable value and a rental loses the homestead exemption &mdash; so your taxes run higher than the seller&rsquo;s listed bill. Always underwrite the uncapped, non-homestead number (see our <a href="/michigan-property-taxes-explained" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>property taxes guide</a>).</li>
-            <li><strong>Realistic rent.</strong> Pull true rent comps for the specific street and condition &mdash; not a Zestimate &mdash; so your cash flow is real, not hoped for.</li>
+            <li><strong>The uncapped tax bill.</strong>{" "}When you buy, Michigan resets the taxable value and a rental loses the homestead exemption &mdash; so your taxes run higher than the seller&rsquo;s listed bill. Always underwrite the uncapped, non-homestead number (see our <a href="/michigan-property-taxes-explained" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>property taxes guide</a>).</li>
+            <li><strong>Realistic rent.</strong>{" "}Pull true rent comps for the specific street and condition &mdash; not a Zestimate &mdash; so your cash flow is real, not hoped for.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>We&rsquo;ll run both for you on any property, free, before you commit.</p>
         </>
@@ -75,9 +75,9 @@ const data: GuidePageData = {
         <>
           <p>
             A good investment is bought right &mdash; the correct property, at the correct price, underwritten with the
-            correct taxes. <strong>Real Estate Market Center</strong> helps Sterling Heights and Macomb investors find
+            correct taxes. <strong>Real Estate Market Center</strong>{" "}helps Sterling Heights and Macomb investors find
             on- and off-market rentals, run honest numbers (uncapped taxes included), and avoid the deals that only{" "}
-            <em>look</em> good. <strong>Sundus Lewis</strong> and her team have closed <strong>$100M+</strong> across
+            <em>look</em>{" "}good. <strong>Sundus Lewis</strong>{" "}and her team have closed <strong>$100M+</strong>{" "}across
             Metro Detroit and hold a <strong>5.0 rating across 110+ Google reviews</strong>.
           </p>
         </>

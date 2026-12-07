@@ -32,8 +32,8 @@ const data: GuidePageData = {
         <>
           <p>
             Birmingham attracts people who want an <strong>urban lifestyle without leaving the
-            suburbs</strong> &mdash; professionals, empty-nesters, and families who value walkability,
-            dining, and a polished downtown over a big lot. It spans <a href="/birmingham-condos" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>in-town condos</a> and lofts,
+            suburbs</strong>{" "}&mdash; professionals, empty-nesters, and families who value walkability,
+            dining, and a polished downtown over a big lot. It spans <a href="/birmingham-condos" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>in-town condos</a>{" "}and lofts,
             historic homes, and multimillion-dollar Quarton Lake estates, so it works across a wide
             range &mdash; as long as walkable, upscale living is the priority.
           </p>
@@ -46,7 +46,7 @@ const data: GuidePageData = {
         <>
           <p>
             This is Birmingham&rsquo;s whole identity. <strong>Old Woodward and the surrounding
-            downtown</strong> pack chef-driven restaurants, boutiques, galleries, the Booth Park and
+            downtown</strong>{" "}pack chef-driven restaurants, boutiques, galleries, the Booth Park and
             Shain Park greens, a landmark movie theater, and genuine nightlife into a compact,
             strollable core. Few Metro Detroit suburbs offer this; it&rsquo;s the premium people pay for,
             and the reason in-town and near-town addresses hold their value.
@@ -59,7 +59,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Birmingham Public Schools</strong> &mdash; split between Groves and Seaholm high
+            <strong>Birmingham Public Schools</strong>{" "}&mdash; split between Groves and Seaholm high
             schools &mdash; is a strong, top-tier district that supports steady family demand. Which
             high school a home feeds can matter to buyers, so confirm the boundary. See{" "}
             <a href="/homes-in-birmingham-public-schools">Birmingham Public Schools: Groves vs Seaholm</a>.
@@ -72,16 +72,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The typical Birmingham home value is about <strong>$749,411</strong> &mdash; up a
+            The typical Birmingham home value is about <strong>$749,411</strong>{" "}&mdash; up a
             market-leading <strong>~6.5% year over year</strong>, the fastest appreciation of the
-            suburbs we track. True luxury inventory generally begins around <strong>$1.5M</strong> and
+            suburbs we track. True luxury inventory generally begins around <strong>$1.5M</strong>{" "}and
             climbs into the multimillions along the Quarton Lake corridor. One local reality worth
-            knowing: a large share of the high end sells <strong>off-market</strong> and never reaches
+            knowing: a large share of the high end sells <strong>off-market</strong>{" "}and never reaches
             Zillow.
           </p>
           <p>
-            <a href="/what-is-my-home-worth-birmingham">See Birmingham home values</a> &middot;{" "}
-            <a href="/luxury-homes-in-birmingham">Birmingham luxury market guide</a> &middot;{" "}
+            <a href="/what-is-my-home-worth-birmingham">See Birmingham home values</a>{" "}&middot;{" "}
+            <a href="/luxury-homes-in-birmingham">Birmingham luxury market guide</a>{" "}&middot;{" "}
             <a href="https://themiledetroit.com/markets/birmingham" target="_blank" rel="noopener noreferrer">Birmingham market trends on The Mile</a>
           </p>
         </>

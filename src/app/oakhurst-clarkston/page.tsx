@@ -21,11 +21,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Oakhurst</strong> is a private, <strong>gated golf community</strong> in the Clarkston /
+            <strong>Oakhurst</strong>{" "}is a private, <strong>gated golf community</strong>{" "}in the Clarkston /
             Independence Township area of north Oakland County, built around <strong>Oakhurst Golf &amp; Country
-            Club</strong> &mdash; an 18-hole championship course designed by acclaimed architect <strong>Arthur
-            Hills</strong> that opened in <strong>1998</strong> and is consistently recognized among Michigan&rsquo;s top
-            private courses. The residential community is a collection of <strong>custom estate homes</strong> set on
+            Club</strong>{" "}&mdash; an 18-hole championship course designed by acclaimed architect <strong>Arthur
+            Hills</strong>{" "}that opened in <strong>1998</strong>{" "}and is consistently recognized among Michigan&rsquo;s top
+            private courses. The residential community is a collection of <strong>custom estate homes</strong>{" "}set on
             wooded, rolling lots, many fronting the fairways, ponds, and wetlands that thread through the property.
           </p>
           <p>
@@ -43,7 +43,7 @@ const data: GuidePageData = {
           <p>
             Oakhurst is one of the addresses that defines the top of the <strong>Clarkston luxury market</strong>. Homes
             here are predominantly <strong>custom-built estates</strong>, and values generally run from roughly{" "}
-            <strong>$700K into the $2M+ range</strong> depending on size, lot, golf frontage, and finish &mdash; with the
+            <strong>$700K into the $2M+ range</strong>{" "}depending on size, lot, golf frontage, and finish &mdash; with the
             largest estates on premium fairway or water lots at the top of that band. Inventory inside the gate is{" "}
             <strong>thin and tightly held</strong>; at any given time only a handful of homes are actively listed, which
             is part of why so many Oakhurst sales happen quietly.
@@ -59,10 +59,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>The course</strong> &mdash; an 18-hole Arthur Hills championship layout (opened 1998), carved through wooded, rolling terrain with water and wetland features; a serious private club, not a subdivision amenity.</li>
-            <li><strong>Gated privacy</strong> &mdash; a staffed/controlled entrance and a single community spine keep Oakhurst genuinely private, which is rare in north Oakland County.</li>
-            <li><strong>Custom estates</strong> &mdash; homes are individually built on larger wooded lots, so the streetscape reads as estates in a forest rather than tract repetition.</li>
-            <li><strong>Clarkston schools &amp; location</strong> &mdash; Clarkston Community Schools is an A-rated district, and the community sits minutes from Deer Lake, Pine Knob skiing/golf/music, and I-75.</li>
+            <li><strong>The course</strong>{" "}&mdash; an 18-hole Arthur Hills championship layout (opened 1998), carved through wooded, rolling terrain with water and wetland features; a serious private club, not a subdivision amenity.</li>
+            <li><strong>Gated privacy</strong>{" "}&mdash; a staffed/controlled entrance and a single community spine keep Oakhurst genuinely private, which is rare in north Oakland County.</li>
+            <li><strong>Custom estates</strong>{" "}&mdash; homes are individually built on larger wooded lots, so the streetscape reads as estates in a forest rather than tract repetition.</li>
+            <li><strong>Clarkston schools &amp; location</strong>{" "}&mdash; Clarkston Community Schools is an A-rated district, and the community sits minutes from Deer Lake, Pine Knob skiing/golf/music, and I-75.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             Oakhurst is one of several marquee addresses in the area &mdash; see the full{" "}
@@ -80,12 +80,12 @@ const data: GuidePageData = {
           <p>
             In a community this small and private, a meaningful share of Oakhurst sales never reach a public search &mdash;
             owners value discretion, and homes often trade through agent networks before (or instead of) hitting the MLS.
-            For buyers, that means <strong>who your agent knows inside the gate</strong> decides how much you actually get
+            For buyers, that means <strong>who your agent knows inside the gate</strong>{" "}decides how much you actually get
             to see. For sellers, it means a quiet, targeted process can outperform a splashy public listing.
           </p>
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
-            north Oakland County luxury, has closed <strong>$100M+</strong> in the county, and holds a <strong>5.0 rating
+            north Oakland County luxury, has closed <strong>$100M+</strong>{" "}in the county, and holds a <strong>5.0 rating
             across 110+ Google reviews</strong>. We reach off-market Oakhurst opportunities for buyers and market estates
             here discreetly for sellers.
           </p>

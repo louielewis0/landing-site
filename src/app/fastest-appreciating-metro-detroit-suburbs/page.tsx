@@ -106,8 +106,8 @@ export default function FastestAppreciatingPage() {
             <div className="reveal" style={{ borderRadius: "var(--s-radius)", border: "1px solid rgba(217,118,47,0.3)", background: "rgba(217,118,47,0.06)", padding: 30 }}>
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                Over the year through June 2026, <strong>Birmingham</strong> led on home-value growth at
-                <strong> +6.4%</strong> (Zillow&rsquo;s smoothed index), followed by Bloomfield Hills (+4.9%)
+                Over the year through June 2026, <strong>Birmingham</strong>{" "}led on home-value growth at
+                <strong> +6.4%</strong>{" "}(Zillow&rsquo;s smoothed index), followed by Bloomfield Hills (+4.9%)
                 and Rochester Hills (+3.6%). Warren was slowest on this gauge at +1.7%. One honest caveat up
                 front: past appreciation is history, not a forecast — and the fastest-appreciating city is
                 often the priciest to enter. Use this to see where demand has been strong, then match it to
@@ -163,12 +163,12 @@ export default function FastestAppreciatingPage() {
               <h2 style={{ fontSize: "clamp(24px, 2.8vw, 32px)", marginBottom: 18 }}>What fast (and slow) actually means</h2>
               <div style={{ display: "grid", gap: 16, fontSize: 15.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 <p>
-                  <strong>Birmingham (+6.4%)</strong> leading is notable because it&rsquo;s already the priciest
+                  <strong>Birmingham (+6.4%)</strong>{" "}leading is notable because it&rsquo;s already the priciest
                   city on the list — demand at the top of the market kept pushing values up, not down. That
                   suits an equity-growth strategy for a buyer who can afford the entry.
                 </p>
                 <p>
-                  <strong>Warren (+1.7%)</strong> at the bottom of the value index is the flip side of being the
+                  <strong>Warren (+1.7%)</strong>{" "}at the bottom of the value index is the flip side of being the
                   most affordable: slower measured appreciation, but the lowest entry price and strong rental
                   demand. For a cash-flow investor, that can beat a high-appreciation city on return — which is
                   why a single percentage never decides an investment.

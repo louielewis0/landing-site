@@ -26,8 +26,8 @@ const data: GuidePageData = {
             the listings rarely spell out which you&rsquo;re looking at.
           </p>
           <ul style={{ margin: "12px 0 0", paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>True lakefront</strong> &mdash; open water on Lake St. Clair itself &mdash; is concentrated on the <strong>Grosse Pointe shore</strong> (Grosse Pointe Shores, Farms, and Park on the Wayne/south side). This is old-money estate territory: the Edsel &amp; Eleanor Ford House and the Grosse Pointe Yacht Club sit here.</li>
-            <li><strong>Canal frontage</strong> &mdash; a boat well on a man-made canal that connects out to the lake &mdash; is how most of the Macomb side gets on the water. <strong>St. Clair Shores</strong> has roughly <strong>14 miles of canals</strong>; <strong>Harrison Township</strong> is about <strong>40% water</strong> with extensive canal systems. Canal homes are a far more affordable entry to Lake St. Clair boating.</li>
+            <li><strong>True lakefront</strong>{" "}&mdash; open water on Lake St. Clair itself &mdash; is concentrated on the <strong>Grosse Pointe shore</strong>{" "}(Grosse Pointe Shores, Farms, and Park on the Wayne/south side). This is old-money estate territory: the Edsel &amp; Eleanor Ford House and the Grosse Pointe Yacht Club sit here.</li>
+            <li><strong>Canal frontage</strong>{" "}&mdash; a boat well on a man-made canal that connects out to the lake &mdash; is how most of the Macomb side gets on the water. <strong>St. Clair Shores</strong>{" "}has roughly <strong>14 miles of canals</strong>; <strong>Harrison Township</strong>{" "}is about <strong>40% water</strong>{" "}with extensive canal systems. Canal homes are a far more affordable entry to Lake St. Clair boating.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             Both let you keep a boat steps from the door. But a direct-lakefront Grosse Pointe estate and a canal home in
@@ -43,10 +43,10 @@ const data: GuidePageData = {
         <>
           <p>Whole-city median sale prices rank the market cleanly (approximate, 2026):</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Grosse Pointe Shores &mdash; ~$900K median</strong> (Movoto, Nov 2026). The priciest Grosse Pointe and the heart of the true-lakefront estate market; direct-lakefront trophy homes trade well into the millions, above the city-wide median.</li>
-            <li><strong>Grosse Pointe Park &mdash; ~$510K median</strong> (up ~14% YoY) and <strong>Grosse Pointe Farms &mdash; ~$485K median</strong> &mdash; affluent lakeshore communities in the Grosse Pointe Public Schools district.</li>
-            <li><strong>Harrison Township &mdash; ~$355K median</strong> &mdash; a boating township (Lake St. Clair Metropark, Clinton River mouth) with a mix of lakefront and canal homes.</li>
-            <li><strong>St. Clair Shores &mdash; ~$259K median</strong> (NeighborhoodScout, 2026) &mdash; the most affordable way onto the lake, mostly via canals, anchored by the Nautical Mile.</li>
+            <li><strong>Grosse Pointe Shores &mdash; ~$900K median</strong>{" "}(Movoto, Nov 2026). The priciest Grosse Pointe and the heart of the true-lakefront estate market; direct-lakefront trophy homes trade well into the millions, above the city-wide median.</li>
+            <li><strong>Grosse Pointe Park &mdash; ~$510K median</strong>{" "}(up ~14% YoY) and <strong>Grosse Pointe Farms &mdash; ~$485K median</strong>{" "}&mdash; affluent lakeshore communities in the Grosse Pointe Public Schools district.</li>
+            <li><strong>Harrison Township &mdash; ~$355K median</strong>{" "}&mdash; a boating township (Lake St. Clair Metropark, Clinton River mouth) with a mix of lakefront and canal homes.</li>
+            <li><strong>St. Clair Shores &mdash; ~$259K median</strong>{" "}(NeighborhoodScout, 2026) &mdash; the most affordable way onto the lake, mostly via canals, anchored by the Nautical Mile.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)", marginTop: 12 }}>
             These are whole-city medians that blend inland and waterfront stock &mdash; direct-lakefront and premium
@@ -61,10 +61,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Deep-water access.</strong> Lake St. Clair is naturally shallow; a maintained 30-foot shipping channel is the exception. So a <strong>dock with usable depth for a real boat</strong> is the premium feature &mdash; and the entire economic reason canal neighborhoods exist.</li>
-            <li><strong>Boating &amp; yacht culture.</strong> The lake connects Lake Huron to Lake Erie on the Great Lakes Waterway and supports a dozen-plus yacht clubs (including the Grosse Pointe Yacht Club). It&rsquo;s one of the premier boating destinations in the Great Lakes.</li>
-            <li><strong>The Nautical Mile.</strong> A mile of Jefferson Avenue in St. Clair Shores (9&ndash;10 Mile) packed with marinas, boat dealers, and waterfront dining &mdash; the amenity engine behind Macomb-side canal demand.</li>
-            <li><strong>Historic estates &amp; schools.</strong> The Grosse Pointe lakeshore carries old-money estate prestige and the Grosse Pointe Public Schools reputation; the Macomb boating cities split among Lake Shore, Lakeview, South Lake, and L&rsquo;Anse Creuse &mdash; a real factor in the price gap.</li>
+            <li><strong>Deep-water access.</strong>{" "}Lake St. Clair is naturally shallow; a maintained 30-foot shipping channel is the exception. So a <strong>dock with usable depth for a real boat</strong>{" "}is the premium feature &mdash; and the entire economic reason canal neighborhoods exist.</li>
+            <li><strong>Boating &amp; yacht culture.</strong>{" "}The lake connects Lake Huron to Lake Erie on the Great Lakes Waterway and supports a dozen-plus yacht clubs (including the Grosse Pointe Yacht Club). It&rsquo;s one of the premier boating destinations in the Great Lakes.</li>
+            <li><strong>The Nautical Mile.</strong>{" "}A mile of Jefferson Avenue in St. Clair Shores (9&ndash;10 Mile) packed with marinas, boat dealers, and waterfront dining &mdash; the amenity engine behind Macomb-side canal demand.</li>
+            <li><strong>Historic estates &amp; schools.</strong>{" "}The Grosse Pointe lakeshore carries old-money estate prestige and the Grosse Pointe Public Schools reputation; the Macomb boating cities split among Lake Shore, Lakeview, South Lake, and L&rsquo;Anse Creuse &mdash; a real factor in the price gap.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             For the estate side specifically, see our{" "}
@@ -80,16 +80,16 @@ const data: GuidePageData = {
         <>
           <p>
             The right pick depends on what you want: a <strong>trophy Grosse Pointe lakefront estate</strong>, a{" "}
-            <strong>canal home with easy lake access</strong> at a fraction of the price, or a boating-family house in
+            <strong>canal home with easy lake access</strong>{" "}at a fraction of the price, or a boating-family house in
             Harrison Township. The traps are specific &mdash; canal depth and dockability, seawall condition, flood
             insurance, and whether &ldquo;waterfront&rdquo; in a listing actually means open lake &mdash; and they decide
             resale.
           </p>
           <p>
-            <strong>Sundus Lewis</strong> and <strong>Real Estate Market Center</strong> help buyers and sellers across
+            <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}help buyers and sellers across
             both sides of Lake St. Clair, from the Grosse Pointe lakeshore to the St. Clair Shores and Harrison Township
-            canals. We&rsquo;ve closed <strong>$100M+</strong> across the metro and hold a <strong>5.0 rating across 110+
-            Google reviews</strong> &mdash; and we&rsquo;ll tell you honestly what a given dock, canal, or seawall is
+            canals. We&rsquo;ve closed <strong>$100M+</strong>{" "}across the metro and hold a <strong>5.0 rating across 110+
+            Google reviews</strong>{" "}&mdash; and we&rsquo;ll tell you honestly what a given dock, canal, or seawall is
             really worth.
           </p>
         </>

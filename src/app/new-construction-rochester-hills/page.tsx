@@ -32,9 +32,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            If you&rsquo;re set on a brand-new home <em>inside</em> Rochester Hills, set expectations early:
+            If you&rsquo;re set on a brand-new home <em>inside</em>{" "}Rochester Hills, set expectations early:
             the city has little remaining developable land, so new construction is now mostly{" "}
-            <strong>small infill projects on scattered parcels</strong> rather than big new subdivisions.
+            <strong>small infill projects on scattered parcels</strong>{" "}rather than big new subdivisions.
             That scarcity is exactly why new builds here hold value &mdash; but it also means you may need to
             move quickly or look just over the border for more options.
           </p>
@@ -47,17 +47,17 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Cambridge Knoll:</strong> a small infill community of 16 detached homes on East
+              <strong>Cambridge Knoll:</strong>{" "}a small infill community of 16 detached homes on East
               Avon Road (by Wolverine Building Company) &mdash; ranch-style, roughly 1,900&ndash;2,000 sq ft,
               priced in the mid-$500,000s.
             </li>
             <li>
-              <strong>Auburn Oaks:</strong> a newer development on Angara Drive combining ranch homes and
+              <strong>Auburn Oaks:</strong>{" "}a newer development on Angara Drive combining ranch homes and
               townhome-style condos (new attached homes from the high $500,000s), notable as a
               &ldquo;neuro-inclusive&rdquo; community &mdash; it broke ground in 2026.
             </li>
             <li>
-              <strong>Estate infill (planned):</strong> a luxury estate development has been reported for
+              <strong>Estate infill (planned):</strong>{" "}a luxury estate development has been reported for
               the city&rsquo;s northwest near the Orion Township border, with homes starting around $2M &mdash;
               though details are early and unconfirmed. We&rsquo;ll verify specifics before recommending it.
             </li>
@@ -79,11 +79,11 @@ const data: GuidePageData = {
             developable land:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Stoney Creek Crossing</strong> &mdash; a large new community (from the mid-$800,000s).</li>
-            <li><strong>Estate &amp; luxury new builds</strong> on 1&ndash;2 acre lots along the township&rsquo;s premium corridor.</li>
+            <li><strong>Stoney Creek Crossing</strong>{" "}&mdash; a large new community (from the mid-$800,000s).</li>
+            <li><strong>Estate &amp; luxury new builds</strong>{" "}on 1&ndash;2 acre lots along the township&rsquo;s premium corridor.</li>
           </ul>
           <p>
-            See our <a href="/luxury-homes-in-rochester">Rochester &amp; Oakland Township luxury guide</a> for
+            See our <a href="/luxury-homes-in-rochester">Rochester &amp; Oakland Township luxury guide</a>{" "}for
             the estate new-construction market. (Note: communities like Stoney Creek Crossing and Artemis
             Villa are in <em>Oakland Township</em>, not Rochester Hills &mdash; a common mix-up.)
           </p>
@@ -95,10 +95,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Act early.</strong> With so few homes, the best lots and floor plans go fast &mdash; getting in at pre-construction matters.</li>
-            <li><strong>Understand the legal form.</strong> Some &ldquo;detached&rdquo; new homes are set up as detached condominiums &mdash; know what the association covers.</li>
-            <li><strong>Have representation.</strong> The builder&rsquo;s sales agent works for the builder; a buyer&rsquo;s agent protects your interests on price, upgrades, and the contract.</li>
-            <li><strong>Confirm the school district</strong> for the exact parcel (Rochester vs. Avondale).</li>
+            <li><strong>Act early.</strong>{" "}With so few homes, the best lots and floor plans go fast &mdash; getting in at pre-construction matters.</li>
+            <li><strong>Understand the legal form.</strong>{" "}Some &ldquo;detached&rdquo; new homes are set up as detached condominiums &mdash; know what the association covers.</li>
+            <li><strong>Have representation.</strong>{" "}The builder&rsquo;s sales agent works for the builder; a buyer&rsquo;s agent protects your interests on price, upgrades, and the contract.</li>
+            <li><strong>Confirm the school district</strong>{" "}for the exact parcel (Rochester vs. Avondale).</li>
           </ul>
           <p>
             <a href="/best-neighborhoods-in-rochester-hills">Best neighborhoods in Rochester Hills</a>{" "}

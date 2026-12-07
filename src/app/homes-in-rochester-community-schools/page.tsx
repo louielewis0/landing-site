@@ -26,8 +26,8 @@ const data: GuidePageData = {
             Township, and Washington Township.
           </p>
           <p>
-            <strong>Here's the trap:</strong> district lines don't follow city lines. The <strong>Avondale School
-            District</strong> — headquartered in Auburn Hills — serves portions of Rochester Hills as well. That means a
+            <strong>Here's the trap:</strong>{" "}district lines don't follow city lines. The <strong>Avondale School
+            District</strong>{" "}— headquartered in Auburn Hills — serves portions of Rochester Hills as well. That means a
             home with a &ldquo;Rochester Hills, 48309&rdquo; address can be zoned to <em>Avondale, not Rochester</em>.
             Avondale is a separate, much smaller district. Buyers who assume &ldquo;Rochester Hills = Rochester
             schools&rdquo; get caught by this regularly — the only reliable answer is the parcel's actual assignment.
@@ -40,14 +40,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            RCS is ranked <strong>#5 in Michigan</strong> (Niche 2026, grade A+), serving roughly 14,900 students. What
-            sets it apart is depth: it runs <strong>three comprehensive high schools that all rate ~9/10</strong> on
+            RCS is ranked <strong>#5 in Michigan</strong>{" "}(Niche 2026, grade A+), serving roughly 14,900 students. What
+            sets it apart is depth: it runs <strong>three comprehensive high schools that all rate ~9/10</strong>{" "}on
             GreatSchools — rare consistency across every high school in one district.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Rochester Adams High School</strong> — often ranked around the #5 public high school in Michigan.</li>
-            <li><strong>Rochester High School</strong> and <strong>Stoney Creek High School</strong> — both A-rated, ~9/10, ranked within the state's top tier.</li>
-            <li><strong>Middle schools (4):</strong> Hart, Reuther, Van Hoosen, West. <strong>Elementaries (13):</strong> including University Hills, North Hill, and Musson, which rank among the state's best.</li>
+            <li><strong>Rochester Adams High School</strong>{" "}— often ranked around the #5 public high school in Michigan.</li>
+            <li><strong>Rochester High School</strong>{" "}and <strong>Stoney Creek High School</strong>{" "}— both A-rated, ~9/10, ranked within the state's top tier.</li>
+            <li><strong>Middle schools (4):</strong>{" "}Hart, Reuther, Van Hoosen, West. <strong>Elementaries (13):</strong>{" "}including University Hills, North Hill, and Musson, which rank among the state's best.</li>
           </ul>
         </>
       ),
@@ -58,9 +58,9 @@ const data: GuidePageData = {
         <>
           <p>The district covers a wide price range depending on where you land:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Rochester Hills</strong> (the largest share): median roughly <strong>$463K–$480K</strong> (2026).</li>
+            <li><strong>Rochester Hills</strong>{" "}(the largest share): median roughly <strong>$463K–$480K</strong>{" "}(2026).</li>
             <li><strong>City of Rochester</strong>: higher, with the walkable downtown micro-market commanding the district's top per-square-foot premiums (downtown medians well into the $800Ks).</li>
-            <li><strong>Oakland Township</strong> (the high end): frequently <strong>$700K to $1.3M+</strong>, with luxury new-construction communities reaching several million.</li>
+            <li><strong>Oakland Township</strong>{" "}(the high end): frequently <strong>$700K to $1.3M+</strong>, with luxury new-construction communities reaching several million.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures vary by source and month — get a real valuation for a specific home.</p>
         </>

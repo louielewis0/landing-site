@@ -39,9 +39,9 @@ const data: GuidePageData = {
         <>
           <p>Before you look at a single home, understand what kind of lake you're buying on — it drives price more than almost anything:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>All-sports lakes</strong> — no horsepower restriction. Powerboats, waterskiing, jet skis, wakeboarding all allowed. These command the biggest premium and the most demand. Examples: Cass, Union, Sylvan, Lake Orion, Lakeville, Pontiac, Maceday.</li>
-            <li><strong>No-wake / electric-only lakes</strong> — gas engines restricted or banned, for a quieter experience. They price below all-sports lakes but still above non-waterfront.</li>
-            <li><strong>Private lakes</strong> — no public boat launch; access is restricted, often through a lake association. The exclusivity commands a premium. Examples: Pine Lake, Walnut Lake, Lake Angelus.</li>
+            <li><strong>All-sports lakes</strong>{" "}— no horsepower restriction. Powerboats, waterskiing, jet skis, wakeboarding all allowed. These command the biggest premium and the most demand. Examples: Cass, Union, Sylvan, Lake Orion, Lakeville, Pontiac, Maceday.</li>
+            <li><strong>No-wake / electric-only lakes</strong>{" "}— gas engines restricted or banned, for a quieter experience. They price below all-sports lakes but still above non-waterfront.</li>
+            <li><strong>Private lakes</strong>{" "}— no public boat launch; access is restricted, often through a lake association. The exclusivity commands a premium. Examples: Pine Lake, Walnut Lake, Lake Angelus.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             Boating rules are set lake-by-lake through Michigan DNR &ldquo;Local Watercraft Controls.&rdquo; Always confirm
@@ -80,7 +80,7 @@ const data: GuidePageData = {
           </div>
           <p style={{ fontSize: 12, color: "var(--s-muted)", marginTop: 10 }}>
             Lake sizes and depths from public records; <strong>Cass Lake is the county's largest (1,280 acres) and deepest
-            (123 ft).</strong> Confirm current boating rules per lake with the Michigan DNR.
+            (123 ft).</strong>{" "}Confirm current boating rules per lake with the Michigan DNR.
           </p>
         </>
       ),
@@ -90,11 +90,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            For luxury lakefront, the top of the market concentrates on a handful of lakes: <strong>Pine Lake</strong>
-            (private, all-sports, West Bloomfield), <strong>Orchard Lake</strong> (Orchard Lake Village's most prestigious
-            address, next to Orchard Lake Country Club), <strong>Cass Lake</strong> (the largest, with the widest range of
-            high-end homes), and the private Bloomfield-area lakes — <strong>Walnut Lake</strong> (prized for water
-            clarity) and <strong>Lake Angelus</strong> (its own tiny city, the highest typical home value in Oakland
+            For luxury lakefront, the top of the market concentrates on a handful of lakes: <strong>Pine Lake</strong>{" "}
+            (private, all-sports, West Bloomfield), <strong>Orchard Lake</strong>{" "}(Orchard Lake Village's most prestigious
+            address, next to Orchard Lake Country Club), <strong>Cass Lake</strong>{" "}(the largest, with the widest range of
+            high-end homes), and the private Bloomfield-area lakes — <strong>Walnut Lake</strong>{" "}(prized for water
+            clarity) and <strong>Lake Angelus</strong>{" "}(its own tiny city, the highest typical home value in Oakland
             County). Estates on these lakes reach well into the multi-millions, and inventory is scarce.
           </p>
         </>
@@ -105,12 +105,12 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Lake type</strong> — all-sports {">"} electric-only/no-wake {">"} non-motorized. The single biggest lever.</li>
-            <li><strong>Frontage</strong> — linear feet of shoreline; more frontage, more value.</li>
-            <li><strong>Lake size and whether it's part of a chain</strong> — bigger, connected water is more desirable.</li>
-            <li><strong>Water depth and clarity</strong> — deeper, cleaner lakes (Walnut Lake is often cited for clarity) carry a premium.</li>
-            <li><strong>Seawall condition</strong> and <strong>dock / riparian rights</strong> — maintained shoreline and legal water access reduce buyer risk and add value.</li>
-            <li><strong>Lakefront vs. lake access</strong> — true frontage commands a large premium over deeded or shared access.</li>
+            <li><strong>Lake type</strong>{" "}— all-sports {">"} electric-only/no-wake {">"} non-motorized. The single biggest lever.</li>
+            <li><strong>Frontage</strong>{" "}— linear feet of shoreline; more frontage, more value.</li>
+            <li><strong>Lake size and whether it's part of a chain</strong>{" "}— bigger, connected water is more desirable.</li>
+            <li><strong>Water depth and clarity</strong>{" "}— deeper, cleaner lakes (Walnut Lake is often cited for clarity) carry a premium.</li>
+            <li><strong>Seawall condition</strong>{" "}and <strong>dock / riparian rights</strong>{" "}— maintained shoreline and legal water access reduce buyer risk and add value.</li>
+            <li><strong>Lakefront vs. lake access</strong>{" "}— true frontage commands a large premium over deeded or shared access.</li>
           </ul>
         </>
       ),

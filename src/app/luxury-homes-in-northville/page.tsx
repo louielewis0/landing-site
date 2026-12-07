@@ -32,14 +32,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Northville&rsquo;s typical home value is roughly <strong>$607,000</strong> &mdash; up about{" "}
-            <strong>5% year over year</strong> (Zillow home-value index, mid-2026) &mdash; with a recent
+            Northville&rsquo;s typical home value is roughly <strong>$607,000</strong>{" "}&mdash; up about{" "}
+            <strong>5% year over year</strong>{" "}(Zillow home-value index, mid-2026) &mdash; with a recent
             median sale price around <strong>$517,000</strong>. The city consistently ranks among the
             most desirable in Metro Detroit, and its upper end is deep: recent luxury inventory has
             carried a median around <strong>$1.19M</strong>.
           </p>
           <p>
-            One thing to know: Northville&rsquo;s <strong>luxury tier moves more slowly</strong> than its
+            One thing to know: Northville&rsquo;s <strong>luxury tier moves more slowly</strong>{" "}than its
             everyday market. Entry-level homes sell fast, but high-end listings can sit for months, so
             pricing precision matters even more at the top.
           </p>
@@ -58,15 +58,15 @@ const data: GuidePageData = {
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>~$750K&ndash;$1M (entry luxury):</strong> newer or fully updated homes in
+              <strong>~$750K&ndash;$1M (entry luxury):</strong>{" "}newer or fully updated homes in
               established subdivisions, often with 3,500&ndash;4,500 sq ft.
             </li>
             <li>
-              <strong>~$1M&ndash;$1.8M (estate tier):</strong> golf-course frontage, larger custom
+              <strong>~$1M&ndash;$1.8M (estate tier):</strong>{" "}golf-course frontage, larger custom
               homes, and the most exclusive enclaves.
             </li>
             <li>
-              <strong>$1.8M+ (trophy):</strong> the top of the market, including new construction at
+              <strong>$1.8M+ (trophy):</strong>{" "}the top of the market, including new construction at
               The Downs and custom estates.
             </li>
           </ul>
@@ -79,21 +79,21 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Northville Hills Golf Club:</strong> the marquee golf community &mdash; hundreds
+              <strong>Northville Hills Golf Club:</strong>{" "}the marquee golf community &mdash; hundreds
               of homes (largely Toll Brothers) around an <strong>Arnold Palmer&ndash;designed 18-hole
               course</strong>, with a private clubhouse, pool, and tennis.
             </li>
             <li>
-              <strong>Bella Vista:</strong> the most exclusive enclave &mdash; only about{" "}
-              <strong>13 custom Tudor/Cape estates</strong> (roughly 4,500&ndash;6,500 sq ft), typically
+              <strong>Bella Vista:</strong>{" "}the most exclusive enclave &mdash; only about{" "}
+              <strong>13 custom Tudor/Cape estates</strong>{" "}(roughly 4,500&ndash;6,500 sq ft), typically
               in the mid-$1M&rsquo;s.
             </li>
             <li>
-              <strong>Stonewater &amp; Steeplechase of Northville:</strong> established, in-demand
+              <strong>Stonewater &amp; Steeplechase of Northville:</strong>{" "}established, in-demand
               luxury subdivisions of brick colonials on generous lots.
             </li>
             <li>
-              <strong>Maybury Park Estates:</strong> executive homes beside Maybury State Park &mdash;
+              <strong>Maybury Park Estates:</strong>{" "}executive homes beside Maybury State Park &mdash;
               nature at your back door.
             </li>
           </ul>
@@ -108,11 +108,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The former <strong>Northville Downs</strong> harness track (which ran from 1944 until
-            2024) is being transformed into <strong>&ldquo;The Downs&rdquo;</strong> &mdash; a roughly
+            The former <strong>Northville Downs</strong>{" "}harness track (which ran from 1944 until
+            2024) is being transformed into <strong>&ldquo;The Downs&rdquo;</strong>{" "}&mdash; a roughly
             48-acre, ~$300M mixed-use neighborhood in the heart of town, with hundreds of new homes,
             commercial space, parks, and daylighted riverfront. <strong>Toll Brothers at The
-            Downs</strong> has been launching new luxury home collections, with early homes listed from
+            Downs</strong>{" "}has been launching new luxury home collections, with early homes listed from
             roughly <strong>$989,000 to $1.7M</strong>. For luxury buyers who want new construction
             steps from a historic downtown, it&rsquo;s one of the most significant opportunities in the
             region.
@@ -125,9 +125,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Northville Public Schools</strong> is a major draw &mdash; rated among the very best
+            <strong>Northville Public Schools</strong>{" "}is a major draw &mdash; rated among the very best
             in Michigan (Niche 2026: A+, around #2 statewide), with Northville High itself ranked near
-            the top of the state. Add a genuinely <strong>walkable historic downtown</strong> (anchored
+            the top of the state. Add a genuinely <strong>walkable historic downtown</strong>{" "}(anchored
             by the 1925 Marquis Theater), adjacency to <strong>Maybury State Park</strong>, and golf,
             and you have a rare blend of small-town character and amenity. For crime data on Northville and its
             luxury neighbors, see the{" "}

@@ -32,17 +32,17 @@ const data: GuidePageData = {
         <>
           <p>
             Depending on the source and how it&rsquo;s measured, a typical Farmington Hills home sits in roughly the{" "}
-            <strong>$375,000&ndash;$445,000</strong> range (approximate, 2026). The active-listing median was around{" "}
-            <strong>$375,000</strong> at a median <strong>$168 per square foot</strong> (Movoto, November 2026), the
-            Census-based median value was about <strong>$374,100</strong> (city-data, 2024 ACS), while
-            NeighborhoodScout&rsquo;s modeled typical value ran higher at roughly <strong>$445,000</strong> (Q1 2026).
+            <strong>$375,000&ndash;$445,000</strong>{" "}range (approximate, 2026). The active-listing median was around{" "}
+            <strong>$375,000</strong>{" "}at a median <strong>$168 per square foot</strong>{" "}(Movoto, November 2026), the
+            Census-based median value was about <strong>$374,100</strong>{" "}(city-data, 2024 ACS), while
+            NeighborhoodScout&rsquo;s modeled typical value ran higher at roughly <strong>$445,000</strong>{" "}(Q1 2026).
             Homes here are taking about <strong>44 days &mdash; roughly six weeks &mdash; to sell</strong>, and values
-            have appreciated about <strong>+3.3% over the past year</strong> and nearly <strong>+38% over five years</strong>{" "}
+            have appreciated about <strong>+3.3% over the past year</strong>{" "}and nearly <strong>+38% over five years</strong>{" "}
             (NeighborhoodScout, 2026).
           </p>
           <p>
             One thing sellers should know heading into 2026: <strong>active inventory is up sharply &mdash; roughly
-            +95% year over year</strong> to about 300 listings (Movoto, November 2026). More competition means pricing
+            +95% year over year</strong>{" "}to about 300 listings (Movoto, November 2026). More competition means pricing
             and presentation matter more than they did a year ago.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
@@ -59,9 +59,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            This trips up a lot of online estimates. <strong>Farmington Hills</strong> is a large city of about{" "}
-            <strong>84,000 residents</strong> spread over roughly 33 square miles. It completely surrounds the{" "}
-            <strong>separate, much smaller City of Farmington</strong> &mdash; a compact, historic downtown community
+            This trips up a lot of online estimates. <strong>Farmington Hills</strong>{" "}is a large city of about{" "}
+            <strong>84,000 residents</strong>{" "}spread over roughly 33 square miles. It completely surrounds the{" "}
+            <strong>separate, much smaller City of Farmington</strong>{" "}&mdash; a compact, historic downtown community
             that is its own municipality with its own market. Zillow and Redfin &ldquo;Farmington&rdquo; versus
             &ldquo;Farmington Hills&rdquo; numbers often blur the two, so a generic estimate can be off.
           </p>
@@ -69,7 +69,7 @@ const data: GuidePageData = {
             Farmington Hills itself spans several ZIP codes (48331, 48334, 48335, 48336) and a wide range of
             neighborhoods and price points &mdash; a 1960s ranch near Grand River and a newer colonial out by M-5 and
             the West Bloomfield line can both say &ldquo;Farmington Hills&rdquo; and carry very different values. Your
-            street, your subdivision, and your <em>school district</em> matter more than the city name on the estimate.
+            street, your subdivision, and your <em>school district</em>{" "}matter more than the city name on the estimate.
           </p>
         </>
       ),
@@ -80,28 +80,28 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Schools &mdash; and which district you&rsquo;re actually in.</strong> Most of the city is served
+              <strong>Schools &mdash; and which district you&rsquo;re actually in.</strong>{" "}Most of the city is served
               by <strong>Farmington Public Schools</strong>, but portions fall into neighboring districts. Because the
               boundary runs through the city, two similar homes a mile apart can feed different schools &mdash; a real
               value factor we confirm for your exact address.
             </li>
             <li>
-              <strong>Location between everything.</strong> M-5, I-696, I-275, and Grand River put Downtown Detroit,
+              <strong>Location between everything.</strong>{" "}M-5, I-696, I-275, and Grand River put Downtown Detroit,
               Novi, Southfield, Ann Arbor, and the Birmingham/Bloomfield corridor all within easy reach &mdash; rare
               central access that keeps demand broad.
             </li>
             <li>
-              <strong>Mature, wooded neighborhoods.</strong> Large lots, established tree canopy, and well-kept
+              <strong>Mature, wooded neighborhoods.</strong>{" "}Large lots, established tree canopy, and well-kept
               subdivisions give the city a settled, green feel buyers pay for &mdash; plus Heritage Park and the
               nature center.
             </li>
             <li>
-              <strong>Relative value.</strong> Farmington Hills typically prices below pricier neighbors like Novi,
+              <strong>Relative value.</strong>{" "}Farmington Hills typically prices below pricier neighbors like Novi,
               West Bloomfield, and Birmingham, so it draws move-up buyers who want Oakland County access and space for
               less &mdash; a structural demand base.
             </li>
             <li>
-              <strong>Housing mix.</strong> Condos and townhomes in the low-to-mid $200,000s, the core single-family
+              <strong>Housing mix.</strong>{" "}Condos and townhomes in the low-to-mid $200,000s, the core single-family
               market roughly <strong>$350,000&ndash;$550,000</strong>, and larger or newer homes reaching{" "}
               <strong>$650,000&ndash;$900,000+</strong>.
             </li>

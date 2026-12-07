@@ -60,7 +60,7 @@ export default function Page() {
             <>
               <p>
                 Property taxes are a bigger swing factor here than buyers expect, and they vary by county — roughly{" "}
-                <strong>1.23% in Oakland, 1.28% in Macomb, and 1.51% in Wayne</strong> as effective rates. On a $350,000
+                <strong>1.23% in Oakland, 1.28% in Macomb, and 1.51% in Wayne</strong>{" "}as effective rates. On a $350,000
                 home that&rsquo;s a difference of nearly $1,000 a year between Oakland and Wayne, which directly changes how
                 much home fits your monthly budget. The calculator pre-fills the rate by county so your number is realistic.
               </p>

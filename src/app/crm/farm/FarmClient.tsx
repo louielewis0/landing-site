@@ -106,7 +106,7 @@ export default function FarmClient() {
         </div>
         {targets.length > 0 && (
           <div className="farm-counter">
-            <b>{remaining}</b> to card
+            <b>{remaining}</b>{" "}to card
             <span> · {done} done</span>
           </div>
         )}

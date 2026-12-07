@@ -152,7 +152,7 @@ export default async function MarketUpdatePage() {
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 As of August 2026, the Metro Detroit market is still rising — but the gap between the top and
                 the bottom is widening. On Zillow&rsquo;s home-value index, all seven suburbs we track were up
-                year-over-year, from <strong>Birmingham&rsquo;s +6.5%</strong> at the hot luxury end to
+                year-over-year, from <strong>Birmingham&rsquo;s +6.5%</strong>{" "}at the hot luxury end to
                 <strong> Warren&rsquo;s +0.4%</strong>, nearly flat, at the affordable end. Homes still move
                 fast in the mid-market (Rochester Hills 14 days, Sterling Heights 15) while luxury takes longer.
                 No city is declining on the value index. Every figure below is sourced and dated. For the
@@ -263,20 +263,20 @@ export default async function MarketUpdatePage() {
               <h2 style={{ fontSize: "clamp(24px, 2.8vw, 32px)", marginBottom: 18 }}>Three things the Q3 data shows</h2>
               <div style={{ display: "grid", gap: 16, fontSize: 15.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 <p>
-                  <strong>1. The luxury end is leading.</strong> Birmingham is the clear front-runner — +6.5% on
+                  <strong>1. The luxury end is leading.</strong>{" "}Birmingham is the clear front-runner — +6.5% on
                   the value index and +13.6% on Redfin&rsquo;s median sale price. Bloomfield Hills&rsquo; value
                   index is up 4.5% too. Demand at the top of the market has stayed strong even as the affordable
                   tier cools.
                 </p>
                 <p>
-                  <strong>2. The affordable end has flattened — on value, not demand.</strong> Warren (+0.4%) and
+                  <strong>2. The affordable end has flattened — on value, not demand.</strong>{" "}Warren (+0.4%) and
                   Sterling Heights (+1.4%) posted the smallest value gains. But both still sell briskly (Warren
                   moved 483 homes in August, Sterling Heights 429), so this is prices leveling off, not buyers
                   disappearing. For a first-time buyer, flatter prices plus steady inventory is a friendlier
                   entry than a bidding frenzy.
                 </p>
                 <p>
-                  <strong>3. Speed depends on price tier.</strong> Mid-market homes still fly — Rochester Hills
+                  <strong>3. Speed depends on price tier.</strong>{" "}Mid-market homes still fly — Rochester Hills
                   14 days, Sterling Heights 15 — while luxury sits longer (Birmingham 25, Bloomfield Hills 28).
                   If you&rsquo;re selling in the mid-market, price it right and expect a fast result; at the top
                   end, plan for a longer, more curated marketing window.

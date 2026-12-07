@@ -31,11 +31,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            In the <strong>City of Rochester</strong> &mdash; the small, walkable city at the center of it
-            all &mdash; the recent median sale price is around <strong>$685,000</strong> (Redfin, mid-2026),
+            In the <strong>City of Rochester</strong>{" "}&mdash; the small, walkable city at the center of it
+            all &mdash; the recent median sale price is around <strong>$685,000</strong>{" "}(Redfin, mid-2026),
             reflecting its historic homes and premium downtown location. Just north, the estate tier
             lives in <strong>Oakland Township</strong>, where median values have been reported in the{" "}
-            <strong>$700K&ndash;$875K</strong> range &mdash; the rural, large-lot premium part of the market.
+            <strong>$700K&ndash;$875K</strong>{" "}range &mdash; the rural, large-lot premium part of the market.
           </p>
           <p>
             As in most luxury markets, the high end moves more slowly and selectively than the
@@ -52,7 +52,7 @@ const data: GuidePageData = {
             Locally, the luxury tier is generally considered to begin around <strong>$600,000</strong>,
             with the true estate segment well above that &mdash; recent Oakland Township luxury listings
             have carried a median near <strong>$1.37M</strong>, and the top active listings reach into
-            the <strong>$4M&ndash;$6M+</strong> range. (Those top figures are current listings, not
+            the <strong>$4M&ndash;$6M+</strong>{" "}range. (Those top figures are current listings, not
             closed sales; the market is defined by a handful of trophy properties at any time.) Ranges
             are indicative, not a quote for any specific home.
           </p>
@@ -66,22 +66,22 @@ const data: GuidePageData = {
           <p>The premium estate communities are concentrated in Oakland Township:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>The Vistas of Oakland:</strong> custom estate homesites on 1&ndash;2 wooded acres
+              <strong>The Vistas of Oakland:</strong>{" "}custom estate homesites on 1&ndash;2 wooded acres
               with creeks and ponds &mdash; commonly around $1M&ndash;$1.4M+.
             </li>
             <li>
-              <strong>Pinnacle Reserve:</strong> the top tier, with homes advertised well into the
+              <strong>Pinnacle Reserve:</strong>{" "}the top tier, with homes advertised well into the
               multimillions.
             </li>
             <li>
-              <strong>Stoney Creek Crossing &amp; Wynstone:</strong> large new-construction communities
+              <strong>Stoney Creek Crossing &amp; Wynstone:</strong>{" "}large new-construction communities
               (Lombardo) bringing fresh luxury inventory on generous lots.
             </li>
             <li>
-              <strong>Sorelle Estates:</strong> a smaller marketed luxury enclave.
+              <strong>Sorelle Estates:</strong>{" "}a smaller marketed luxury enclave.
             </li>
             <li>
-              <strong>Downtown Rochester&rsquo;s historic district:</strong> late-19th / early-20th-century
+              <strong>Downtown Rochester&rsquo;s historic district:</strong>{" "}late-19th / early-20th-century
               homes on tree-lined streets &mdash; a different kind of luxury, bought for walkability and
               character.
             </li>
@@ -98,8 +98,8 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The area is served by <strong>Rochester Community Schools</strong> &mdash; rated A+ and ranked
-            among the <strong>top five districts in Michigan</strong> (Niche 2026), and top-tier within
+            The area is served by <strong>Rochester Community Schools</strong>{" "}&mdash; rated A+ and ranked
+            among the <strong>top five districts in Michigan</strong>{" "}(Niche 2026), and top-tier within
             Oakland County. It serves Rochester, most of Rochester Hills, and parts of Oakland
             Township; verify the specific attendance boundary for any home. (Note: parts of nearby
             Rochester Hills can feed Avondale instead &mdash; see our{" "}
@@ -114,17 +114,17 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Downtown Rochester:</strong> 350+ shops and restaurants (around 85% independent),
-              and the famous <strong>Big, Bright Light Show</strong> &mdash; 1.2M+ lights &mdash; each
+              <strong>Downtown Rochester:</strong>{" "}350+ shops and restaurants (around 85% independent),
+              and the famous <strong>Big, Bright Light Show</strong>{" "}&mdash; 1.2M+ lights &mdash; each
               holiday season.
             </li>
             <li>
-              <strong>Trails &amp; parks:</strong> the Paint Creek Trail runs through town toward Lake
+              <strong>Trails &amp; parks:</strong>{" "}the Paint Creek Trail runs through town toward Lake
               Orion, and Stony Creek Metropark (over 4,000 acres with a large lake and beaches) sits at
               the township&rsquo;s edge.
             </li>
             <li>
-              <strong>Estate &amp; equestrian acreage:</strong> Oakland Township retains a rural, wooded,
+              <strong>Estate &amp; equestrian acreage:</strong>{" "}Oakland Township retains a rural, wooded,
               working-farm and equestrian character &mdash; the setting for its large-lot estates.
             </li>
           </ul>

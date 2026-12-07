@@ -122,9 +122,9 @@ export default function OaklandVsMacombPage() {
             <div className="reveal" style={{ borderRadius: "var(--s-radius)", border: "1px solid rgba(217,118,47,0.3)", background: "rgba(217,118,47,0.06)", padding: 30 }}>
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                The county line is one of Metro Detroit&rsquo;s sharpest divides. <strong>Oakland County</strong>
+                The county line is one of Metro Detroit&rsquo;s sharpest divides. <strong>Oakland County</strong>{" "}
                 runs pricier — the suburbs we serve there range roughly $467K–$758K — and holds four of
-                Michigan&rsquo;s top-ten school districts. <strong>Macomb County</strong> is the affordability
+                Michigan&rsquo;s top-ten school districts. <strong>Macomb County</strong>{" "}is the affordability
                 play — our cities there run roughly $204K–$316K, with a top-75 district (Utica) on Sterling
                 Heights&rsquo; north side. Choose Oakland for top schools and prestige; choose Macomb for value
                 and a lower payment. One honest note: this compares the seven suburbs we work, not every city

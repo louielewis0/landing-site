@@ -146,10 +146,10 @@ export default function BudgetLadderPage() {
             <div className="reveal" style={{ borderRadius: "var(--s-radius)", border: "1px solid rgba(217,118,47,0.3)", background: "rgba(217,118,47,0.06)", padding: 30 }}>
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                Your budget maps cleanly onto specific suburbs. Roughly: <strong>$200K</strong> centers on
-                Warren, <strong>$300K</strong> on Sterling Heights, <strong>$450–480K</strong> on the family
-                tier of West Bloomfield, Troy, and Rochester Hills, <strong>~$690K</strong> on Bloomfield
-                Hills, and <strong>~$760K</strong> on Birmingham. Those are typical home values (Zillow, June
+                Your budget maps cleanly onto specific suburbs. Roughly: <strong>$200K</strong>{" "}centers on
+                Warren, <strong>$300K</strong>{" "}on Sterling Heights, <strong>$450–480K</strong>{" "}on the family
+                tier of West Bloomfield, Troy, and Rochester Hills, <strong>~$690K</strong>{" "}on Bloomfield
+                Hills, and <strong>~$760K</strong>{" "}on Birmingham. Those are typical home values (Zillow, June
                 2026) — midpoints, not limits — so each city has homes above and below. Below, every city on
                 the ladder, low to high, with what the budget actually gets you.
               </p>

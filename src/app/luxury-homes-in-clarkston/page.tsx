@@ -21,16 +21,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Most of Clarkston&rsquo;s luxury inventory sits in <strong>Independence Township</strong> (the broader
+            Most of Clarkston&rsquo;s luxury inventory sits in <strong>Independence Township</strong>{" "}(the broader
             Clarkston area, ~36,700 residents) rather than the tiny historic <strong>Village of Clarkston</strong>{" "}
             (~900 residents). The area&rsquo;s typical home value runs in the{" "}
-            <strong>high $300,000s to low $400,000s</strong> (Zillow/Redfin, 2026, approximate) &mdash; but that blends
+            <strong>high $300,000s to low $400,000s</strong>{" "}(Zillow/Redfin, 2026, approximate) &mdash; but that blends
             ordinary subdivisions with the estates that define the high end.
           </p>
           <p>
             The <strong>luxury tier generally begins around $1 million</strong>, where inventory thins to a few dozen
             active listings at any time, and estate-level homes run roughly <strong>$1.25M to $2.9M</strong>, with the
-            finest <strong>Deer Lake</strong> lakefront reaching about <strong>$3 million</strong>. This is a land,
+            finest <strong>Deer Lake</strong>{" "}lakefront reaching about <strong>$3 million</strong>. This is a land,
             water, and privacy market &mdash; wooded acreage, lake frontage, and country-club living within a short drive
             of Birmingham and the I-75 corridor.
           </p>
@@ -44,9 +44,9 @@ const data: GuidePageData = {
         <>
           <p>Indicative tiers &mdash; a working map, not a guarantee for any specific home:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>~$700K&ndash;$1M (entry luxury):</strong> larger newer homes and renovated estates off the water, often with lake access or near Oakhurst.</li>
-            <li><strong>~$1M&ndash;$2M (estate tier):</strong> custom homes on wooded acreage, gated-golf residences in Oakhurst, and smaller lakefront or lake-access properties.</li>
-            <li><strong>~$2M&ndash;$3M (trophy lakefront):</strong> prime <strong>Deer Lake</strong> frontage &mdash; large custom estates with private docks on the 137-acre all-sports lake, Clarkston&rsquo;s most coveted addresses.</li>
+            <li><strong>~$700K&ndash;$1M (entry luxury):</strong>{" "}larger newer homes and renovated estates off the water, often with lake access or near Oakhurst.</li>
+            <li><strong>~$1M&ndash;$2M (estate tier):</strong>{" "}custom homes on wooded acreage, gated-golf residences in Oakhurst, and smaller lakefront or lake-access properties.</li>
+            <li><strong>~$2M&ndash;$3M (trophy lakefront):</strong>{" "}prime <strong>Deer Lake</strong>{" "}frontage &mdash; large custom estates with private docks on the 137-acre all-sports lake, Clarkston&rsquo;s most coveted addresses.</li>
           </ul>
         </>
       ),
@@ -56,10 +56,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Deer Lake</strong> &mdash; the crown-jewel address: a 137-acre all-sports lake ringed by estate frontage. Lakefront commands a steep premium over comparable inland homes.</li>
-            <li><strong>Oakhurst</strong> &mdash; a private, <strong>gated golf community</strong> built around an 18-hole Arthur Hills course (opened 1998), recognized among Michigan&rsquo;s top private courses. Guard-gated living and estate homes.</li>
-            <li><strong>Pine Knob</strong> &mdash; the ski hill, 27-hole golf, and the legendary outdoor music theatre, all minutes away &mdash; a rare year-round recreation cluster.</li>
-            <li><strong>Schools &amp; village</strong> &mdash; Clarkston Community Schools is A-rated (roughly top-50 in Michigan on Niche, 2026), and the historic, walkable <strong>Village of Clarkston</strong> &mdash; 100+ historic structures along Main Street and Depot Road &mdash; is the area&rsquo;s brand anchor.</li>
+            <li><strong>Deer Lake</strong>{" "}&mdash; the crown-jewel address: a 137-acre all-sports lake ringed by estate frontage. Lakefront commands a steep premium over comparable inland homes.</li>
+            <li><strong>Oakhurst</strong>{" "}&mdash; a private, <strong>gated golf community</strong>{" "}built around an 18-hole Arthur Hills course (opened 1998), recognized among Michigan&rsquo;s top private courses. Guard-gated living and estate homes.</li>
+            <li><strong>Pine Knob</strong>{" "}&mdash; the ski hill, 27-hole golf, and the legendary outdoor music theatre, all minutes away &mdash; a rare year-round recreation cluster.</li>
+            <li><strong>Schools &amp; village</strong>{" "}&mdash; Clarkston Community Schools is A-rated (roughly top-50 in Michigan on Niche, 2026), and the historic, walkable <strong>Village of Clarkston</strong>{" "}&mdash; 100+ historic structures along Main Street and Depot Road &mdash; is the area&rsquo;s brand anchor.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             For the broader picture, see our{" "}
@@ -82,7 +82,7 @@ const data: GuidePageData = {
           </p>
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
-            north Oakland luxury, has closed <strong>$100M+</strong> in the county, and holds a <strong>5.0 rating across
+            north Oakland luxury, has closed <strong>$100M+</strong>{" "}in the county, and holds a <strong>5.0 rating across
             110+ Google reviews</strong>. We reach off-market Deer Lake and Oakhurst opportunities for buyers and market
             Clarkston estates discreetly for sellers.
           </p>

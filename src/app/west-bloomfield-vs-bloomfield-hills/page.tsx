@@ -124,9 +124,9 @@ export default function WestBloomfieldVsBloomfieldHillsPage() {
             <div className="reveal" style={{ borderRadius: "var(--s-radius)", border: "1px solid rgba(217,118,47,0.3)", background: "rgba(217,118,47,0.06)", padding: 30 }}>
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                They share a name and a county, and that&rsquo;s about it. <strong>Bloomfield Hills</strong> is
+                They share a name and a county, and that&rsquo;s about it. <strong>Bloomfield Hills</strong>{" "}is
                 a tiny estate city — about 4,460 residents, a typical home value near $690,654, and
-                Michigan&rsquo;s #7 school district. <strong>West Bloomfield</strong> is a large lake-filled
+                Michigan&rsquo;s #7 school district. <strong>West Bloomfield</strong>{" "}is a large lake-filled
                 township — about 65,888 residents, a typical value near $466,635 (roughly $224K less), lakes
                 everywhere, and the #30 district. If you&rsquo;re comparing them for the same purchase,
                 you&rsquo;re usually comparing two different lifestyles at two different budgets. Everything

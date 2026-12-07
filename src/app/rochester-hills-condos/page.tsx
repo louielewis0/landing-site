@@ -33,7 +33,7 @@ const data: GuidePageData = {
           <p>
             With single-family medians near <strong>$480,000</strong>, condos are the most attainable way
             into Rochester Hills and its highly rated schools. Prices run roughly{" "}
-            <strong>$130,000 to $535,000</strong>, with a median list around <strong>$315,000</strong> and
+            <strong>$130,000 to $535,000</strong>, with a median list around <strong>$315,000</strong>{" "}and
             entry units starting in the mid-$200,000s. Rental demand is strong too &mdash; condo rents
             commonly run about $2,100&ndash;$2,750/month &mdash; which draws investors alongside owner-occupants.
           </p>
@@ -47,24 +47,24 @@ const data: GuidePageData = {
           <p>Rochester Hills has condo options for nearly every buyer:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Large established communities:</strong> Kings Cove (one of the largest, ~399 units),
+              <strong>Large established communities:</strong>{" "}Kings Cove (one of the largest, ~399 units),
               Streamwood Estates, Barclay Square, Meadowfield, Stratford Manor, and Oakwood Park &mdash; the
               backbone of the attainable market.
             </li>
             <li>
-              <strong>55+ / senior living:</strong> Bellbrook offers single-level 62+ ranch condos
+              <strong>55+ / senior living:</strong>{" "}Bellbrook offers single-level 62+ ranch condos
               (around the low-$300Ks) &mdash; a popular, maintenance-free downsizing option.
             </li>
             <li>
-              <strong>Luxury condos:</strong> Breckenridge offers upscale &ldquo;duet&rdquo; condos for buyers who
+              <strong>Luxury condos:</strong>{" "}Breckenridge offers upscale &ldquo;duet&rdquo; condos for buyers who
               want new, low-maintenance luxury without a full estate.
             </li>
             <li>
-              <strong>Near Oakland University:</strong> Oakbrook Ridge and Barrington Park sit close to
+              <strong>Near Oakland University:</strong>{" "}Oakbrook Ridge and Barrington Park sit close to
               OU, with strong rental demand &mdash; popular with young professionals and investors.
             </li>
             <li>
-              <strong>New attached construction:</strong> Auburn Oaks is bringing new townhomes (from the
+              <strong>New attached construction:</strong>{" "}Auburn Oaks is bringing new townhomes (from the
               high $500,000s) &mdash; a rarity in a largely built-out city.
             </li>
           </ul>
@@ -80,10 +80,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Downsizers &amp; empty-nesters</strong> wanting to stay in the Rochester area and its schools with far less upkeep.</li>
-            <li><strong>55+/seniors</strong> seeking single-level, maintenance-free ranch condos (Bellbrook and similar).</li>
-            <li><strong>First-time &amp; value buyers</strong> who want into a top-schools city at an attainable price.</li>
-            <li><strong>Investors &amp; young professionals</strong> drawn by rental demand, especially near Oakland University.</li>
+            <li><strong>Downsizers &amp; empty-nesters</strong>{" "}wanting to stay in the Rochester area and its schools with far less upkeep.</li>
+            <li><strong>55+/seniors</strong>{" "}seeking single-level, maintenance-free ranch condos (Bellbrook and similar).</li>
+            <li><strong>First-time &amp; value buyers</strong>{" "}who want into a top-schools city at an attainable price.</li>
+            <li><strong>Investors &amp; young professionals</strong>{" "}drawn by rental demand, especially near Oakland University.</li>
           </ul>
         </>
       ),
@@ -93,13 +93,13 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Review the HOA</strong> &mdash; dues, what they cover, rules, and the association&rsquo;s reserves vary widely by community.</li>
-            <li><strong>Check rental rules</strong> if you&rsquo;re an investor &mdash; some communities cap or restrict leasing.</li>
-            <li><strong>Confirm the school district</strong> &mdash; most of the city is Rochester schools, but the southwest feeds Avondale.</li>
-            <li><strong>Verify the municipality</strong> for edge communities that straddle the Rochester line.</li>
+            <li><strong>Review the HOA</strong>{" "}&mdash; dues, what they cover, rules, and the association&rsquo;s reserves vary widely by community.</li>
+            <li><strong>Check rental rules</strong>{" "}if you&rsquo;re an investor &mdash; some communities cap or restrict leasing.</li>
+            <li><strong>Confirm the school district</strong>{" "}&mdash; most of the city is Rochester schools, but the southwest feeds Avondale.</li>
+            <li><strong>Verify the municipality</strong>{" "}for edge communities that straddle the Rochester line.</li>
           </ul>
           <p>
-            <a href="/what-is-my-home-worth-rochester-hills">See Rochester Hills home values</a> &middot;{" "}
+            <a href="/what-is-my-home-worth-rochester-hills">See Rochester Hills home values</a>{" "}&middot;{" "}
             <a href="/best-neighborhoods-in-rochester-hills">Best neighborhoods in Rochester Hills</a>
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

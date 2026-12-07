@@ -22,10 +22,10 @@ const data: GuidePageData = {
         <>
           <p>West Bloomfield Township is built around its lakes, and the specific lake is the single biggest price driver:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Pine Lake</strong> (395 acres, private, all-sports) — the most exclusive and highest-priced lake in the area, its shoreline lined with high-end estates. Lakefront runs roughly <strong>$760K to $6M+</strong>.</li>
-            <li><strong>Cass Lake</strong> (1,280 acres — Oakland County's largest and deepest lake, public, all-sports) — the most varied housing on the water, shared with Waterford, Keego Harbor, and Orchard Lake Village. Lakefront broadly runs <strong>~$600K to $3M+</strong>.</li>
-            <li><strong>Walnut Lake</strong> (232 acres, private, all-sports, no public access) — prized for water clarity and privacy; straddles West Bloomfield and Bloomfield townships. Lakefront roughly <strong>$1.1M to $4.7M</strong>.</li>
-            <li><strong>Upper Straits, Middle Straits & Lower Straits</strong> (private, all-sports) — part of the western lake chain; upscale, with limited inventory.</li>
+            <li><strong>Pine Lake</strong>{" "}(395 acres, private, all-sports) — the most exclusive and highest-priced lake in the area, its shoreline lined with high-end estates. Lakefront runs roughly <strong>$760K to $6M+</strong>.</li>
+            <li><strong>Cass Lake</strong>{" "}(1,280 acres — Oakland County's largest and deepest lake, public, all-sports) — the most varied housing on the water, shared with Waterford, Keego Harbor, and Orchard Lake Village. Lakefront broadly runs <strong>~$600K to $3M+</strong>.</li>
+            <li><strong>Walnut Lake</strong>{" "}(232 acres, private, all-sports, no public access) — prized for water clarity and privacy; straddles West Bloomfield and Bloomfield townships. Lakefront roughly <strong>$1.1M to $4.7M</strong>.</li>
+            <li><strong>Upper Straits, Middle Straits & Lower Straits</strong>{" "}(private, all-sports) — part of the western lake chain; upscale, with limited inventory.</li>
           </ul>
           <p style={{ fontSize: 12.5, color: "var(--s-muted)" }}>
             Prices are directional, from 2025–2026 listings. Lake sizes/types are verified where possible; confirm a
@@ -53,11 +53,11 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Lake type.</strong> All-sports lakes (unrestricted motorboats, waterskiing) command the biggest premium over no-wake or non-motorized water. Nearly all of West Bloomfield's desirable lakes are all-sports.</li>
-            <li><strong>Frontage.</strong> Linear feet of shoreline is a primary price driver — more frontage, more value.</li>
-            <li><strong>Lakefront vs. lake access.</strong> True lakefront carries roughly a 40–200% premium over comparable off-lake homes; deeded or shared lake access runs well below true frontage.</li>
-            <li><strong>Shoreline improvements.</strong> A permitted, maintained seawall or rip-rap, plus docks and boat lifts, add value by reducing a buyer's risk and cost.</li>
-            <li><strong>Riparian/dock rights</strong> and the prestige of the specific lake round out the equation.</li>
+            <li><strong>Lake type.</strong>{" "}All-sports lakes (unrestricted motorboats, waterskiing) command the biggest premium over no-wake or non-motorized water. Nearly all of West Bloomfield's desirable lakes are all-sports.</li>
+            <li><strong>Frontage.</strong>{" "}Linear feet of shoreline is a primary price driver — more frontage, more value.</li>
+            <li><strong>Lakefront vs. lake access.</strong>{" "}True lakefront carries roughly a 40–200% premium over comparable off-lake homes; deeded or shared lake access runs well below true frontage.</li>
+            <li><strong>Shoreline improvements.</strong>{" "}A permitted, maintained seawall or rip-rap, plus docks and boat lifts, add value by reducing a buyer's risk and cost.</li>
+            <li><strong>Riparian/dock rights</strong>{" "}and the prestige of the specific lake round out the equation.</li>
           </ul>
         </>
       ),
@@ -67,9 +67,9 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Pine Lake Estates</strong> — about 280 homes running from Pine Lake north toward Lone Pine Rd, with a mandatory association and a private beach association.</li>
-            <li><strong>Wyndham Pointe</strong> — roughly 188 newer homes between Walnut Lake and Maple roads (a neighborhood near Walnut Lake, not all direct lakefront).</li>
-            <li><strong>Woodcliff on the Lake</strong> — a condo community on Morris Lake (a smaller West Bloomfield lake), not Cass Lake as is sometimes assumed.</li>
+            <li><strong>Pine Lake Estates</strong>{" "}— about 280 homes running from Pine Lake north toward Lone Pine Rd, with a mandatory association and a private beach association.</li>
+            <li><strong>Wyndham Pointe</strong>{" "}— roughly 188 newer homes between Walnut Lake and Maple roads (a neighborhood near Walnut Lake, not all direct lakefront).</li>
+            <li><strong>Woodcliff on the Lake</strong>{" "}— a condo community on Morris Lake (a smaller West Bloomfield lake), not Cass Lake as is sometimes assumed.</li>
           </ul>
         </>
       ),
@@ -79,10 +79,10 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            West Bloomfield Township is split among <strong>seven school districts</strong> — West Bloomfield, Farmington,
+            West Bloomfield Township is split among <strong>seven school districts</strong>{" "}— West Bloomfield, Farmington,
             Walled Lake, Waterford, Bloomfield Hills, Birmingham, and Pontiac — more than any other community in Oakland
             County. Because the lines cut across the township, <strong>two lakefront homes on the same lake can feed
-            entirely different districts.</strong> Never assume the district from the town or the lake; verify it by the
+            entirely different districts.</strong>{" "}Never assume the district from the town or the lake; verify it by the
             specific address. We confirm it on every lakefront listing before our clients offer.
           </p>
         </>

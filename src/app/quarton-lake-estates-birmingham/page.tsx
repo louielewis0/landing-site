@@ -33,10 +33,10 @@ const data: GuidePageData = {
         <>
           <p>
             Quarton Lake Estates is the crown jewel of Birmingham &mdash; a pocket of <strong>historic
-            estates on large lots</strong> wrapped around <strong>Quarton Lake</strong> and the Rouge
+            estates on large lots</strong>{" "}wrapped around <strong>Quarton Lake</strong>{" "}and the Rouge
             River park corridor, with resident access to the lake and its walking paths. What sets it
             apart from other luxury enclaves in the region is rare: you get genuine estate character{" "}
-            <em>and</em> the ability to walk to Old Woodward&rsquo;s dining and shops. That combination is
+            <em>and</em>{" "}the ability to walk to Old Woodward&rsquo;s dining and shops. That combination is
             unusual anywhere in Metro Detroit.
           </p>
         </>
@@ -48,19 +48,19 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>The lake &amp; the setting:</strong> Quarton Lake and the surrounding park corridor
+              <strong>The lake &amp; the setting:</strong>{" "}Quarton Lake and the surrounding park corridor
               give the neighborhood a green, private, resort-like feel in the heart of the city.
             </li>
             <li>
-              <strong>Historic, architecturally significant homes</strong> on large lots &mdash; many
+              <strong>Historic, architecturally significant homes</strong>{" "}on large lots &mdash; many
               preserved, many rebuilt to estate standard.
             </li>
             <li>
-              <strong>Walkable prestige:</strong> estate living that&rsquo;s still steps from downtown &mdash; the
+              <strong>Walkable prestige:</strong>{" "}estate living that&rsquo;s still steps from downtown &mdash; the
               single biggest reason buyers pay a premium here.
             </li>
             <li>
-              <strong>Birmingham Public Schools</strong> (Seaholm and Groves) adds to long-term demand.
+              <strong>Birmingham Public Schools</strong>{" "}(Seaholm and Groves) adds to long-term demand.
             </li>
           </ul>
         </>
@@ -73,13 +73,13 @@ const data: GuidePageData = {
           <p>
             This is the top of Birmingham&rsquo;s market. The neighborhood&rsquo;s median sits around{" "}
             <strong>$1.9 million</strong>, with homes commonly listed from roughly <strong>$1.2M into
-            the multi-millions</strong> for the largest lakefront and estate properties. Values turn on
+            the multi-millions</strong>{" "}for the largest lakefront and estate properties. Values turn on
             lot size, lake proximity, architecture, and finish level &mdash; each home is effectively comped
             on its own.
           </p>
           <p>
             A key market reality: as with Birmingham&rsquo;s high end generally,{" "}
-            <strong>a meaningful share of Quarton Lake activity happens off-market</strong> &mdash; the best
+            <strong>a meaningful share of Quarton Lake activity happens off-market</strong>{" "}&mdash; the best
             homes are often sold quietly, agent to agent, and never hit Zillow.
           </p>
         </>
@@ -91,11 +91,11 @@ const data: GuidePageData = {
         <>
           <p>
             Because inventory is scarce, pricing is bespoke, and much of it trades privately, this is a
-            market where a <strong>connected local broker matters most</strong> &mdash; to see off-market
+            market where a <strong>connected local broker matters most</strong>{" "}&mdash; to see off-market
             homes as a buyer, and to reach the right buyers discreetly as a seller.
           </p>
           <p>
-            <a href="/luxury-homes-in-birmingham">See the full Birmingham luxury market</a> &middot;{" "}
+            <a href="/luxury-homes-in-birmingham">See the full Birmingham luxury market</a>{" "}&middot;{" "}
             <a href="/what-is-my-home-worth-birmingham">What&rsquo;s your Birmingham home worth?</a>
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

@@ -25,13 +25,13 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Selling <strong>as-is</strong> means you&rsquo;re selling the home in its current condition and{" "}
-            <strong>won&rsquo;t make repairs</strong> or offer repair credits. The buyer takes the property with
+            Selling <strong>as-is</strong>{" "}means you&rsquo;re selling the home in its current condition and{" "}
+            <strong>won&rsquo;t make repairs</strong>{" "}or offer repair credits. The buyer takes the property with
             whatever it needs. It&rsquo;s a completely normal, legal way to sell &mdash; and for an inherited home, a
             dated house, or one that needs work, it&rsquo;s often the smartest path.
           </p>
           <p>
-            Two things to know. First, <strong>as-is does not remove your disclosure duty</strong> &mdash; Michigan
+            Two things to know. First, <strong>as-is does not remove your disclosure duty</strong>{" "}&mdash; Michigan
             still requires a{" "}
             <a href="/michigan-seller-disclosure-requirements" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Seller&rsquo;s Disclosure Statement</a>{" "}
             on most sales, and you can&rsquo;t hide a known defect. Second, buyers can still inspect &mdash; they just
@@ -46,18 +46,18 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            When a home needs work, the first calls people get are from <strong>cash investors</strong> &mdash; the
+            When a home needs work, the first calls people get are from <strong>cash investors</strong>{" "}&mdash; the
             &ldquo;we buy houses&rdquo; signs and &ldquo;sell my house fast&rdquo; ads. They&rsquo;re convenient, but
             convenience is expensive: these buyers typically pay <strong>50&ndash;70% of market value</strong>, because
-            their whole business model is buying low, doing the work, and reselling for the spread <em>you</em> left
+            their whole business model is buying low, doing the work, and reselling for the spread <em>you</em>{" "}left
             on the table.
           </p>
           <p>
-            Here&rsquo;s what most sellers don&rsquo;t realize: you can sell <strong>as-is on the open market</strong> too.
-            There is huge demand from <strong>everyday buyers, flippers, and investors</strong> competing for homes
-            that need work &mdash; especially in strong Metro Detroit areas. Expose the home to <em>all</em> of them
+            Here&rsquo;s what most sellers don&rsquo;t realize: you can sell <strong>as-is on the open market</strong>{" "}too.
+            There is huge demand from <strong>everyday buyers, flippers, and investors</strong>{" "}competing for homes
+            that need work &mdash; especially in strong Metro Detroit areas. Expose the home to <em>all</em>{" "}of them
             instead of one lowball cash buyer, and the price goes up. Even after a little more time and a standard
-            commission, as-is-on-market sellers routinely <strong>net tens of thousands more</strong> than they would
+            commission, as-is-on-market sellers routinely <strong>net tens of thousands more</strong>{" "}than they would
             have from the first cash offer.
           </p>
         </>
@@ -67,13 +67,13 @@ const data: GuidePageData = {
       heading: "How we sell your house as-is for more",
       body: (
         <>
-          <p><strong>Real Estate Market Center</strong> runs an as-is sale to maximize your net, not just your speed:</p>
+          <p><strong>Real Estate Market Center</strong>{" "}runs an as-is sale to maximize your net, not just your speed:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Price it right for condition</strong> &mdash; using real comparable sales, so it draws competing offers instead of sitting.</li>
-            <li><strong>Market to the full buyer pool</strong> &mdash; MLS, investors, flippers, and retail buyers who <em>want</em> a project, so multiple parties bid.</li>
-            <li><strong>No prep required</strong> &mdash; no repairs, no cleanout, no staging; leave what you don&rsquo;t want and we handle the rest.</li>
-            <li><strong>Handle disclosure correctly</strong> &mdash; so you&rsquo;re protected and the deal doesn&rsquo;t fall apart later.</li>
-            <li><strong>Vet the cash offers you do get</strong> &mdash; and tell you honestly when one is actually a good deal.</li>
+            <li><strong>Price it right for condition</strong>{" "}&mdash; using real comparable sales, so it draws competing offers instead of sitting.</li>
+            <li><strong>Market to the full buyer pool</strong>{" "}&mdash; MLS, investors, flippers, and retail buyers who <em>want</em>{" "}a project, so multiple parties bid.</li>
+            <li><strong>No prep required</strong>{" "}&mdash; no repairs, no cleanout, no staging; leave what you don&rsquo;t want and we handle the rest.</li>
+            <li><strong>Handle disclosure correctly</strong>{" "}&mdash; so you&rsquo;re protected and the deal doesn&rsquo;t fall apart later.</li>
+            <li><strong>Vet the cash offers you do get</strong>{" "}&mdash; and tell you honestly when one is actually a good deal.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             We help sellers across <strong>Warren, Sterling Heights, Madison Heights, Rochester Hills, Troy,
@@ -91,11 +91,11 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Inherited or estate homes</strong> you don&rsquo;t want to pour money into.</li>
-            <li><strong>Dated homes</strong> that would need a full renovation to show &ldquo;retail.&rdquo;</li>
-            <li><strong>Homes with deferred maintenance</strong> &mdash; roof, mechanicals, foundation &mdash; where repairs would cost more than they return.</li>
+            <li><strong>Inherited or estate homes</strong>{" "}you don&rsquo;t want to pour money into.</li>
+            <li><strong>Dated homes</strong>{" "}that would need a full renovation to show &ldquo;retail.&rdquo;</li>
+            <li><strong>Homes with deferred maintenance</strong>{" "}&mdash; roof, mechanicals, foundation &mdash; where repairs would cost more than they return.</li>
             <li><strong>Fire, water, or storm damage</strong>, where restoring first isn&rsquo;t worth it.</li>
-            <li><strong>Any situation where speed and simplicity matter</strong> &mdash; divorce, relocation, downsizing, or a tough tenant.</li>
+            <li><strong>Any situation where speed and simplicity matter</strong>{" "}&mdash; divorce, relocation, downsizing, or a tough tenant.</li>
           </ul>
           <p>
             Not sure whether to sell as-is or fix a few things first? We&rsquo;ll tell you &mdash; sometimes a $2,000

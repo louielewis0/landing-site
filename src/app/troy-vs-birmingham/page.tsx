@@ -168,11 +168,11 @@ export default function TroyVsBirminghamPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 These two aren&rsquo;t close on price: Birmingham&rsquo;s typical home value was about{" "}
-                <strong>$285,000 higher</strong> than Troy&rsquo;s in June 2026 (Zillow), and it appreciated
-                faster on both gauges. Choose <strong>Birmingham</strong> if you&rsquo;re buying the
+                <strong>$285,000 higher</strong>{" "}than Troy&rsquo;s in June 2026 (Zillow), and it appreciated
+                faster on both gauges. Choose <strong>Birmingham</strong>{" "}if you&rsquo;re buying the
                 walkable Old Woodward downtown — restaurants and shops on foot, one of the few truly
                 walkable cores in Michigan — and you want the hottest resale market of the pair. Choose{" "}
-                <strong>Troy</strong> if you want Michigan&rsquo;s <strong>#3 school district</strong>{" "}
+                <strong>Troy</strong>{" "}if you want Michigan&rsquo;s <strong>#3 school district</strong>{" "}
                 (Niche, 2026) at roughly 60% of Birmingham&rsquo;s price, plus the Big Beaver corporate
                 corridor and I-75 commutes. Honest framing: Birmingham&rsquo;s premium is a lifestyle
                 purchase, not a schools upgrade — Troy&rsquo;s #3 beats Birmingham&rsquo;s #9. Our office is

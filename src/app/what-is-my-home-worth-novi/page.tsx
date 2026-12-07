@@ -32,9 +32,9 @@ const data: GuidePageData = {
         <>
           <p>
             As of the latest sourced data, the typical Novi home value is about{" "}
-            <strong>$476,700</strong>, up <strong>~3.2% year over year</strong> (Zillow home-value
+            <strong>$476,700</strong>, up <strong>~3.2% year over year</strong>{" "}(Zillow home-value
             index). But that city-wide number hides a real split: <strong>west Novi (the 48374 ZIP)</strong>{" "}
-            carries a median around <strong>$688,000</strong> with its gated estates and newer
+            carries a median around <strong>$688,000</strong>{" "}with its gated estates and newer
             construction, while the east side runs in the mid-$400,000s. The market is fast &mdash; homes
             often go pending in about a week.
           </p>
@@ -47,20 +47,20 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Schools &mdash; #1 in Michigan.</strong> Novi Community Schools ranked #1 statewide
+              <strong>Schools &mdash; #1 in Michigan.</strong>{" "}Novi Community Schools ranked #1 statewide
               (Niche 2026), a primary driver of demand and value. But verify the boundary: parts of the
               city feed Northville or Walled Lake instead.
             </li>
             <li>
-              <strong>Location on the map.</strong> West Novi (48374), with gated communities like
+              <strong>Location on the map.</strong>{" "}West Novi (48374), with gated communities like
               Bellagio and newer builds, commands the premium; the east side is more attainable.
             </li>
             <li>
-              <strong>New construction &amp; estates.</strong> Active luxury building and resort-style
+              <strong>New construction &amp; estates.</strong>{" "}Active luxury building and resort-style
               lake living (Island Lake) support the high end.
             </li>
             <li>
-              <strong>Amenities &amp; access.</strong> Twelve Oaks, a standout dining scene, and I-96/M-5
+              <strong>Amenities &amp; access.</strong>{" "}Twelve Oaks, a standout dining scene, and I-96/M-5
               access keep demand broad.
             </li>
           </ul>
@@ -74,7 +74,7 @@ const data: GuidePageData = {
           <p>
             Yes, for well-prepared homes. Values are up, buyer demand (especially from families
             chasing the #1 schools) is deep, and the market moves fast. The key in Novi is pricing to
-            your <em>exact</em> location and school boundary &mdash; because east-vs-west and the district
+            your <em>exact</em>{" "}location and school boundary &mdash; because east-vs-west and the district
             split can swing value significantly, a generic estimate is often well off.
           </p>
         </>
@@ -90,7 +90,7 @@ const data: GuidePageData = {
             broker-verified range within 24 hours.
           </p>
           <p>
-            <a href="/home-value">Get your free Novi home valuation &rarr;</a> &middot;{" "}
+            <a href="/home-value">Get your free Novi home valuation &rarr;</a>{" "}&middot;{" "}
             <a href="/luxury-homes-in-novi">See Novi&rsquo;s luxury market</a>
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

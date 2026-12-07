@@ -32,9 +32,9 @@ const data: GuidePageData = {
         <>
           <p>
             The typical Rochester Hills home value is about <strong>$469,977</strong>, up{" "}
-            <strong>+3.5% year over year</strong> on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
-            sale price is around <strong>$480,000</strong> (+2.1%), with a median of just{" "}
-            <strong>14 days on market</strong> — the fastest of any suburb we track — on roughly{" "}
+            <strong>+3.5% year over year</strong>{" "}on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
+            sale price is around <strong>$480,000</strong>{" "}(+2.1%), with a median of just{" "}
+            <strong>14 days on market</strong>{" "}— the fastest of any suburb we track — on roughly{" "}
             <strong>261 homes sold</strong>. This is a high-velocity, high-demand market.
           </p>
         </>
@@ -46,21 +46,21 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Family demand &amp; speed.</strong> A 14-day median says it plainly: buyers move
+              <strong>Family demand &amp; speed.</strong>{" "}A 14-day median says it plainly: buyers move
               fast here, and well-presented homes draw multiple offers.
             </li>
             <li>
-              <strong>Schools — but check the boundary.</strong> Most of Rochester Hills feeds
+              <strong>Schools — but check the boundary.</strong>{" "}Most of Rochester Hills feeds
               Rochester Community Schools, but parts of the 48309 area feed{" "}
               <a href="/homes-in-the-avondale-school-district">Avondale</a>, not Rochester. That
               distinction affects buyer pool and price — verify the parcel before you price or buy.
             </li>
             <li>
-              <strong>New construction &amp; parks.</strong> Newer inventory plus Bloomer Park, the
+              <strong>New construction &amp; parks.</strong>{" "}Newer inventory plus Bloomer Park, the
               Clinton River Trail, and proximity to downtown Rochester keep demand broad.
             </li>
             <li>
-              <strong>Housing stock.</strong> A wide range of subdivisions and build eras means
+              <strong>Housing stock.</strong>{" "}A wide range of subdivisions and build eras means
               condition and updates meaningfully move your number.
             </li>
           </ul>

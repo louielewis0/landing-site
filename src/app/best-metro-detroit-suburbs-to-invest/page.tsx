@@ -22,9 +22,9 @@ const data: GuidePageData = {
         <>
           <p>
             Almost every desirable suburb around Metro Detroit is an <strong>appreciation market, not a cash-flow
-            market</strong> &mdash; rents run only about <strong>0.4&ndash;0.6% of the purchase price per month</strong>,
+            market</strong>{" "}&mdash; rents run only about <strong>0.4&ndash;0.6% of the purchase price per month</strong>,
             below the 1% rule investors use as a cash-flow screen. The whole game is picking where <em>growth plus either
-            a yield edge or a hard catalyst</em> justifies buying into a tight, competitive market. Here&rsquo;s where that
+            a yield edge or a hard catalyst</em>{" "}justifies buying into a tight, competitive market. Here&rsquo;s where that
             actually lines up.
           </p>
         </>
@@ -36,26 +36,26 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>1. Macomb Township &mdash; the growth play.</strong> The one community where &ldquo;fastest-growing&rdquo;
+              <strong>1. Macomb Township &mdash; the growth play.</strong>{" "}The one community where &ldquo;fastest-growing&rdquo;
               is a Census fact (<strong>+15% in the 2010s</strong>, SEMCOG forecasting growth to 2050), and the #1
               new-home market in the county. Buy resale or new and compound <strong>equity and appreciation</strong>;
-              don&rsquo;t expect the rent to carry it. <strong>Shelby Township</strong> is the near-twin, closer to Rochester.
+              don&rsquo;t expect the rent to carry it. <strong>Shelby Township</strong>{" "}is the near-twin, closer to Rochester.
             </li>
             <li>
-              <strong>2. Pontiac &mdash; the cash-flow play.</strong> The <em>only</em> area in the region that realistically
+              <strong>2. Pontiac &mdash; the cash-flow play.</strong>{" "}The <em>only</em>{" "}area in the region that realistically
               hits the ~1% rule (typical value ~<strong>$135K</strong>, rents ~$1,300), riding a <strong>$174.5M</strong>{" "}
               downtown redevelopment (UWM, Amazon) and sharply falling crime. Higher reward, more hands-on &mdash; older
               stock, block-by-block variance. A value-add market for an operator, not a passive hold.
             </li>
             <li>
-              <strong>3. Orion Township &mdash; growth with a jobs floor.</strong> +6% population since 2020 plus GM&rsquo;s{" "}
-              <strong>$4 billion</strong> reinvestment in Orion Assembly (~2,350 jobs). Appreciation with a hard employment
+              <strong>3. Orion Township &mdash; growth with a jobs floor.</strong>{" "}+6% population since 2020 plus GM&rsquo;s{" "}
+              <strong>$4 billion</strong>{" "}reinvestment in Orion Assembly (~2,350 jobs). Appreciation with a hard employment
               catalyst under it.
             </li>
             <li>
-              <strong>4. Auburn Hills &mdash; the student-rental play.</strong> Stellantis HQ, 40+ employers, and{" "}
-              <strong>Oakland University</strong> (15,800 students, 83% off-campus). Rent a 3&ndash;4 bed{" "}
-              <strong>by the room near OU</strong> and the cash flow works where a whole-house rental wouldn&rsquo;t.
+              <strong>4. Auburn Hills &mdash; the student-rental play.</strong>{" "}Stellantis HQ, 40+ employers, and{" "}
+              <strong>Oakland University</strong>{" "}(15,800 students, 83% off-campus). Rent a 3&ndash;4 bed{" "}
+              <strong>by the room near OU</strong>{" "}and the cash flow works where a whole-house rental wouldn&rsquo;t.
             </li>
           </ul>
         </>
@@ -69,7 +69,7 @@ const data: GuidePageData = {
             The single most-overlooked investor cost in Michigan is <strong>property-tax uncapping</strong>. While one
             owner holds a home, its taxable value is capped &mdash; but <strong>when you buy, it uncaps and resets to
             ~50% of the price</strong>, and as a non-owner-occupant rental you also lose the ~18-mill homestead
-            exemption. The result is a tax bill often <strong>$2,000&ndash;$10,000+/year higher</strong> than the
+            exemption. The result is a tax bill often <strong>$2,000&ndash;$10,000+/year higher</strong>{" "}than the
             seller&rsquo;s &mdash; invisible on the listing, and frequently the difference between positive and negative
             cash flow.
           </p>
@@ -87,11 +87,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The right pick depends on the return <em>you</em> want &mdash; appreciation (Macomb/Shelby), cash flow
-            (Pontiac), or a jobs-backed middle path (Orion/Auburn Hills). <strong>Real Estate Market Center</strong> helps
+            The right pick depends on the return <em>you</em>{" "}want &mdash; appreciation (Macomb/Shelby), cash flow
+            (Pontiac), or a jobs-backed middle path (Orion/Auburn Hills). <strong>Real Estate Market Center</strong>{" "}helps
             Metro Detroit investors buy right: we underwrite deals with the real uncapped taxes, find on- and off-market
-            opportunities, and &mdash; critically &mdash; tell you honestly when a deal <em>doesn&rsquo;t</em> work.{" "}
-            <strong>Sundus Lewis</strong> and her team have closed <strong>$100M+</strong> across the metro and hold a{" "}
+            opportunities, and &mdash; critically &mdash; tell you honestly when a deal <em>doesn&rsquo;t</em>{" "}work.{" "}
+            <strong>Sundus Lewis</strong>{" "}and her team have closed <strong>$100M+</strong>{" "}across the metro and hold a{" "}
             <strong>5.0 rating across 110+ Google reviews</strong>.
           </p>
         </>

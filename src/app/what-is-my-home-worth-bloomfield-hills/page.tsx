@@ -32,7 +32,7 @@ const data: GuidePageData = {
         <>
           <p>
             The typical Bloomfield Hills home value is about <strong>$677,440</strong>, up{" "}
-            <strong>+4.5% year over year</strong> on Zillow&rsquo;s smoothed index — the cleaner read for
+            <strong>+4.5% year over year</strong>{" "}on Zillow&rsquo;s smoothed index — the cleaner read for
             this market. Redfin&rsquo;s three-month median came in around <strong>$855,000</strong>, a
             figure that rests on only about <strong>19 sales</strong>, so its large year-over-year
             swing is <strong>small-sample volatility, not a real decline</strong>. Median time on
@@ -52,20 +52,20 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Estates &amp; land.</strong> Acre-plus lots, privacy, and architecturally
+              <strong>Estates &amp; land.</strong>{" "}Acre-plus lots, privacy, and architecturally
               significant homes define the top of this market — land and setting carry real value.
             </li>
             <li>
-              <strong>Schools &amp; institutions.</strong> Bloomfield Hills Schools ranks among
+              <strong>Schools &amp; institutions.</strong>{" "}Bloomfield Hills Schools ranks among
               Michigan&rsquo;s best, and the Cranbrook campus anchors the area&rsquo;s prestige.
             </li>
             <li>
-              <strong>Scarcity.</strong> Very low transaction volume means limited competing supply —
+              <strong>Scarcity.</strong>{" "}Very low transaction volume means limited competing supply —
               the right home, priced and marketed well, can command a premium; the wrong price
               simply sits.
             </li>
             <li>
-              <strong>Discretion.</strong> As with Birmingham&rsquo;s high end, a share of estate-tier
+              <strong>Discretion.</strong>{" "}As with Birmingham&rsquo;s high end, a share of estate-tier
               activity happens off-market, so public comps tell an incomplete story.
             </li>
           </ul>
@@ -96,7 +96,7 @@ const data: GuidePageData = {
             recent private trades, and deliver a broker-verified range within 24 hours, discreetly.
           </p>
           <p>
-            <a href="/home-value">Get your free Bloomfield Hills home valuation &rarr;</a> · Or explore
+            <a href="/home-value">Get your free Bloomfield Hills home valuation &rarr;</a>{" "}· Or explore
             the <a href="/luxury-homes-in-bloomfield-hills">Bloomfield Hills luxury market guide</a>.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

@@ -76,6 +76,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-11-27",
   publishedLabel: "November 27, 2026",
+  video: {
+    youtubeId: "vZIgPDUZ3zc",
+    title: "Safest Luxury Communities Near Northville, MI (2026): FBI-Based Data",
+    description:
+      "The City of Northville recorded 1 violent crime in 2024 (about 0.17 per 1,000 residents, NeighborhoodScout). How Northville compares with Lyon Township, Milford and South Lyon, and why you should check the address, not just the city.",
+    uploadDate: "2026-12-04",
+    durationISO: "PT33S",
+  },
   sections: [
     {
       heading: "The short answer",

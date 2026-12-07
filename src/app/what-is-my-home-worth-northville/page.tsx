@@ -32,14 +32,14 @@ const data: GuidePageData = {
         <>
           <p>
             As of the latest sourced data, the typical Northville home value is about{" "}
-            <strong>$607,000</strong>, up a strong <strong>~5.2% year over year</strong> (Zillow
+            <strong>$607,000</strong>, up a strong <strong>~5.2% year over year</strong>{" "}(Zillow
             home-value index) &mdash; with a recent median sale price around <strong>$517,000</strong>.
             Above the everyday market sits a deep luxury tier, from golf-course estates to new
             construction at The Downs.
           </p>
           <p>
             One pattern to know: Northville&rsquo;s <strong>entry homes sell quickly, but the luxury tier
-            moves more slowly</strong> &mdash; so pricing precision matters most at the high end.
+            moves more slowly</strong>{" "}&mdash; so pricing precision matters most at the high end.
           </p>
         </>
       ),
@@ -50,19 +50,19 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Schools.</strong> Northville Public Schools ranks among the very best in
+              <strong>Schools.</strong>{" "}Northville Public Schools ranks among the very best in
               Michigan (around #2 statewide, Niche 2026) &mdash; a core reason homes hold value.
             </li>
             <li>
-              <strong>The downtown premium.</strong> Proximity to the historic, walkable downtown
+              <strong>The downtown premium.</strong>{" "}Proximity to the historic, walkable downtown
               carries real value; in-town homes command it.
             </li>
             <li>
-              <strong>New construction at The Downs.</strong> The ~48-acre redevelopment of the former
+              <strong>New construction at The Downs.</strong>{" "}The ~48-acre redevelopment of the former
               racetrack is adding significant new (and luxury) inventory near the core.
             </li>
             <li>
-              <strong>Golf &amp; estates.</strong> Northville Hills and other estate enclaves anchor the
+              <strong>Golf &amp; estates.</strong>{" "}Northville Hills and other estate enclaves anchor the
               high end.
             </li>
           </ul>
@@ -91,7 +91,7 @@ const data: GuidePageData = {
             you a broker-verified range within 24 hours.
           </p>
           <p>
-            <a href="/home-value">Get your free Northville home valuation &rarr;</a> &middot;{" "}
+            <a href="/home-value">Get your free Northville home valuation &rarr;</a>{" "}&middot;{" "}
             <a href="/luxury-homes-in-northville">See Northville&rsquo;s luxury market</a>
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

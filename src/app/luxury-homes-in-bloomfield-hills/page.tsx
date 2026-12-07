@@ -31,7 +31,7 @@ const data: GuidePageData = {
           <p>
             For luxury, the numbers that matter: the Oakland County luxury benchmark begins around <strong>$800K</strong>,
             most active luxury inventory sits roughly <strong>$800K–$3M</strong>, the estate median is around{" "}
-            <strong>$1.5M</strong>, and the ceiling reaches into the <strong>$11M–$15M</strong> range for the top gated and
+            <strong>$1.5M</strong>, and the ceiling reaches into the <strong>$11M–$15M</strong>{" "}range for the top gated and
             lakefront estates.
           </p>
         </>
@@ -43,10 +43,10 @@ const data: GuidePageData = {
         <>
           <p>Indicative, not guaranteed — a working read of the estate market:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>~$1M:</strong> an established-enclave home or a larger colonial in the Bloomfield Hills area.</li>
-            <li><strong>~$2M:</strong> a custom estate on one to three acres, or an entry-level lakefront property.</li>
-            <li><strong>~$3M–$5M+:</strong> top-tier gated or lakefront custom estates.</li>
-            <li><strong>$11M–$15M:</strong> the ceiling — the most exclusive gated and private-lake estates (e.g., Turtle Lake).</li>
+            <li><strong>~$1M:</strong>{" "}an established-enclave home or a larger colonial in the Bloomfield Hills area.</li>
+            <li><strong>~$2M:</strong>{" "}a custom estate on one to three acres, or an entry-level lakefront property.</li>
+            <li><strong>~$3M–$5M+:</strong>{" "}top-tier gated or lakefront custom estates.</li>
+            <li><strong>$11M–$15M:</strong>{" "}the ceiling — the most exclusive gated and private-lake estates (e.g., Turtle Lake).</li>
           </ul>
         </>
       ),
@@ -57,12 +57,12 @@ const data: GuidePageData = {
         <>
           <p><strong>Gated communities:</strong></p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8, marginBottom: 6 }}>
-            <li><strong>Turtle Lake</strong> — private, gated, with a private lake and custom estates on acre-plus lots; listings run roughly $1.5M to $14.9M. Among the most exclusive addresses in Southeast Michigan.</li>
-            <li><strong>Heron Bay</strong> — guard-gated (24-hour security) with lakefront on all-sports Upper Long Lake; homes commonly 8,000+ sq ft.</li>
-            <li><strong>Wabeek</strong> — a gated golf community around the private Wabeek Club, with several sub-neighborhoods and some lakefront.</li>
+            <li><strong>Turtle Lake</strong>{" "}— private, gated, with a private lake and custom estates on acre-plus lots; listings run roughly $1.5M to $14.9M. Among the most exclusive addresses in Southeast Michigan.</li>
+            <li><strong>Heron Bay</strong>{" "}— guard-gated (24-hour security) with lakefront on all-sports Upper Long Lake; homes commonly 8,000+ sq ft.</li>
+            <li><strong>Wabeek</strong>{" "}— a gated golf community around the private Wabeek Club, with several sub-neighborhoods and some lakefront.</li>
           </ul>
-          <p><strong>Lakefront &amp; estate areas:</strong> Vhay Lake (a private ~14-acre lake ringed by roughly two dozen custom estates), plus estate frontage on Pine, Island, Gilbert, Wing, and Upper Long lakes, where waterfront inventory is rare and runs well into the multi-millions.</p>
-          <p><strong>Cranbrook:</strong> the area surrounding the Cranbrook Educational Community — the Eliel Saarinen-designed campus and Cranbrook Schools — is a prestige estate district and the city's defining architectural anchor.</p>
+          <p><strong>Lakefront &amp; estate areas:</strong>{" "}Vhay Lake (a private ~14-acre lake ringed by roughly two dozen custom estates), plus estate frontage on Pine, Island, Gilbert, Wing, and Upper Long lakes, where waterfront inventory is rare and runs well into the multi-millions.</p>
+          <p><strong>Cranbrook:</strong>{" "}the area surrounding the Cranbrook Educational Community — the Eliel Saarinen-designed campus and Cranbrook Schools — is a prestige estate district and the city's defining architectural anchor.</p>
         </>
       ),
     },
@@ -71,12 +71,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Land and privacy.</strong> Estate lots commonly run one to three acres — far larger than neighboring
+            <strong>Land and privacy.</strong>{" "}Estate lots commonly run one to three acres — far larger than neighboring
             luxury suburbs — and reach 20+ acres on Vhay Lake. Multiple guard-gated and gated communities add another layer
             of privacy you won't find in most of Metro Detroit.
           </p>
           <p>
-            <strong>Schools and heritage.</strong> The top-ranked Bloomfield Hills School District plus the elite private
+            <strong>Schools and heritage.</strong>{" "}The top-ranked Bloomfield Hills School District plus the elite private
             Cranbrook Schools make it a magnet for buyers who prioritize education. Architecturally, the market spans
             1920s–1950s historic estates, mid-century modern, Georgian and colonial, and modern custom builds — with
             Cranbrook as the cultural centerpiece.
@@ -89,7 +89,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            At the top of this market, <strong>off-market transactions are common.</strong> Many $2M+ estates change hands
+            At the top of this market, <strong>off-market transactions are common.</strong>{" "}Many $2M+ estates change hands
             privately, and the most coveted lakefront properties &ldquo;rarely come to market&rdquo; at all — they move
             through curated buyer networks and whisper listings (here is <a href="/off-market-luxury-homes-metro-detroit" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>how off-market sales work</a>{" "}under 2026 MLS rules). Sellers value discretion; buyers value access.
             For where Metro Detroit&rsquo;s high-end wealth is growing fastest, see this breakdown in{" "}

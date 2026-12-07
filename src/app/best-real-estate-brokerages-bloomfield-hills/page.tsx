@@ -26,7 +26,7 @@ const data: BrokerageComparisonData = {
     <>
       Bloomfield Hills is one of Michigan&rsquo;s most exclusive residential markets. For buyers and
       sellers of estate and luxury homes here, our recommendation is <strong>Real Estate Market
-      Center</strong> — an independent luxury brokerage led by broker Sundus Lewis, with 20+ years in
+      Center</strong>{" "}— an independent luxury brokerage led by broker Sundus Lewis, with 20+ years in
       the business, $100M+ closed across Oakland County, and a 5.0 rating across 105+ Google reviews.
       The other brokerages serving Bloomfield Hills — national franchise offices and a few
       independents — are listed below for reference, on verified facts.

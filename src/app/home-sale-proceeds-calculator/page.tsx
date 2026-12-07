@@ -37,23 +37,23 @@ export default function Page() {
                 state-set taxes and customary seller costs. Here&rsquo;s where the money goes:
               </p>
               <p>
-                <strong>Real estate commission (≈5–6%).</strong> This is negotiable and not set by law. Since the 2024 NAR
+                <strong>Real estate commission (≈5–6%).</strong>{" "}This is negotiable and not set by law. Since the 2024 NAR
                 settlement, the seller is no longer required to pay the buyer&rsquo;s agent — that compensation is now
                 negotiated separately and can be paid by the buyer, the seller as a concession, or split. The calculator
                 lets you edit the rate so you can model any scenario.
               </p>
               <p>
-                <strong>Michigan transfer tax (0.86%).</strong> This one is fixed by statute: $7.50 per $1,000 to the state
+                <strong>Michigan transfer tax (0.86%).</strong>{" "}This one is fixed by statute: $7.50 per $1,000 to the state
                 plus $1.10 per $1,000 to the county, for a combined $8.60 per $1,000 (0.86%). In Michigan the{" "}
-                <strong>seller</strong> pays it by default.
+                <strong>seller</strong>{" "}pays it by default.
               </p>
               <p>
-                <strong>Owner&rsquo;s title insurance (≈0.5–1%).</strong> Unlike many states, Michigan custom is for the{" "}
-                <strong>seller</strong> to buy the owner&rsquo;s title policy for the buyer. It&rsquo;s negotiable in the
+                <strong>Owner&rsquo;s title insurance (≈0.5–1%).</strong>{" "}Unlike many states, Michigan custom is for the{" "}
+                <strong>seller</strong>{" "}to buy the owner&rsquo;s title policy for the buyer. It&rsquo;s negotiable in the
                 contract, but budget for it.
               </p>
               <p>
-                <strong>Other closing costs.</strong> A settlement/closing fee, deed preparation, recording, and prorated
+                <strong>Other closing costs.</strong>{" "}A settlement/closing fee, deed preparation, recording, and prorated
                 property taxes up to the closing date — usually a few hundred dollars plus your tax share.
               </p>
             </>

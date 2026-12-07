@@ -247,7 +247,7 @@ export default function SchoolDistrictsGuidePage() {
                 <p style={{ fontSize: 14.5, lineHeight: 1.8, color: "var(--s-muted)" }}>
                   Six public districts serve the city of Warren (per the city&rsquo;s official schools page),
                   and none of them appears in the top 225 of Niche&rsquo;s 2026 Michigan ranking. Warren is
-                  Metro Detroit&rsquo;s <a href="/warren-real-estate-agent" style={{ color: "var(--s-gold)" }}>affordability play</a> — the
+                  Metro Detroit&rsquo;s <a href="/warren-real-estate-agent" style={{ color: "var(--s-gold)" }}>affordability play</a>{" "}— the
                   lowest home prices of the seven cities we serve — rather than its schools play. We&rsquo;d
                   rather tell you that plainly than bury it.
                 </p>

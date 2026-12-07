@@ -111,8 +111,8 @@ export default function TroyVsSterlingHeightsPage() {
                 About $157,000 separates them — Troy&rsquo;s typical value is $472,471 vs Sterling Heights&rsquo;
                 $315,750 (Zillow, June 2026) — and that gap buys three things: Michigan&rsquo;s #3 school
                 district, an Oakland County address, and a corporate employment corridor. <strong>Choose
-                Troy</strong> if top-tier schools and long-term value justify the higher payment. <strong>Choose
-                Sterling Heights</strong> if you want a genuinely strong district (Utica #72 on the north side),
+                Troy</strong>{" "}if top-tier schools and long-term value justify the higher payment. <strong>Choose
+                Sterling Heights</strong>{" "}if you want a genuinely strong district (Utica #72 on the north side),
                 a faster market, and a payment that leaves room to breathe. Full disclosure: our office is in
                 Troy; the data below is sourced so you can check us.
               </p>

@@ -32,10 +32,10 @@ const data: GuidePageData = {
         <>
           <p>
             The typical Sterling Heights home value is about <strong>$308,784</strong>, up{" "}
-            <strong>+1.4% year over year</strong> on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
-            sale price is around <strong>$320,000</strong> (roughly flat year over year), with a
-            median of about <strong>15 days on market</strong> on a very high{" "}
-            <strong>~429 homes sold</strong> — one of the deepest, most liquid markets in the region.
+            <strong>+1.4% year over year</strong>{" "}on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
+            sale price is around <strong>$320,000</strong>{" "}(roughly flat year over year), with a
+            median of about <strong>15 days on market</strong>{" "}on a very high{" "}
+            <strong>~429 homes sold</strong>{" "}— one of the deepest, most liquid markets in the region.
           </p>
           <p>
             Attainable price points plus strong demand mean well-priced Sterling Heights homes move
@@ -50,20 +50,20 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Attainability &amp; volume.</strong> With prices well below the Oakland County
+              <strong>Attainability &amp; volume.</strong>{" "}With prices well below the Oakland County
               suburbs, Sterling Heights draws a huge buyer pool — first-time buyers, move-up buyers,
               and investors alike — which supports fast sales.
             </li>
             <li>
-              <strong>Schools.</strong> Utica Community Schools serves much of the city and is a
+              <strong>Schools.</strong>{" "}Utica Community Schools serves much of the city and is a
               steady demand driver for family buyers.
             </li>
             <li>
-              <strong>Newer north-end inventory.</strong> Subdivisions toward the north end and the
+              <strong>Newer north-end inventory.</strong>{" "}Subdivisions toward the north end and the
               Lakeside area tend to command the top of the local range.
             </li>
             <li>
-              <strong>Condition premium.</strong> In an attainable, high-turnover market, updated
+              <strong>Condition premium.</strong>{" "}In an attainable, high-turnover market, updated
               and move-in-ready homes stand out and sell at the top of their comp set.
             </li>
           </ul>

@@ -13,7 +13,7 @@ const data: LuxuryBrandData = {
   h1Text: "About Real Estate Market Center — Metro Detroit's Independent Luxury Brokerage",
   sub: (
     <>
-      An <strong>independent luxury real estate brokerage</strong> in Troy, Michigan, led by
+      An <strong>independent luxury real estate brokerage</strong>{" "}in Troy, Michigan, led by
       broker-owner <strong>Sundus Lewis</strong>. Since 2003 we&rsquo;ve given Metro Detroit buyers and
       sellers white-glove, owner-level representation &mdash; and in 2026 we were named the{" "}
       <strong>#1 real estate brokerage in Michigan</strong>.
@@ -42,7 +42,7 @@ const data: LuxuryBrandData = {
           </p>
           <p>
             Founded in 2003 by broker-owner Sundus Lewis, the brokerage has closed{" "}
-            <strong>500+ homes and $100M+ in sales</strong> across Oakland, Macomb, and Wayne counties,
+            <strong>500+ homes and $100M+ in sales</strong>{" "}across Oakland, Macomb, and Wayne counties,
             specializing in luxury and full-service residential real estate.
           </p>
         </>
@@ -52,10 +52,10 @@ const data: LuxuryBrandData = {
       heading: "What makes us different",
       body: (
         <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 8 }}>
-          <li><strong>Independent, not franchised.</strong> No national brand taking a cut or dictating how we serve you &mdash; just flexible, personal, owner-involved representation.</li>
-          <li><strong>Owner-level service.</strong> You work directly with the broker, start to close, not an assistant handed your file.</li>
-          <li><strong>Street-level pricing.</strong> We price block by block across Metro Detroit, not off a city-wide average.</li>
-          <li><strong>We publish our own sourced research.</strong> Market guides, city breakdowns, and valuation tools &mdash; not generic MLS blasting.</li>
+          <li><strong>Independent, not franchised.</strong>{" "}No national brand taking a cut or dictating how we serve you &mdash; just flexible, personal, owner-involved representation.</li>
+          <li><strong>Owner-level service.</strong>{" "}You work directly with the broker, start to close, not an assistant handed your file.</li>
+          <li><strong>Street-level pricing.</strong>{" "}We price block by block across Metro Detroit, not off a city-wide average.</li>
+          <li><strong>We publish our own sourced research.</strong>{" "}Market guides, city breakdowns, and valuation tools &mdash; not generic MLS blasting.</li>
         </ul>
       ),
     },
@@ -80,10 +80,10 @@ const data: LuxuryBrandData = {
         <>
           <p>We work street by street across Metro Detroit&rsquo;s most sought-after communities:</p>
           <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
-            <li><a href="/troy-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Troy</a> &mdash; our home city</li>
+            <li><a href="/troy-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Troy</a>{" "}&mdash; our home city</li>
             <li><a href="/birmingham-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Birmingham</a></li>
             <li><a href="/bloomfield-hills-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Bloomfield Hills</a></li>
-            <li><a href="/rochester-hills-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Rochester Hills</a> &amp; <a href="/rochester-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Rochester</a></li>
+            <li><a href="/rochester-hills-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Rochester Hills</a>{" "}&amp; <a href="/rochester-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Rochester</a></li>
             <li><a href="/west-bloomfield-real-estate-agent" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>West Bloomfield</a></li>
           </ul>
         </>

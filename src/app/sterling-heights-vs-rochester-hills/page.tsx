@@ -109,9 +109,9 @@ export default function SterlingHeightsVsRochesterHillsPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 About $165,000 separates them — Sterling Heights at $315,750 vs Rochester Hills at $480,334
-                (Zillow, June 2026) — and the trade is clean. <strong>Sterling Heights</strong> is the Macomb
+                (Zillow, June 2026) — and the trade is clean. <strong>Sterling Heights</strong>{" "}is the Macomb
                 County value play: a top-75 district (Utica, north side) and a fast market at a much lower
-                price. <strong>Rochester Hills</strong> is the Oakland County family standard: a top-five
+                price. <strong>Rochester Hills</strong>{" "}is the Oakland County family standard: a top-five
                 district, larger lots, and trails. Notably, both sell in a median of 15 days — among the
                 fastest in the region. Choose on budget and how much the #5 district matters. Everything below
                 is sourced.

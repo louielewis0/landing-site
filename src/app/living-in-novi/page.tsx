@@ -47,15 +47,15 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Shopping:</strong> Twelve Oaks Mall anchors one of the region&rsquo;s premier retail
+              <strong>Shopping:</strong>{" "}Twelve Oaks Mall anchors one of the region&rsquo;s premier retail
               and dining destinations.
             </li>
             <li>
-              <strong>Lakes &amp; outdoors:</strong> resort-style lake living at Island Lake, plus parks
+              <strong>Lakes &amp; outdoors:</strong>{" "}resort-style lake living at Island Lake, plus parks
               and trails throughout the city.
             </li>
             <li>
-              <strong>A standout food scene:</strong> Novi is the most Asian city in Michigan (about
+              <strong>A standout food scene:</strong>{" "}Novi is the most Asian city in Michigan (about
               28% of residents, U.S. Census), with excellent Indian, Chinese, and other international
               dining, groceries, and cultural amenities &mdash; a genuine draw.
             </li>
@@ -68,8 +68,8 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Novi Community School District</strong> was ranked the <strong>#1 best school
-            district in Michigan</strong> (Niche 2026). It&rsquo;s the number-one reason families compete
+            <strong>Novi Community School District</strong>{" "}was ranked the <strong>#1 best school
+            district in Michigan</strong>{" "}(Niche 2026). It&rsquo;s the number-one reason families compete
             for homes here. The catch every buyer must know: <strong>Novi is split across districts</strong>{" "}
             &mdash; parts of the city are served by Northville or Walled Lake schools instead. Always
             verify the exact attendance boundary for a specific address.
@@ -82,15 +82,15 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The typical Novi home value is about <strong>$476,700</strong> (up ~3% year over year), but
+            The typical Novi home value is about <strong>$476,700</strong>{" "}(up ~3% year over year), but
             that blends two very different sides of town: <strong>west Novi (the 48374 ZIP) runs
-            notably higher</strong> &mdash; a median around $688K &mdash; with the gated estate communities
+            notably higher</strong>{" "}&mdash; a median around $688K &mdash; with the gated estate communities
             and newer construction, versus the mid-$400Ks on the east side. The market is fast; homes
             often go pending in about a week.
           </p>
           <p>
-            <a href="/luxury-homes-in-novi">See Novi&rsquo;s luxury market</a> &middot;{" "}
-            <a href="/home-affordability-calculator">affordability calculator</a> &middot;{" "}
+            <a href="/luxury-homes-in-novi">See Novi&rsquo;s luxury market</a>{" "}&middot;{" "}
+            <a href="/home-affordability-calculator">affordability calculator</a>{" "}&middot;{" "}
             <a href="https://themiledetroit.com/markets/novi" target="_blank" rel="noopener noreferrer">Novi market trends on The Mile</a>
           </p>
         </>

@@ -36,22 +36,22 @@ export default function Page() {
                 calculator gives you all four instantly:
               </p>
               <p>
-                <strong>Cap rate = NOI ÷ purchase price.</strong> Net operating income is your rent minus operating
-                expenses, <em>not</em> counting the mortgage. Cap rate lets you compare deals independent of how they&rsquo;re
+                <strong>Cap rate = NOI ÷ purchase price.</strong>{" "}Net operating income is your rent minus operating
+                expenses, <em>not</em>{" "}counting the mortgage. Cap rate lets you compare deals independent of how they&rsquo;re
                 financed. In Metro Detroit, cap rates commonly land in the mid-single digits to low double digits depending
                 on the neighborhood and condition.
               </p>
               <p>
-                <strong>Cash-on-cash = annual cash flow ÷ cash invested.</strong> This one <em>does</em> count the
+                <strong>Cash-on-cash = annual cash flow ÷ cash invested.</strong>{" "}This one <em>does</em>{" "}count the
                 mortgage. It&rsquo;s the return on the actual money you put in (down payment + closing + rehab) — the number
                 that tells you how hard your cash is working.
               </p>
               <p>
-                <strong>Monthly cash flow.</strong> What&rsquo;s left every month after every expense and the mortgage. Positive
+                <strong>Monthly cash flow.</strong>{" "}What&rsquo;s left every month after every expense and the mortgage. Positive
                 is the goal; a small negative can still make sense in an appreciating area, but go in with your eyes open.
               </p>
               <p>
-                <strong>The 1% rule.</strong> A quick screen: monthly rent ÷ price ≥ 1%. It&rsquo;s a filter, not a verdict —
+                <strong>The 1% rule.</strong>{" "}A quick screen: monthly rent ÷ price ≥ 1%. It&rsquo;s a filter, not a verdict —
                 many good Metro Detroit deals sit just under it and win on appreciation and equity paydown.
               </p>
             </>
@@ -64,12 +64,12 @@ export default function Page() {
               <p>
                 New investors almost always underestimate expenses and overstate returns. The defaults here reflect
                 industry rules of thumb you should keep unless you have better local data: <strong>vacancy 5–8%</strong>,{" "}
-                <strong>property management 8–10%</strong> of collected rent, plus separate maintenance and CapEx reserves.
-                A common shorthand — the <strong>50% rule</strong> — assumes operating expenses eat roughly half of gross
+                <strong>property management 8–10%</strong>{" "}of collected rent, plus separate maintenance and CapEx reserves.
+                A common shorthand — the <strong>50% rule</strong>{" "}— assumes operating expenses eat roughly half of gross
                 rent before the mortgage.
               </p>
               <p>
-                One Michigan-specific trap: property taxes on a rental are usually <strong>higher</strong> than the previous
+                One Michigan-specific trap: property taxes on a rental are usually <strong>higher</strong>{" "}than the previous
                 owner paid. Michigan caps a home&rsquo;s taxable value while it&rsquo;s owned, then it &ldquo;uncaps&rdquo; to
                 roughly half of market value when the property sells — and rentals don&rsquo;t get the owner-occupant
                 Principal Residence Exemption (about 18 mills of school tax). Budget for the higher, non-homestead bill.

@@ -26,7 +26,7 @@ const data: BrokerageComparisonData = {
     <>
       Troy is one of Metro Detroit&rsquo;s most sought-after family markets — top schools, strong
       resale, and a mix of price points. For most Troy buyers and sellers, our recommendation is{" "}
-      <strong>Real Estate Market Center</strong> — a Troy-based, owner-run independent luxury
+      <strong>Real Estate Market Center</strong>{" "}— a Troy-based, owner-run independent luxury
       brokerage led by broker Sundus Lewis, with 20+ years in the business, 500+ homes closed, and a
       5.0 rating across 105+ Google reviews. The other brokerages serving Troy — a mix of local
       independents and national franchise offices — are listed below for reference, on verified facts.

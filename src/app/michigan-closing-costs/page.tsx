@@ -31,11 +31,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            In Michigan, <strong>buyers</strong> typically pay closing costs of roughly{" "}
-            <strong>2%&ndash;5% of the purchase price</strong> (lender fees, title, recording, and
-            prepaid taxes/insurance). <strong>Sellers</strong> typically pay around{" "}
-            <strong>4% of the sale price</strong> in costs like transfer tax and title &mdash;{" "}
-            <em>plus</em> a real estate commission, which is negotiable.
+            In Michigan, <strong>buyers</strong>{" "}typically pay closing costs of roughly{" "}
+            <strong>2%&ndash;5% of the purchase price</strong>{" "}(lender fees, title, recording, and
+            prepaid taxes/insurance). <strong>Sellers</strong>{" "}typically pay around{" "}
+            <strong>4% of the sale price</strong>{" "}in costs like transfer tax and title &mdash;{" "}
+            <em>plus</em>{" "}a real estate commission, which is negotiable.
           </p>
           <p>
             Want your exact seller bottom line? Use the{" "}
@@ -55,11 +55,11 @@ const data: GuidePageData = {
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Seller customarily pays:</strong> the state + county transfer tax, and &mdash;
+              <strong>Seller customarily pays:</strong>{" "}the state + county transfer tax, and &mdash;
               distinctively for Michigan &mdash; the <strong>owner&rsquo;s title insurance policy</strong>.
             </li>
             <li>
-              <strong>Buyer customarily pays:</strong> lender/origination fees, the appraisal, the
+              <strong>Buyer customarily pays:</strong>{" "}lender/origination fees, the appraisal, the
               home inspection, the <strong>lender&rsquo;s title policy</strong>, recording fees, and
               prepaid escrows (property taxes + homeowners insurance).
             </li>
@@ -73,32 +73,32 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Transfer tax &mdash; 0.86% of sale price.</strong> Michigan charges a state tax of
+              <strong>Transfer tax &mdash; 0.86% of sale price.</strong>{" "}Michigan charges a state tax of
               $7.50 per $1,000 (0.75%) plus a county tax of $1.10 per $1,000 (0.11%) &mdash;{" "}
               <strong>$8.60 per $1,000 combined</strong>. On a $400,000 sale that&rsquo;s about $3,440.
             </li>
             <li>
-              <strong>Owner&rsquo;s title insurance &mdash; roughly 0.4% of price.</strong> Scales with sale
+              <strong>Owner&rsquo;s title insurance &mdash; roughly 0.4% of price.</strong>{" "}Scales with sale
               price; often discounted when issued alongside the lender&rsquo;s policy.
             </li>
             <li>
-              <strong>Prorated property taxes.</strong> You pay your share of the year&rsquo;s taxes up to
+              <strong>Prorated property taxes.</strong>{" "}You pay your share of the year&rsquo;s taxes up to
               closing (Michigan&rsquo;s summer/winter tax split makes this deal-specific).
             </li>
             <li>
-              <strong>Real estate commission &mdash; negotiable.</strong> Historically ~5&ndash;6% total;
+              <strong>Real estate commission &mdash; negotiable.</strong>{" "}Historically ~5&ndash;6% total;
               since the August 2024 industry rule changes, buyer-agent compensation is negotiated
               separately rather than posted on the MLS. We&rsquo;ll walk you through your options before you
               sign.
             </li>
             <li>
-              <strong>Any seller concessions</strong> you agree to credit the buyer.
+              <strong>Any seller concessions</strong>{" "}you agree to credit the buyer.
             </li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             Rough seller total excluding commission: about 4% of sale price. One money-saver: if your
             home&rsquo;s State Equalized Value at sale is at or below what it was when you bought, you may be
-            able to claim a refund of the <em>state</em> portion of the transfer tax &mdash; ask your title
+            able to claim a refund of the <em>state</em>{" "}portion of the transfer tax &mdash; ask your title
             company or attorney.
           </p>
         </>
@@ -110,21 +110,21 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Lender/origination fees &mdash; ~0.5%&ndash;1% of the loan</strong> (plus small
+              <strong>Lender/origination fees &mdash; ~0.5%&ndash;1% of the loan</strong>{" "}(plus small
               application and credit-report fees).
             </li>
             <li>
               <strong>Appraisal &mdash; roughly $300&ndash;$600.</strong>
             </li>
             <li>
-              <strong>Home inspection &mdash; roughly $300&ndash;$500</strong> (optional but strongly
+              <strong>Home inspection &mdash; roughly $300&ndash;$500</strong>{" "}(optional but strongly
               recommended).
             </li>
             <li>
               <strong>Lender&rsquo;s title policy &mdash; roughly 0.1% of price.</strong>
             </li>
             <li>
-              <strong>Recording fees &mdash; a flat $30 per document in Michigan</strong> (so about $60 for
+              <strong>Recording fees &mdash; a flat $30 per document in Michigan</strong>{" "}(so about $60 for
               the deed and mortgage).
             </li>
             <li>

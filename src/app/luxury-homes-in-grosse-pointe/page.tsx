@@ -23,8 +23,8 @@ const data: GuidePageData = {
           <p>
             Grosse Pointe is where Detroit&rsquo;s automotive fortunes built their lakefront estates a century ago, and
             that legacy still defines the market: grand historic architecture, mature canopy streets, and the trophy
-            <strong> Lake St. Clair</strong> frontage along Lake Shore Road. Across the five communities, entry luxury
-            generally begins in the <strong>$700Ks</strong> for large renovated historic homes, with premier estates and
+            <strong> Lake St. Clair</strong>{" "}frontage along Lake Shore Road. Across the five communities, entry luxury
+            generally begins in the <strong>$700Ks</strong>{" "}for large renovated historic homes, with premier estates and
             waterfront reaching <strong>$2.5M to $8M and beyond</strong>.
           </p>
           <p>
@@ -40,11 +40,11 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Grosse Pointe Shores</strong> — the smallest and wealthiest, a lakefront enclave of estates along Lake Shore Road, home to the Edsel &amp; Eleanor Ford House. Trophy waterfront territory.</li>
-            <li><strong>Grosse Pointe Farms</strong> — historic estates, &ldquo;The Hill&rdquo; village shopping, the Country Club of Detroit, and a private lakefront park. The classic old-money address.</li>
-            <li><strong>Grosse Pointe Park</strong> — architecturally rich and walkable, with Windmill Pointe waterfront; a magnet for younger luxury buyers who want character and a Detroit-adjacent lifestyle.</li>
-            <li><strong>Grosse Pointe (City)</strong> — the most walkable, built around &ldquo;the Village&rdquo; shopping and dining, with in-town luxury homes and condos.</li>
-            <li><strong>Grosse Pointe Woods</strong> — the largest and most family-oriented, offering the strongest value and a deep inventory of substantial brick colonials.</li>
+            <li><strong>Grosse Pointe Shores</strong>{" "}— the smallest and wealthiest, a lakefront enclave of estates along Lake Shore Road, home to the Edsel &amp; Eleanor Ford House. Trophy waterfront territory.</li>
+            <li><strong>Grosse Pointe Farms</strong>{" "}— historic estates, &ldquo;The Hill&rdquo; village shopping, the Country Club of Detroit, and a private lakefront park. The classic old-money address.</li>
+            <li><strong>Grosse Pointe Park</strong>{" "}— architecturally rich and walkable, with Windmill Pointe waterfront; a magnet for younger luxury buyers who want character and a Detroit-adjacent lifestyle.</li>
+            <li><strong>Grosse Pointe (City)</strong>{" "}— the most walkable, built around &ldquo;the Village&rdquo; shopping and dining, with in-town luxury homes and condos.</li>
+            <li><strong>Grosse Pointe Woods</strong>{" "}— the largest and most family-oriented, offering the strongest value and a deep inventory of substantial brick colonials.</li>
           </ul>
         </>
       ),
@@ -55,9 +55,9 @@ const data: GuidePageData = {
         <>
           <p>Indicative tiers — a working map of the market, not a guarantee for any specific home:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>~$700K–$1.2M (entry luxury):</strong> large renovated historic homes, 3,000–5,000 sq ft, in the Farms, Woods, or Park — often with the original millwork, leaded glass, and craftsmanship these homes are known for.</li>
-            <li><strong>~$1.2M–$2.5M (estate tier):</strong> premier historic estates near the lake, larger lots, and architect-pedigreed homes (Albert Kahn and his contemporaries).</li>
-            <li><strong>~$2.5M–$8M+ (trophy waterfront):</strong> direct Lake St. Clair frontage along Lake Shore Road in the Shores and Farms — 5,000–15,000+ sq ft, private harbors, and the region&rsquo;s most storied addresses.</li>
+            <li><strong>~$700K–$1.2M (entry luxury):</strong>{" "}large renovated historic homes, 3,000–5,000 sq ft, in the Farms, Woods, or Park — often with the original millwork, leaded glass, and craftsmanship these homes are known for.</li>
+            <li><strong>~$1.2M–$2.5M (estate tier):</strong>{" "}premier historic estates near the lake, larger lots, and architect-pedigreed homes (Albert Kahn and his contemporaries).</li>
+            <li><strong>~$2.5M–$8M+ (trophy waterfront):</strong>{" "}direct Lake St. Clair frontage along Lake Shore Road in the Shores and Farms — 5,000–15,000+ sq ft, private harbors, and the region&rsquo;s most storied addresses.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures are directional and move with the market; direct lake frontage commands a large premium.</p>
         </>
@@ -68,7 +68,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Three things. First, <strong>Lake St. Clair</strong> — real, boatable waterfront with harbors and yacht clubs
+            Three things. First, <strong>Lake St. Clair</strong>{" "}— real, boatable waterfront with harbors and yacht clubs
             (the Grosse Pointe Yacht Club among the finest in the Midwest). Second, <strong>history and architecture</strong>
             — this is one of America&rsquo;s great concentrations of early-20th-century estate homes, and that pedigree is
             irreplaceable. Third, the <strong>Grosse Pointe Public School System</strong>, consistently among the
@@ -93,7 +93,7 @@ const data: GuidePageData = {
             discretion and don&rsquo;t want a storied home turned into a public open house.
           </p>
           <p>
-            That makes network access decisive. <strong>Sundus Lewis of Real Estate Market Center</strong> is an
+            That makes network access decisive. <strong>Sundus Lewis of Real Estate Market Center</strong>{" "}is an
             independent luxury broker representing buyers and sellers across Metro Detroit, including the Grosse Pointes —
             reaching off-market estates for buyers and marketing landmark homes discreetly for sellers, with $100M+ closed
             and a 5.0 rating across 110+ Google reviews.

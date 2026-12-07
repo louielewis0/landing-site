@@ -153,8 +153,8 @@ export default function FirstTimeBuyerProgramsPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 Two programs put most Michigan first-time buyers into a home with far less cash than they
-                expect, and they stack. <strong>FHA</strong> is a federal loan that allows as little as 3.5%
-                down (credit score 580+). <strong>MSHDA</strong> is Michigan&rsquo;s state down-payment
+                expect, and they stack. <strong>FHA</strong>{" "}is a federal loan that allows as little as 3.5%
+                down (credit score 580+). <strong>MSHDA</strong>{" "}is Michigan&rsquo;s state down-payment
                 assistance — commonly up to $10,000, given as a 0%-interest second loan with no monthly
                 payment that you repay only when you sell or refinance. Use FHA for the mortgage and MSHDA
                 for the cash to close and your out-of-pocket can shrink dramatically. The gates: roughly a

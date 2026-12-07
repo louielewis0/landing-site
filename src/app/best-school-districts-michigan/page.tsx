@@ -29,12 +29,12 @@ const data: GuidePageData = {
             the very best sit in <strong>Metro Detroit&rsquo;s Oakland County</strong>:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Northville</strong> &mdash; consistently ranked Michigan&rsquo;s #1 or near it; top test scores and a prized downtown district.</li>
-            <li><strong>Troy</strong> &mdash; a perennial top-tier district with a large, high-achieving student body and strong STEM.</li>
-            <li><strong>Birmingham</strong> &mdash; elite, affluent district (Groves and Seaholm high schools) in one of the metro&rsquo;s priciest markets.</li>
-            <li><strong>Bloomfield Hills</strong> &mdash; a top-ranked district paired with the state&rsquo;s most exclusive real estate.</li>
-            <li><strong>Rochester Community Schools</strong> &mdash; large, well-regarded district serving Rochester and Rochester Hills.</li>
-            <li><strong>Novi</strong> &mdash; a fast-growing, highly diverse district that ranks among the state&rsquo;s best.</li>
+            <li><strong>Northville</strong>{" "}&mdash; consistently ranked Michigan&rsquo;s #1 or near it; top test scores and a prized downtown district.</li>
+            <li><strong>Troy</strong>{" "}&mdash; a perennial top-tier district with a large, high-achieving student body and strong STEM.</li>
+            <li><strong>Birmingham</strong>{" "}&mdash; elite, affluent district (Groves and Seaholm high schools) in one of the metro&rsquo;s priciest markets.</li>
+            <li><strong>Bloomfield Hills</strong>{" "}&mdash; a top-ranked district paired with the state&rsquo;s most exclusive real estate.</li>
+            <li><strong>Rochester Community Schools</strong>{" "}&mdash; large, well-regarded district serving Rochester and Rochester Hills.</li>
+            <li><strong>Novi</strong>{" "}&mdash; a fast-growing, highly diverse district that ranks among the state&rsquo;s best.</li>
           </ul>
         </>
       ),
@@ -44,15 +44,15 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Ann Arbor &amp; Saline</strong> (Washtenaw) &mdash; university-town academics and strong, well-funded schools.</li>
-            <li><strong>Okemos</strong> (Lansing area) &mdash; consistently one of mid-Michigan&rsquo;s top districts.</li>
-            <li><strong>East Grand Rapids &amp; Forest Hills</strong> (Kent) &mdash; the top of the west-Michigan market.</li>
-            <li><strong>Grosse Pointe</strong> (Wayne) &mdash; the east side&rsquo;s historic, high-performing lakefront district.</li>
-            <li><strong>Clarkston, Chelsea, Brighton &amp; Hartland</strong> &mdash; strong suburban districts that routinely grade well.</li>
+            <li><strong>Ann Arbor &amp; Saline</strong>{" "}(Washtenaw) &mdash; university-town academics and strong, well-funded schools.</li>
+            <li><strong>Okemos</strong>{" "}(Lansing area) &mdash; consistently one of mid-Michigan&rsquo;s top districts.</li>
+            <li><strong>East Grand Rapids &amp; Forest Hills</strong>{" "}(Kent) &mdash; the top of the west-Michigan market.</li>
+            <li><strong>Grosse Pointe</strong>{" "}(Wayne) &mdash; the east side&rsquo;s historic, high-performing lakefront district.</li>
+            <li><strong>Clarkston, Chelsea, Brighton &amp; Hartland</strong>{" "}&mdash; strong suburban districts that routinely grade well.</li>
           </ul>
           <p>
             The pattern is clear: if a top school district is your priority, <strong>Oakland County gives you the
-            deepest concentration of them</strong> &mdash; which is exactly the market we know best.
+            deepest concentration of them</strong>{" "}&mdash; which is exactly the market we know best.
           </p>
         </>
       ),
@@ -62,10 +62,10 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            School boundaries <strong>do not follow city lines or ZIP codes</strong> in Michigan, and buyers get burned
+            School boundaries <strong>do not follow city lines or ZIP codes</strong>{" "}in Michigan, and buyers get burned
             by this constantly. Parts of a city you&rsquo;d assume feed a top district can actually feed a different one.
             A home&rsquo;s district affects both your children&rsquo;s schools and its resale value, so{" "}
-            <strong>always confirm the exact parcel&rsquo;s district before you offer</strong> &mdash; not the city, not the
+            <strong>always confirm the exact parcel&rsquo;s district before you offer</strong>{" "}&mdash; not the city, not the
             mailing address, the parcel.
           </p>
           <p>
@@ -73,7 +73,7 @@ const data: GuidePageData = {
             <a href="/best-school-districts-metro-detroit" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>best school districts in Metro Detroit</a>, plus the{" "}
             <a href="/homes-in-the-bloomfield-hills-school-district" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Bloomfield Hills</a>,{" "}
             <a href="/homes-in-the-troy-school-district" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Troy</a>, and{" "}
-            <a href="/homes-in-birmingham-public-schools" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Birmingham</a> school-boundary guides.
+            <a href="/homes-in-birmingham-public-schools" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Birmingham</a>{" "}school-boundary guides.
           </p>
         </>
       ),
@@ -83,9 +83,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Buying for schools is really buying the <em>right home in the verified boundary</em> &mdash; and in a
-            top-district market, the best homes move fast. <strong>Sundus Lewis</strong> and{" "}
-            <strong>Real Estate Market Center</strong> have closed <strong>$100M+</strong> across Oakland County&rsquo;s
+            Buying for schools is really buying the <em>right home in the verified boundary</em>{" "}&mdash; and in a
+            top-district market, the best homes move fast. <strong>Sundus Lewis</strong>{" "}and{" "}
+            <strong>Real Estate Market Center</strong>{" "}have closed <strong>$100M+</strong>{" "}across Oakland County&rsquo;s
             top-district communities and hold a <strong>5.0 rating across 110+ Google reviews</strong>. We confirm the
             exact school boundary on every home, so you never overpay for a district you&rsquo;re not actually in.
           </p>

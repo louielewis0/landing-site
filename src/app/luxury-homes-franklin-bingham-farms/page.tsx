@@ -55,7 +55,7 @@ const data: GuidePageData = {
             Settled in the 1820s, Franklin has deliberately preserved its 19th-century village feel: no
             sidewalks or streetlights on most lanes, a historic district, and a true small-town center. The
             homes range from restored historic residences to grand custom estates on an acre or more &mdash; a
-            rare combination of <strong>heritage and seclusion</strong> you can&rsquo;t manufacture in a newer
+            rare combination of <strong>heritage and seclusion</strong>{" "}you can&rsquo;t manufacture in a newer
             subdivision.
           </p>
           <p>
@@ -75,7 +75,7 @@ const data: GuidePageData = {
             private residential pockets set back from the Telegraph corridor. Residents get the same leafy
             seclusion and school access as Franklin, with quick connections to the office parks and
             expressways that make commuting easy. It appeals to buyers who want a <strong>quiet, upscale
-            enclave</strong> with an effortless drive to work.
+            enclave</strong>{" "}with an effortless drive to work.
           </p>
         </>
       ),
@@ -87,7 +87,7 @@ const data: GuidePageData = {
           <p>
             Both villages are served by <strong>Birmingham Public Schools</strong>, one of Metro Detroit&rsquo;s
             most sought-after districts &mdash; a major driver of long-term value here. Day to day, residents
-            lean on <strong>downtown Birmingham</strong> for dining, boutiques, and culture, with Bloomfield
+            lean on <strong>downtown Birmingham</strong>{" "}for dining, boutiques, and culture, with Bloomfield
             and the rest of Oakland County&rsquo;s amenities close by. The result is a lifestyle that feels
             rural and private at home, yet minutes from everything that makes the Birmingham&ndash;Bloomfield
             area one of Michigan&rsquo;s premier places to live.

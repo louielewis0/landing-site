@@ -31,20 +31,20 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Michigan is an <strong>equitable-distribution</strong> state. That means the marital home and
-            its equity are divided in a way the court considers <em>fair</em> &mdash; which is often close to
+            Michigan is an <strong>equitable-distribution</strong>{" "}state. That means the marital home and
+            its equity are divided in a way the court considers <em>fair</em>{" "}&mdash; which is often close to
             50/50, but not always. When a couple owns a home together, they generally have three paths:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Sell the home</strong> and divide the net proceeds per the divorce judgment.
+              <strong>Sell the home</strong>{" "}and divide the net proceeds per the divorce judgment.
             </li>
             <li>
-              <strong>One spouse buys out the other</strong> &mdash; keeping the house and refinancing to
+              <strong>One spouse buys out the other</strong>{" "}&mdash; keeping the house and refinancing to
               remove the departing spouse from the mortgage.
             </li>
             <li>
-              <strong>Co-own it temporarily</strong> &mdash; for example, until children finish school &mdash;
+              <strong>Co-own it temporarily</strong>{" "}&mdash; for example, until children finish school &mdash;
               then sell later on agreed terms.
             </li>
           </ul>
@@ -63,10 +63,10 @@ const data: GuidePageData = {
           <p>
             The single biggest source of conflict in a divorce sale is <strong>what the home is worth</strong>.
             One spouse wants to price high; the other wants a fast sale. The fix is a{" "}
-            <strong>neutral, broker-prepared valuation</strong> both parties and their attorneys can trust.
+            <strong>neutral, broker-prepared valuation</strong>{" "}both parties and their attorneys can trust.
           </p>
           <p>
-            We prepare <strong>Broker Price Opinions (BPOs)</strong> and market valuations specifically for
+            We prepare <strong>Broker Price Opinions (BPOs)</strong>{" "}and market valuations specifically for
             divorce matters &mdash; a written, defensible opinion of value supported by recent comparable sales.
             We&rsquo;ll work directly with your attorney, stay neutral, and keep our opinion based on the data,
             not on either side&rsquo;s wishes. That single document often settles the biggest argument in the
@@ -81,14 +81,14 @@ const data: GuidePageData = {
         <>
           <p>
             In Michigan, how the equity splits is set by the <strong>Judgment of Divorce</strong>. Until that
-            judgment is final, sale proceeds are frequently held in <strong>escrow</strong> rather than
+            judgment is final, sale proceeds are frequently held in <strong>escrow</strong>{" "}rather than
             distributed, so neither spouse can spend the other&rsquo;s share prematurely.
           </p>
           <p>
-            The <strong>mortgage</strong> is its own issue. Both names usually stay on the loan until the home
+            The <strong>mortgage</strong>{" "}is its own issue. Both names usually stay on the loan until the home
             is sold or refinanced &mdash; and both remain legally responsible for payments in the meantime, no
             matter who lives there. If one spouse keeps the house, they typically must{" "}
-            <strong>refinance</strong> to remove the other from the loan (and often pay a buyout for their
+            <strong>refinance</strong>{" "}to remove the other from the loan (and often pay a buyout for their
             share of the equity). These terms belong in your settlement, written down clearly.
           </p>
         </>
@@ -100,13 +100,13 @@ const data: GuidePageData = {
         <>
           <p>
             A big one: the <strong>capital-gains home-sale exclusion</strong>. A married couple filing jointly
-            can generally exclude up to <strong>$500,000</strong> of gain on a primary residence; a single
+            can generally exclude up to <strong>$500,000</strong>{" "}of gain on a primary residence; a single
             filer up to <strong>$250,000</strong>. Because that threshold changes when you go from married to
-            single, the <strong>timing of the sale relative to when the divorce is final</strong> can have real
+            single, the <strong>timing of the sale relative to when the divorce is final</strong>{" "}can have real
             tax consequences. Run this by a CPA before you decide when to close.
           </p>
           <p>
-            Timing-wise, you can list and sell <strong>during</strong> the divorce (with both parties&rsquo; or
+            Timing-wise, you can list and sell <strong>during</strong>{" "}the divorce (with both parties&rsquo; or
             the court&rsquo;s agreement) or after the judgment. Selling during can relieve the burden of two
             households carrying one mortgage; selling after can simplify who signs what. Your attorney will
             guide the right sequence for your case.

@@ -156,8 +156,8 @@ export default function BestAgentPage({ data }: { data: BestAgentData }) {
                 </div>
                 <p style={{ fontSize: 15, lineHeight: 1.75, color: "var(--s-ink)", marginBottom: 20 }}>
                   Sundus Lewis is the broker and owner of Real Estate Market Center, an independent luxury brokerage in
-                  Troy. With <strong>20+ years in the business</strong> — including 13+ as a licensed broker — she has
-                  closed <strong>500+ homes</strong> and <strong>$100M+ in sales</strong> across {regionShort} and greater
+                  Troy. With <strong>20+ years in the business</strong>{" "}— including 13+ as a licensed broker — she has
+                  closed <strong>500+ homes</strong>{" "}and <strong>$100M+ in sales</strong>{" "}across {regionShort} and greater
                   Metro Detroit, specializing in luxury and full-service residential real estate. She works every deal
                   personally — one broker, start to close.
                 </p>
@@ -217,9 +217,9 @@ export default function BestAgentPage({ data }: { data: BestAgentData }) {
             <div className="reveal"><div className="s-eyebrow">How to choose</div><h2 style={{ fontSize: "clamp(22px, 2.8vw, 30px)", marginBottom: 18 }}>How to pick the best real estate agent in {regionShort}</h2></div>
             <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: 1.75, color: "var(--s-ink)" }}>
               <p><strong>1. Local track record.</strong> {data.chooseTip1}</p>
-              <p><strong>2. Straight pricing, backed by data.</strong> The best agents price to the street, not to flatter you into a listing. Sundus publishes Real Estate Market Center&rsquo;s own sourced market research so you can check the numbers before you ever call.</p>
-              <p><strong>3. One point of contact.</strong> You want the broker running your deal — not handed to an assistant. Sundus personally handles each transaction from first call to closing.</p>
-              <p><strong>4. Verify the license and the reviews.</strong> Confirm any agent&rsquo;s license through Michigan LARA and read their recent Google reviews yourself. Sundus holds a 5.0 rating across 105+ reviews — recent, specific, and public.</p>
+              <p><strong>2. Straight pricing, backed by data.</strong>{" "}The best agents price to the street, not to flatter you into a listing. Sundus publishes Real Estate Market Center&rsquo;s own sourced market research so you can check the numbers before you ever call.</p>
+              <p><strong>3. One point of contact.</strong>{" "}You want the broker running your deal — not handed to an assistant. Sundus personally handles each transaction from first call to closing.</p>
+              <p><strong>4. Verify the license and the reviews.</strong>{" "}Confirm any agent&rsquo;s license through Michigan LARA and read their recent Google reviews yourself. Sundus holds a 5.0 rating across 105+ reviews — recent, specific, and public.</p>
             </div>
           </div>
         </section>

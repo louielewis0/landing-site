@@ -22,14 +22,14 @@ const data: GuidePageData = {
         <>
           <p>
             West Bloomfield Township wraps around a chain of prestigious all-sports lakes, and that water is the engine of
-            its luxury market. The township&rsquo;s typical home value sits in the mid-<strong>$400,000s</strong> (Zillow),
+            its luxury market. The township&rsquo;s typical home value sits in the mid-<strong>$400,000s</strong>{" "}(Zillow),
             but that number blends modest subdivisions with multimillion-dollar lakefront estates. The luxury tier here
-            generally begins around <strong>$800K</strong> for larger non-lakefront estates and premium new construction,
-            and runs to <strong>$5M and beyond</strong> for prime frontage on Orchard Lake, Cass Lake, and Pine Lake.
+            generally begins around <strong>$800K</strong>{" "}for larger non-lakefront estates and premium new construction,
+            and runs to <strong>$5M and beyond</strong>{" "}for prime frontage on Orchard Lake, Cass Lake, and Pine Lake.
           </p>
           <p>
             Unlike Birmingham&rsquo;s walkable, in-town luxury, West Bloomfield luxury is about <strong>land, privacy, and
-            water</strong> — gated estates, country-club settings, and dockable lakefront within a 25-minute drive of
+            water</strong>{" "}— gated estates, country-club settings, and dockable lakefront within a 25-minute drive of
             Birmingham and downtown Detroit&rsquo;s business corridor.
           </p>
         </>
@@ -41,9 +41,9 @@ const data: GuidePageData = {
         <>
           <p>Indicative tiers — a working map of the market, not a guarantee for any specific home:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>~$800K–$1.3M (entry luxury):</strong> roughly 3,500–5,000 sq ft on a half-acre-plus — large new-construction or renovated estates off the water, often with lake access or country-club proximity.</li>
-            <li><strong>~$1.3M–$2.5M (lake tier):</strong> smaller lakefront homes or lake-access estates on Pine, Cass, or Upper Straits, plus the finest non-lakefront custom builds.</li>
-            <li><strong>~$2.5M–$5M+ (trophy lakefront):</strong> prime frontage on Orchard Lake, Cass Lake, or Pine Lake — 5,000–12,000+ sq ft, private docks, gated entries, and the township&rsquo;s most coveted addresses.</li>
+            <li><strong>~$800K–$1.3M (entry luxury):</strong>{" "}roughly 3,500–5,000 sq ft on a half-acre-plus — large new-construction or renovated estates off the water, often with lake access or country-club proximity.</li>
+            <li><strong>~$1.3M–$2.5M (lake tier):</strong>{" "}smaller lakefront homes or lake-access estates on Pine, Cass, or Upper Straits, plus the finest non-lakefront custom builds.</li>
+            <li><strong>~$2.5M–$5M+ (trophy lakefront):</strong>{" "}prime frontage on Orchard Lake, Cass Lake, or Pine Lake — 5,000–12,000+ sq ft, private docks, gated entries, and the township&rsquo;s most coveted addresses.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures are directional and move with the market; lakefront commands a substantial premium over comparable inland square footage.</p>
         </>
@@ -54,10 +54,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Orchard Lake</strong> — the township&rsquo;s most prestigious water, ringed by estate frontage and anchored by Orchard Lake Country Club; the adjacent Orchard Lake Village is one of Oakland County&rsquo;s wealthiest enclaves. Frontage runs well into the millions.</li>
-            <li><strong>Cass Lake</strong> — the largest and deepest lake in Oakland County, all-sports, with a long spine of lakefront homes from entry-lake to trophy estates.</li>
-            <li><strong>Pine Lake</strong> — exclusive and quieter, home to Pine Lake Country Club; prime frontage is tightly held and often sells off-market.</li>
-            <li><strong>Upper &amp; Lower Straits Lake, Walnut Lake</strong> — additional sought-after frontage and lake-access neighborhoods across the township.</li>
+            <li><strong>Orchard Lake</strong>{" "}— the township&rsquo;s most prestigious water, ringed by estate frontage and anchored by Orchard Lake Country Club; the adjacent Orchard Lake Village is one of Oakland County&rsquo;s wealthiest enclaves. Frontage runs well into the millions.</li>
+            <li><strong>Cass Lake</strong>{" "}— the largest and deepest lake in Oakland County, all-sports, with a long spine of lakefront homes from entry-lake to trophy estates.</li>
+            <li><strong>Pine Lake</strong>{" "}— exclusive and quieter, home to Pine Lake Country Club; prime frontage is tightly held and often sells off-market.</li>
+            <li><strong>Upper &amp; Lower Straits Lake, Walnut Lake</strong>{" "}— additional sought-after frontage and lake-access neighborhoods across the township.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             Looking specifically at waterfront? See our dedicated guide to{" "}
@@ -73,11 +73,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Three things set West Bloomfield apart. First, <strong>the lakes</strong> — few communities in Michigan offer
+            Three things set West Bloomfield apart. First, <strong>the lakes</strong>{" "}— few communities in Michigan offer
             this concentration of large, dockable, all-sports water, and dedicated frontage holds its premium through
-            cycles. Second, <strong>schools</strong> — the township is served by the well-regarded West Bloomfield School
+            cycles. Second, <strong>schools</strong>{" "}— the township is served by the well-regarded West Bloomfield School
             District, with portions feeding the top-ranked Bloomfield Hills and Walled Lake districts, so the exact
-            district is worth confirming before you offer. Third, <strong>country-club living</strong> — Orchard Lake, Pine
+            district is worth confirming before you offer. Third, <strong>country-club living</strong>{" "}— Orchard Lake, Pine
             Lake, and Knollwood put golf, racquet, and marina life minutes from home.
           </p>
           <p>
@@ -101,7 +101,7 @@ const data: GuidePageData = {
           </p>
           <p>
             That&rsquo;s where agent-network access matters most. As an independent luxury broker focused on the
-            Birmingham–Bloomfield–West Bloomfield corridor, <strong>Sundus Lewis of Real Estate Market Center</strong>
+            Birmingham–Bloomfield–West Bloomfield corridor, <strong>Sundus Lewis of Real Estate Market Center</strong>{" "}
             reaches off-market lakefront opportunities for buyers and markets waterfront estates discreetly for sellers — so
             you see frontage a public search would never surface, and sell without putting your home and your dock on
             public display.

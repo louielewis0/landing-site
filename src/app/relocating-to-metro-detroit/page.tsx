@@ -104,10 +104,10 @@ export default function RelocatingPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 Metro Detroit&rsquo;s suburbs sort cleanly by priority. For most relocating families,
-                <strong> Troy</strong> is the best all-around choice — a #3 Michigan school district at a
-                mid-range price. From there: <strong>Sterling Heights or Warren</strong> for budget,
-                <strong> Birmingham or Bloomfield Hills</strong> for luxury, <strong>West Bloomfield</strong>
-                for lakes, <strong>Rochester Hills</strong> for trails and a top-five district. Pick your
+                <strong> Troy</strong>{" "}is the best all-around choice — a #3 Michigan school district at a
+                mid-range price. From there: <strong>Sterling Heights or Warren</strong>{" "}for budget,
+                <strong> Birmingham or Bloomfield Hills</strong>{" "}for luxury, <strong>West Bloomfield</strong>{" "}
+                for lakes, <strong>Rochester Hills</strong>{" "}for trails and a top-five district. Pick your
                 priority below and we&rsquo;ll route you to the right sourced guide — every home value and
                 school rank on this site is cited and dated.
               </p>
@@ -172,9 +172,9 @@ export default function RelocatingPage() {
               <div className="s-eyebrow">Before you move</div>
               <h2 style={{ fontSize: "clamp(24px, 2.8vw, 32px)", marginBottom: 18 }}>Three relocation must-dos</h2>
               <div style={{ display: "grid", gap: 16, fontSize: 15.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
-                <p><strong>1. Get pre-approved first.</strong> Metro Detroit&rsquo;s better markets move in two to three weeks; relocating buyers who show up pre-approved win, and those who don&rsquo;t lose homes. Use a local lender who knows Michigan programs.</p>
-                <p><strong>2. Verify the school district by address, not city.</strong> Boundaries don&rsquo;t follow city limits in Troy, Rochester Hills, Sterling Heights, West Bloomfield, or Warren — one street can change the assignment and the home&rsquo;s value. We check the exact attendance zone on every listing.</p>
-                <p><strong>3. Weigh the county trade-off.</strong> Oakland County buys top-ranked schools and prestige at a higher price; Macomb County buys value and a lower payment. Knowing which you&rsquo;re optimizing for narrows the search fast.</p>
+                <p><strong>1. Get pre-approved first.</strong>{" "}Metro Detroit&rsquo;s better markets move in two to three weeks; relocating buyers who show up pre-approved win, and those who don&rsquo;t lose homes. Use a local lender who knows Michigan programs.</p>
+                <p><strong>2. Verify the school district by address, not city.</strong>{" "}Boundaries don&rsquo;t follow city limits in Troy, Rochester Hills, Sterling Heights, West Bloomfield, or Warren — one street can change the assignment and the home&rsquo;s value. We check the exact attendance zone on every listing.</p>
+                <p><strong>3. Weigh the county trade-off.</strong>{" "}Oakland County buys top-ranked schools and prestige at a higher price; Macomb County buys value and a lower payment. Knowing which you&rsquo;re optimizing for narrows the search fast.</p>
               </div>
             </div>
           </div>

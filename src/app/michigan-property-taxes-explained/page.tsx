@@ -34,20 +34,20 @@ const data: GuidePageData = {
           <p>Three values drive your bill:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>True Cash Value (TCV):</strong> the assessor&rsquo;s estimate of your home&rsquo;s market
+              <strong>True Cash Value (TCV):</strong>{" "}the assessor&rsquo;s estimate of your home&rsquo;s market
               value.
             </li>
             <li>
-              <strong>State Equalized Value (SEV):</strong> by law, exactly <strong>50% of TCV</strong>.
+              <strong>State Equalized Value (SEV):</strong>{" "}by law, exactly <strong>50% of TCV</strong>.
             </li>
             <li>
-              <strong>Taxable Value (TV):</strong> the number you&rsquo;re actually taxed on &mdash; the{" "}
-              <em>lesser</em> of the current SEV or last year&rsquo;s TV increased by the inflation cap (see
+              <strong>Taxable Value (TV):</strong>{" "}the number you&rsquo;re actually taxed on &mdash; the{" "}
+              <em>lesser</em>{" "}of the current SEV or last year&rsquo;s TV increased by the inflation cap (see
               below). TV is usually below SEV.
             </li>
           </ul>
           <p>
-            Your tax = <strong>Taxable Value &times; total millage &divide; 1,000</strong> (one &ldquo;mill&rdquo;
+            Your tax = <strong>Taxable Value &times; total millage &divide; 1,000</strong>{" "}(one &ldquo;mill&rdquo;
             is $1 of tax per $1,000 of Taxable Value). Example: a $100,000 Taxable Value at 40 mills =
             $4,000 per year. Michigan also levies a flat <strong>6-mill State Education Tax</strong>{" "}
             statewide.
@@ -65,9 +65,9 @@ const data: GuidePageData = {
             state publishes the &ldquo;Inflation Rate Multiplier&rdquo; annually:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>2026:</strong> 2.7%</li>
-            <li><strong>2025:</strong> 3.1%</li>
-            <li><strong>2024:</strong> 5.0% (the cap &mdash; actual inflation was higher)</li>
+            <li><strong>2026:</strong>{" "}2.7%</li>
+            <li><strong>2025:</strong>{" "}3.1%</li>
+            <li><strong>2024:</strong>{" "}5.0% (the cap &mdash; actual inflation was higher)</li>
           </ul>
           <p>
             This is why a long-time owner&rsquo;s taxable value can drift well below their home&rsquo;s actual
@@ -81,8 +81,8 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Here&rsquo;s the big one. The year <em>after</em> a home sells, its Taxable Value{" "}
-            <strong>&ldquo;uncaps&rdquo; and resets to the full SEV</strong> (50% of market value). The seller
+            Here&rsquo;s the big one. The year <em>after</em>{" "}a home sells, its Taxable Value{" "}
+            <strong>&ldquo;uncaps&rdquo; and resets to the full SEV</strong>{" "}(50% of market value). The seller
             may have enjoyed years of capped increases &mdash; but as the new owner,{" "}
             <strong>you lose that protection</strong>, and your first full-year tax bill can be{" "}
             <strong>meaningfully higher than what the seller was paying</strong>. We break down exactly how
@@ -90,7 +90,7 @@ const data: GuidePageData = {
             <a href="https://themiledetroit.com/articles/michigan-property-tax-uncapping-explained" target="_blank" rel="noopener noreferrer" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>The Mile Detroit</a>.
           </p>
           <p>
-            <strong>Never budget off the seller&rsquo;s current tax bill.</strong> Estimate your taxes using
+            <strong>Never budget off the seller&rsquo;s current tax bill.</strong>{" "}Estimate your taxes using
             the SEV (roughly half the price you&rsquo;re paying) times the local millage, or run any price through our{" "}
             <a href="/michigan-property-tax-uncapping-calculator" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>property tax uncapping calculator</a>. A good agent and
             lender will help you project the uncapped number before you buy. Certain transfers &mdash;
@@ -106,13 +106,13 @@ const data: GuidePageData = {
         <>
           <p>
             If you own and occupy the home as your <strong>primary residence</strong>, the{" "}
-            <strong>Principal Residence Exemption (PRE, or &ldquo;homestead&rdquo;)</strong> exempts you from
-            up to <strong>18 mills of local school operating tax</strong> &mdash; a significant annual
+            <strong>Principal Residence Exemption (PRE, or &ldquo;homestead&rdquo;)</strong>{" "}exempts you from
+            up to <strong>18 mills of local school operating tax</strong>{" "}&mdash; a significant annual
             saving versus a non-homestead (rental or second-home) parcel.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li>File <strong>Form 2368</strong> with your local assessor/township.</li>
-            <li>File by <strong>June 1</strong> to take effect for that year&rsquo;s summer bill, or by <strong>November 1</strong> for the winter bill.</li>
+            <li>File <strong>Form 2368</strong>{" "}with your local assessor/township.</li>
+            <li>File by <strong>June 1</strong>{" "}to take effect for that year&rsquo;s summer bill, or by <strong>November 1</strong>{" "}for the winter bill.</li>
             <li>When a home stops being your principal residence, file a rescission (Form 2602).</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
@@ -128,15 +128,15 @@ const data: GuidePageData = {
           <p>
             Michigan bills property tax <strong>twice a year</strong>. The <strong>summer bill</strong>{" "}
             (mailed around July 1, commonly due July 31) is usually the larger one &mdash; it carries school
-            operating tax and the state education tax. The <strong>winter bill</strong> (mailed around
+            operating tax and the state education tax. The <strong>winter bill</strong>{" "}(mailed around
             December 1, typically payable into mid-February) covers remaining county and local millage.
             The exact split varies by community, so check your local treasurer.
           </p>
           <p>
-            <strong>What it actually costs:</strong> effective property-tax rates run roughly{" "}
-            <strong>1.2%&ndash;1.3% of home value</strong> in Metro Detroit, varying widely by community and
-            school district. Oakland County&rsquo;s effective rate is around <strong>1.23%</strong> (a median
-            bill near $4,500), and Macomb County&rsquo;s around <strong>1.28%</strong> (median near $3,400).
+            <strong>What it actually costs:</strong>{" "}effective property-tax rates run roughly{" "}
+            <strong>1.2%&ndash;1.3% of home value</strong>{" "}in Metro Detroit, varying widely by community and
+            school district. Oakland County&rsquo;s effective rate is around <strong>1.23%</strong>{" "}(a median
+            bill near $4,500), and Macomb County&rsquo;s around <strong>1.28%</strong>{" "}(median near $3,400).
             Total millage typically ranges from about 30 to 70 mills depending on the city, schools, and
             local debt &mdash; with homestead (PRE) parcels about 18 mills lower.
           </p>

@@ -616,7 +616,7 @@ export default async function CityLandingPage({ params }: Props) {
                     <div className="stars">★★★★★</div>
                     <p className="testi-quote">&ldquo;{t.quote}&rdquo;</p>
                     <div className="testi-who">
-                      <b>{t.name}</b> · {t.context}
+                      <b>{t.name}</b>{" "}· {t.context}
                     </div>
                   </div>
                 ))}

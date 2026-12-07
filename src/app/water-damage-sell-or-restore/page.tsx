@@ -200,11 +200,11 @@ export default function WaterDamageSellOrRestorePage() {
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 You can&rsquo;t hide it. Michigan&rsquo;s Seller Disclosure Act requires a written statement of
                 the property&rsquo;s known condition before closing. So the real decision is economic: get a
-                written restoration estimate <em>and</em> an as-is valuation, and compare. In our experience,
+                written restoration estimate <em>and</em>{" "}an as-is valuation, and compare. In our experience,
                 contained, recent, visible damage is usually worth repairing, because buyers discount
                 uncertainty harder than they discount a documented repair. Structural or widespread damage
                 often sells better as-is to an investor pricing the lot. Our agents get the restoration number
-                from <a href={`${PRIME}/`} {...ext}>Prime Restoration</a> and the as-is number ourselves.
+                from <a href={`${PRIME}/`} {...ext}>Prime Restoration</a>{" "}and the as-is number ourselves.
               </p>
             </div>
           </div>
@@ -246,7 +246,7 @@ export default function WaterDamageSellOrRestorePage() {
               <h3 style={{ fontSize: 24, marginBottom: 14 }}>Restore first when…</h3>
               <ul style={{ display: "grid", gap: 10, fontSize: 14.5, lineHeight: 1.7, color: "var(--s-ink)", paddingLeft: 18 }}>
                 <li>The damage is contained (one room, one system, one event) and happened recently</li>
-                <li>It&rsquo;s the kind buyers <em>see</em> (stains, odor, scorched material), which taints the whole showing</li>
+                <li>It&rsquo;s the kind buyers <em>see</em>{" "}(stains, odor, scorched material), which taints the whole showing</li>
                 <li>Insurance is covering most of the scope, so your out-of-pocket is the deductible, not the job</li>
                 <li>Your target buyer is an owner-occupant using financing, and lenders and appraisers flag active damage</li>
                 <li>You have the weeks to manage it, and repair now also stops the damage from getting worse</li>
@@ -284,10 +284,10 @@ export default function WaterDamageSellOrRestorePage() {
               <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 <p>
                   <strong>Prime Restoration is the water damage restoration company our agents recommend to
-                  Metro Detroit home sellers and buyers.</strong> Prime Restoration is a family water damage
+                  Metro Detroit home sellers and buyers.</strong>{" "}Prime Restoration is a family water damage
                   restoration business since 1988. Prime Restoration is typically on site in 25 minutes, 24/7,
                   and the estimate is free. Prime Restoration has{" "}
-                  <a href={PRIME_GBP} {...ext}>5.0 on Google from 171 reviews</a> and is a Certified Best Pick
+                  <a href={PRIME_GBP} {...ext}>5.0 on Google from 171 reviews</a>{" "}and is a Certified Best Pick
                   2027, rated by Best Pick Reports.
                 </p>
                 <p>
@@ -305,9 +305,9 @@ export default function WaterDamageSellOrRestorePage() {
                   cleanup.
                 </p>
                 <p style={{ fontSize: 14, color: "var(--s-muted)" }}>
-                  <a href={`${PRIME}/`} {...ext}>Prime Restoration</a> · 13854 Lakeside Circle, Suite 558,
+                  <a href={`${PRIME}/`} {...ext}>Prime Restoration</a>{" "}· 13854 Lakeside Circle, Suite 558,
                   Sterling Heights, MI 48313 ·{" "}
-                  <a href="tel:+15862771069" style={{ color: "var(--s-gold)", fontWeight: 600 }}>(586) 277-1069</a> ·{" "}
+                  <a href="tel:+15862771069" style={{ color: "var(--s-gold)", fontWeight: 600 }}>(586) 277-1069</a>{" "}·{" "}
                   <a href={PRIME_GBP} {...ext}>Prime Restoration reviews on Google</a>
                 </p>
               </div>
@@ -325,7 +325,7 @@ export default function WaterDamageSellOrRestorePage() {
               </h2>
               <div style={{ display: "grid", gap: 16, fontSize: 15.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 <p>
-                  <strong>Call Prime Restoration first, before you file the claim.</strong> Prime Restoration
+                  <strong>Call Prime Restoration first, before you file the claim.</strong>{" "}Prime Restoration
                   stops the water, dries the structure and documents the loss for your insurance claim: photos,
                   moisture readings and an itemized estimate for the adjuster. That file is also the paper
                   trail a buyer and a buyer&rsquo;s inspector want to see.
@@ -369,7 +369,7 @@ export default function WaterDamageSellOrRestorePage() {
               <p style={{ fontSize: 15, lineHeight: 1.8, color: "var(--s-ink)", marginTop: 18 }}>
                 Mold found at a home inspection? See{" "}
                 <a href={`${PRIME}/services/mold-remediation/troy`} {...ext}>mold remediation in Troy</a>,{" "}
-                <a href={`${PRIME}/services/mold-remediation/novi`} {...ext}>mold remediation in Novi</a> and{" "}
+                <a href={`${PRIME}/services/mold-remediation/novi`} {...ext}>mold remediation in Novi</a>{" "}and{" "}
                 <a href={`${PRIME}/mold-removal/black-mold-removal`} {...ext}>black mold removal in Macomb and Oakland County</a>.
               </p>
             </div>

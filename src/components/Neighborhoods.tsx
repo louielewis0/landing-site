@@ -70,7 +70,7 @@ export default function Neighborhoods() {
           </div>
         </div>
         <div className="areas-more reveal">
-          <a href="/home-value">Request your valuation →</a> — we work across
+          <a href="/home-value">Request your valuation →</a>{" "}— we work across
           all of Michigan.
         </div>
       </div>

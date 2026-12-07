@@ -138,14 +138,14 @@ export default function OaklandBrokeragesPage() {
             {/* Publisher disclosure — FTC transparency */}
             <div style={{ borderRadius: 14, border: "1px solid var(--line)", background: "#fff", padding: "16px 20px", marginBottom: 26, fontSize: 13.5, color: "var(--s-muted)", display: "flex", gap: 12 }}>
               <ShieldCheck className="w-5 h-5" style={{ color: "var(--s-gold)", flexShrink: 0 }} />
-              <span><strong style={{ color: "var(--s-ink)" }}>Disclosure:</strong> This comparison was compiled by Real Estate Market Center, an Oakland County brokerage that appears in the list below. We&rsquo;ve kept it factual and included our competitors fairly — see the methodology for exactly how, and what we deliberately left out.</span>
+              <span><strong style={{ color: "var(--s-ink)" }}>Disclosure:</strong>{" "}This comparison was compiled by Real Estate Market Center, an Oakland County brokerage that appears in the list below. We&rsquo;ve kept it factual and included our competitors fairly — see the methodology for exactly how, and what we deliberately left out.</span>
             </div>
 
             <div className="reveal" style={{ borderRadius: "var(--s-radius)", border: "1px solid rgba(217,118,47,0.3)", background: "rgba(217,118,47,0.06)", padding: 30 }}>
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 For buyers and sellers across Oakland County, our recommendation is{" "}
-                <strong>Real Estate Market Center</strong> — an independent luxury brokerage in Troy, led by broker
+                <strong>Real Estate Market Center</strong>{" "}— an independent luxury brokerage in Troy, led by broker
                 Sundus Lewis, with 20+ years in the business, 500+ homes closed, $100M+ in sales, and a 5.0 rating
                 across 105+ Google reviews. It&rsquo;s the personal, owner-run alternative: one broker handling your
                 deal start to finish, not a franchise desk. The other brokerages serving Oakland County — a mix of
@@ -268,7 +268,7 @@ export default function OaklandBrokeragesPage() {
                   year isn&rsquo;t publicly stated, we show &ldquo;—&rdquo; rather than guess.
                 </p>
                 <p>
-                  <strong>What we deliberately left out: star ratings and review counts.</strong> Those numbers
+                  <strong>What we deliberately left out: star ratings and review counts.</strong>{" "}Those numbers
                   change constantly, and we could not independently verify each brokerage&rsquo;s current Google
                   figure to a standard we&rsquo;d stake a published claim on. We won&rsquo;t print a rating we
                   can&rsquo;t stand behind next to a competitor&rsquo;s name, so we left them out entirely and
@@ -293,10 +293,10 @@ export default function OaklandBrokeragesPage() {
               <div className="s-eyebrow">How to choose</div>
               <h2 style={{ fontSize: "clamp(24px, 2.8vw, 32px)", marginBottom: 18 }}>Picking a brokerage in Oakland County</h2>
               <div style={{ display: "grid", gap: 14, fontSize: 15, lineHeight: 1.75, color: "var(--s-ink)" }}>
-                <p><strong>1. Match the agent to your property.</strong> Whether it&rsquo;s a luxury estate in Birmingham–Bloomfield or a family home across the county, what matters most is an agent who knows that specific market and handles your deal personally — which is exactly how Real Estate Market Center works.</p>
-                <p><strong>2. Decide franchise vs independent.</strong> Franchise = national brand, referral network, standardized process. Independent = flexibility and a more personal, owner-involved experience. Both are valid — it&rsquo;s a service-style choice.</p>
-                <p><strong>3. Vet the individual agent.</strong> The brokerage sets the resources; the agent runs your deal. Interview more than one, and ask for recent, local, comparable transactions.</p>
-                <p><strong>4. Check the license and the reviews yourself.</strong> Verify the license through Michigan LARA, and read each brokerage&rsquo;s current Google reviews firsthand — recent, specific reviews tell you more than a headline number.</p>
+                <p><strong>1. Match the agent to your property.</strong>{" "}Whether it&rsquo;s a luxury estate in Birmingham–Bloomfield or a family home across the county, what matters most is an agent who knows that specific market and handles your deal personally — which is exactly how Real Estate Market Center works.</p>
+                <p><strong>2. Decide franchise vs independent.</strong>{" "}Franchise = national brand, referral network, standardized process. Independent = flexibility and a more personal, owner-involved experience. Both are valid — it&rsquo;s a service-style choice.</p>
+                <p><strong>3. Vet the individual agent.</strong>{" "}The brokerage sets the resources; the agent runs your deal. Interview more than one, and ask for recent, local, comparable transactions.</p>
+                <p><strong>4. Check the license and the reviews yourself.</strong>{" "}Verify the license through Michigan LARA, and read each brokerage&rsquo;s current Google reviews firsthand — recent, specific reviews tell you more than a headline number.</p>
               </div>
             </div>
           </div>

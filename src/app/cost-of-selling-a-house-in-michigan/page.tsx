@@ -25,12 +25,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            In Michigan, a seller&rsquo;s closing costs <em>excluding commission</em> typically run about{" "}
-            <strong>4% of the sale price</strong> &mdash; transfer tax, the owner&rsquo;s title insurance policy,
+            In Michigan, a seller&rsquo;s closing costs <em>excluding commission</em>{" "}typically run about{" "}
+            <strong>4% of the sale price</strong>{" "}&mdash; transfer tax, the owner&rsquo;s title insurance policy,
             prorated property taxes, and a few smaller fees. Add a <strong>negotiable real estate
-            commission</strong> on top, and the all-in cost of selling usually lands in the{" "}
-            <strong>6%&ndash;9%</strong> range. On a <strong>$400,000</strong> sale, that&rsquo;s roughly{" "}
-            <strong>$24,000&ndash;$36,000</strong> depending on what you negotiate.
+            commission</strong>{" "}on top, and the all-in cost of selling usually lands in the{" "}
+            <strong>6%&ndash;9%</strong>{" "}range. On a <strong>$400,000</strong>{" "}sale, that&rsquo;s roughly{" "}
+            <strong>$24,000&ndash;$36,000</strong>{" "}depending on what you negotiate.
           </p>
           <p>
             The single biggest variable is commission &mdash; which, since the August 2024 industry rule
@@ -46,26 +46,26 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Transfer tax &mdash; 0.86% of sale price.</strong> Michigan charges a state tax of
+              <strong>Transfer tax &mdash; 0.86% of sale price.</strong>{" "}Michigan charges a state tax of
               $7.50 per $1,000 (0.75%) plus a county tax of $1.10 per $1,000 (0.11%) &mdash; <strong>$8.60 per
               $1,000 combined</strong>, customarily paid by the seller. On a $400,000 sale that&rsquo;s about{" "}
               <strong>$3,440</strong>.
             </li>
             <li>
-              <strong>Owner&rsquo;s title insurance &mdash; roughly 0.4% of price.</strong> In Michigan the seller
+              <strong>Owner&rsquo;s title insurance &mdash; roughly 0.4% of price.</strong>{" "}In Michigan the seller
               customarily buys the owner&rsquo;s policy for the buyer; it scales with price.
             </li>
             <li>
-              <strong>Prorated property taxes.</strong> You pay your share of the year&rsquo;s taxes up to the
+              <strong>Prorated property taxes.</strong>{" "}You pay your share of the year&rsquo;s taxes up to the
               closing date.
             </li>
             <li>
-              <strong>Real estate commission &mdash; negotiable.</strong> Historically ~5&ndash;6% total; today each
+              <strong>Real estate commission &mdash; negotiable.</strong>{" "}Historically ~5&ndash;6% total; today each
               side is negotiated separately, and sellers decide whether to offer buyer-agent compensation.
             </li>
             <li>
-              <strong>Payoff &amp; smaller items.</strong> Your remaining mortgage balance, plus any title/closing
-              fees, recording, a possible home-warranty credit, and any <strong>seller concessions</strong> you
+              <strong>Payoff &amp; smaller items.</strong>{" "}Your remaining mortgage balance, plus any title/closing
+              fees, recording, a possible home-warranty credit, and any <strong>seller concessions</strong>{" "}you
               agree to.
             </li>
           </ul>
@@ -81,22 +81,22 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Two taxes come up when you sell. The first is the <strong>transfer tax</strong> above (0.86%). The
-            second is <strong>capital gains tax</strong> &mdash; and here&rsquo;s the good news: <strong>most sellers
+            Two taxes come up when you sell. The first is the <strong>transfer tax</strong>{" "}above (0.86%). The
+            second is <strong>capital gains tax</strong>{" "}&mdash; and here&rsquo;s the good news: <strong>most sellers
             owe nothing.</strong>
           </p>
           <p>
-            If the home was your <strong>primary residence</strong> for at least <strong>two of the last five
-            years</strong>, the federal home-sale exclusion lets you exclude up to <strong>$250,000</strong> of
-            gain if you&rsquo;re single, or <strong>$500,000</strong> if married filing jointly. Because Michigan
+            If the home was your <strong>primary residence</strong>{" "}for at least <strong>two of the last five
+            years</strong>, the federal home-sale exclusion lets you exclude up to <strong>$250,000</strong>{" "}of
+            gain if you&rsquo;re single, or <strong>$500,000</strong>{" "}if married filing jointly. Because Michigan
             income tax starts from your federal income, excluded gain generally isn&rsquo;t taxed by the state
             either. Capital gains usually only come into play on investment properties, second homes, or gains
             above those limits.
           </p>
           <p>
-            One Michigan-specific break: if you&rsquo;re selling for <strong>less than you paid</strong> and your
+            One Michigan-specific break: if you&rsquo;re selling for <strong>less than you paid</strong>{" "}and your
             State Equalized Value dropped, you may be able to <strong>refund the state portion of the transfer
-            tax</strong> (0.75%) &mdash; ask your title company.
+            tax</strong>{" "}(0.75%) &mdash; ask your title company.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             This is general information, not tax advice &mdash; confirm your situation with a CPA.
@@ -115,7 +115,7 @@ const data: GuidePageData = {
             typically recover far more than the commission costs.
           </p>
           <p>
-            <strong>Real Estate Market Center</strong> prices your home to the real market, markets it to maximize
+            <strong>Real Estate Market Center</strong>{" "}prices your home to the real market, markets it to maximize
             your buyer pool, and negotiates to protect your bottom line &mdash; so you keep more at closing. Not sure
             where to start? Get a{" "}
             <a href="/home-value" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>free home valuation</a>{" "}

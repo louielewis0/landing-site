@@ -26,9 +26,9 @@ const data: GuidePageData = {
             Birmingham, and Pontiac. In other words, the district name is a school label — not a city.
           </p>
           <p>
-            <strong>Here's the trap that costs buyers dearly:</strong> a &ldquo;Bloomfield Hills&rdquo; mailing address or
-            a Bloomfield Township location does <em>not</em> guarantee Bloomfield Hills Schools enrollment. The same
-            township is split among <strong>five districts</strong> — Bloomfield Hills, Birmingham, West Bloomfield,
+            <strong>Here's the trap that costs buyers dearly:</strong>{" "}a &ldquo;Bloomfield Hills&rdquo; mailing address or
+            a Bloomfield Township location does <em>not</em>{" "}guarantee Bloomfield Hills Schools enrollment. The same
+            township is split among <strong>five districts</strong>{" "}— Bloomfield Hills, Birmingham, West Bloomfield,
             Pontiac, and Avondale. Two neighbors on the same road can be in different districts. You cannot trust the
             mailing city, the ZIP code, or even a listing's stated schools — only the parcel's actual assignment counts.
           </p>
@@ -40,14 +40,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Bloomfield Hills Schools is ranked among the <strong>top 10 districts in Michigan</strong> (Niche 2026 grade
+            Bloomfield Hills Schools is ranked among the <strong>top 10 districts in Michigan</strong>{" "}(Niche 2026 grade
             A+), with an enrollment around 5,000. The district is unusual in having a single, unified, modern comprehensive
             high school (opened 2015) rather than two competing high schools.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Bloomfield Hills High School</strong> (9–12) — GreatSchools ~9/10. The district also hosts an in-district International Academy IB campus.</li>
-            <li><strong>Middle schools:</strong> North Hills Middle and South Hills Middle (6–8) — both rank among the top tier of Michigan middle schools.</li>
-            <li><strong>Elementary schools:</strong> Conant, Lone Pine, Eastover, and Way — Conant ranks among the top elementaries statewide.</li>
+            <li><strong>Bloomfield Hills High School</strong>{" "}(9–12) — GreatSchools ~9/10. The district also hosts an in-district International Academy IB campus.</li>
+            <li><strong>Middle schools:</strong>{" "}North Hills Middle and South Hills Middle (6–8) — both rank among the top tier of Michigan middle schools.</li>
+            <li><strong>Elementary schools:</strong>{" "}Conant, Lone Pine, Eastover, and Way — Conant ranks among the top elementaries statewide.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             School ratings change year to year; confirm current figures on GreatSchools or Niche before you rely on them.
@@ -62,7 +62,7 @@ const data: GuidePageData = {
           <p>
             Prices vary widely because the district blends the estate homes of the City of Bloomfield Hills with the
             broader Bloomfield Township housing stock. Aggregate figures cluster around the high-$600Ks (Zillow's 2026
-            typical value for the area was roughly $680K), but median <em>sale</em> prices run higher and swing with the
+            typical value for the area was roughly $680K), but median <em>sale</em>{" "}prices run higher and swing with the
             luxury mix.
           </p>
           <p>
@@ -83,8 +83,8 @@ const data: GuidePageData = {
             of the schools sit.
           </p>
           <p>
-            <strong>One caution:</strong> some desirable pockets — particularly those near the Birmingham line, like parts
-            of Bloomfield Village — actually feed <em>Birmingham</em> Public Schools, not Bloomfield Hills. A great
+            <strong>One caution:</strong>{" "}some desirable pockets — particularly those near the Birmingham line, like parts
+            of Bloomfield Village — actually feed <em>Birmingham</em>{" "}Public Schools, not Bloomfield Hills. A great
             neighborhood name is not proof of district. Always confirm the specific parcel.
           </p>
         </>
@@ -96,7 +96,7 @@ const data: GuidePageData = {
         <>
           <p>
             Because Bloomfield Township is split five ways, the only reliable check is the <strong>parcel's actual
-            assignment</strong> — confirmed against the district's boundary map or by contacting Bloomfield Hills Schools
+            assignment</strong>{" "}— confirmed against the district's boundary map or by contacting Bloomfield Hills Schools
             directly with the exact address. The township even publishes its school map &ldquo;for reference only&rdquo;
             and tells residents to verify per address.
           </p>

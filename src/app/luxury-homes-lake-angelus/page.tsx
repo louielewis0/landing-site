@@ -21,16 +21,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Lake Angelus is an <strong>incorporated city</strong> (since 1984) in Oakland County &mdash; and one of
+            Lake Angelus is an <strong>incorporated city</strong>{" "}(since 1984) in Oakland County &mdash; and one of
             Michigan&rsquo;s <strong>smallest</strong>, with a population around <strong>287</strong>. The entire city is
-            built around its own private, all-sports lake of roughly <strong>477 acres</strong> &mdash; about{" "}
-            <strong>34% of the city is water</strong> &mdash; and the lake has <strong>no public access</strong>. It&rsquo;s
+            built around its own private, all-sports lake of roughly <strong>477 acres</strong>{" "}&mdash; about{" "}
+            <strong>34% of the city is water</strong>{" "}&mdash; and the lake has <strong>no public access</strong>. It&rsquo;s
             a residents-only enclave of estate homes on their own private water.
           </p>
           <p>
             It&rsquo;s also extraordinarily affluent: Lake Angelus is frequently cited as the <strong>wealthiest city in
             Michigan by income</strong>, with an average household income reported around <strong>$372,000</strong>{" "}
-            (2024). Typical home value sits near <strong>$1.7 million</strong> (Zillow/Redfin, 2026, approximate) &mdash;
+            (2024). Typical home value sits near <strong>$1.7 million</strong>{" "}(Zillow/Redfin, 2026, approximate) &mdash;
             and the finest lakefront estates run well beyond that.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures are approximate and move with this very thin market (2026).</p>
@@ -42,10 +42,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>A private lake, not a public one.</strong> With no public boat launch or access, the lake belongs to the city&rsquo;s residents &mdash; a level of privacy no public all-sports lake in Oakland County can match.</li>
-            <li><strong>Scarcity by design.</strong> A tiny city of a few hundred people means a handful of estate homes and almost no turnover &mdash; when one trades, it&rsquo;s an event.</li>
-            <li><strong>Old-estate character.</strong> Large auto-era lakefront estates on private, wooded grounds, moments from Bloomfield Hills, Clarkston, and the I-75 corridor.</li>
-            <li><strong>Schools</strong> &mdash; the city is split by parcel across districts (Pontiac is the most-documented, with Waterford and Avondale serving parts), so confirm the exact district before you offer.</li>
+            <li><strong>A private lake, not a public one.</strong>{" "}With no public boat launch or access, the lake belongs to the city&rsquo;s residents &mdash; a level of privacy no public all-sports lake in Oakland County can match.</li>
+            <li><strong>Scarcity by design.</strong>{" "}A tiny city of a few hundred people means a handful of estate homes and almost no turnover &mdash; when one trades, it&rsquo;s an event.</li>
+            <li><strong>Old-estate character.</strong>{" "}Large auto-era lakefront estates on private, wooded grounds, moments from Bloomfield Hills, Clarkston, and the I-75 corridor.</li>
+            <li><strong>Schools</strong>{" "}&mdash; the city is split by parcel across districts (Pontiac is the most-documented, with Waterford and Avondale serving parts), so confirm the exact district before you offer.</li>
           </ul>
         </>
       ),
@@ -55,13 +55,13 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            In a market this small and private, there is effectively <strong>no public pipeline</strong> &mdash; estates
+            In a market this small and private, there is effectively <strong>no public pipeline</strong>{" "}&mdash; estates
             here change hands quietly, through relationships, often entirely <strong>off-market</strong>. If you want in,
             or you own here and want to sell discreetly, network access isn&rsquo;t a nicety; it&rsquo;s the only way.
           </p>
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
-            Oakland County&rsquo;s most exclusive lakefront and estate markets, has closed <strong>$100M+</strong> in the
+            Oakland County&rsquo;s most exclusive lakefront and estate markets, has closed <strong>$100M+</strong>{" "}in the
             county, and holds a <strong>5.0 rating across 110+ Google reviews</strong>. For a market like Lake Angelus,
             discretion and off-market reach are everything.
           </p>

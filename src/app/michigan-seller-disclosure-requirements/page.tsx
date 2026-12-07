@@ -31,11 +31,11 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Under Michigan&rsquo;s <strong>Seller Disclosure Act</strong> (Act 92 of 1993), a seller of
-            residential property with <strong>one to four dwelling units</strong> must give the buyer a
-            completed <strong>Seller&rsquo;s Disclosure Statement</strong> &mdash; a standard form listing the
+            Under Michigan&rsquo;s <strong>Seller Disclosure Act</strong>{" "}(Act 92 of 1993), a seller of
+            residential property with <strong>one to four dwelling units</strong>{" "}must give the buyer a
+            completed <strong>Seller&rsquo;s Disclosure Statement</strong>{" "}&mdash; a standard form listing the
             known condition of the home. You deliver it <strong>before the purchase agreement is
-            signed</strong> (the purchase agreement can allow for delivery shortly after acceptance, but
+            signed</strong>{" "}(the purchase agreement can allow for delivery shortly after acceptance, but
             earlier is always safer).
           </p>
           <p>
@@ -56,29 +56,29 @@ const data: GuidePageData = {
           <p>The disclosure form walks through the home&rsquo;s known condition, including:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Systems &amp; appliances:</strong> heating/cooling, plumbing, electrical, water
+              <strong>Systems &amp; appliances:</strong>{" "}heating/cooling, plumbing, electrical, water
               heater, sump pump, included appliances, and whether they&rsquo;re in working order.
             </li>
             <li>
-              <strong>Structure:</strong> roof, foundation, basement, walls, windows, insulation &mdash; and
+              <strong>Structure:</strong>{" "}roof, foundation, basement, walls, windows, insulation &mdash; and
               any known leaks, settling, or water intrusion.
             </li>
             <li>
-              <strong>Environmental:</strong> known presence of asbestos, radon, lead, underground
+              <strong>Environmental:</strong>{" "}known presence of asbestos, radon, lead, underground
               storage tanks, contaminated soil, or methamphetamine production.
             </li>
             <li>
-              <strong>Legal &amp; boundary items:</strong> easements, encroachments, shared features
+              <strong>Legal &amp; boundary items:</strong>{" "}easements, encroachments, shared features
               (fences, driveways, walls), zoning issues, unpermitted modifications, HOA obligations,
               outstanding assessments, and any pending litigation affecting the property.
             </li>
             <li>
-              <strong>Surroundings &amp; rights:</strong> proximity to farms, landfills, airports, or
+              <strong>Surroundings &amp; rights:</strong>{" "}proximity to farms, landfills, airports, or
               shooting ranges; whether you carry flood insurance; and whether you own the mineral rights.
             </li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
-            Separately, federal law requires a <strong>lead-based paint disclosure</strong> for any home
+            Separately, federal law requires a <strong>lead-based paint disclosure</strong>{" "}for any home
             built before 1978 &mdash; that&rsquo;s on top of the state form.
           </p>
         </>
@@ -113,16 +113,16 @@ const data: GuidePageData = {
         <>
           <p>
             If you genuinely don&rsquo;t know the answer to something, you say so &mdash; &ldquo;unknown&rdquo; is a
-            valid answer, and the law only asks for your <strong>good-faith</strong> knowledge, not a
+            valid answer, and the law only asks for your <strong>good-faith</strong>{" "}knowledge, not a
             professional inspection. The danger isn&rsquo;t imperfection; it&rsquo;s{" "}
-            <strong>knowingly concealing or misstating</strong> a defect you were aware of, which can
+            <strong>knowingly concealing or misstating</strong>{" "}a defect you were aware of, which can
             expose you to a claim after closing.
           </p>
           <p>
-            Selling a home &ldquo;as-is&rdquo; does <em>not</em> remove the disclosure duty either &mdash; as-is
+            Selling a home &ldquo;as-is&rdquo; does <em>not</em>{" "}remove the disclosure duty either &mdash; as-is
             addresses who pays for repairs, not whether you have to be honest about known problems. When
             in doubt, disclose it and let the buyer decide; it protects you. Thinking about selling? See{" "}
-            <a href="/sell-your-home-metro-detroit">how to sell your home for more</a> and your{" "}
+            <a href="/sell-your-home-metro-detroit">how to sell your home for more</a>{" "}and your{" "}
             <a href="/michigan-closing-costs">Michigan closing costs</a>.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>

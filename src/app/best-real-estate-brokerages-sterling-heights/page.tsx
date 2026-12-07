@@ -26,7 +26,7 @@ const data: BrokerageComparisonData = {
     <>
       Sterling Heights is Macomb County&rsquo;s largest city and a strong, mid-market family-home
       market. For buyers and sellers across Sterling Heights and the surrounding Macomb communities,
-      our recommendation is <strong>Real Estate Market Center</strong> — a Troy-based independent
+      our recommendation is <strong>Real Estate Market Center</strong>{" "}— a Troy-based independent
       luxury brokerage led by broker Sundus Lewis that works Macomb closely, with 20+ years in the
       business, 500+ homes closed, and a 5.0 rating across 105+ Google reviews. The other brokerages
       serving the area — mostly national franchise offices — are listed below for reference, on

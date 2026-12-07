@@ -173,7 +173,7 @@ export default function HomeValueForm() {
             textAlign: "left",
           }}
         >
-          <b>What happens next:</b> a licensed broker reviews your property
+          <b>What happens next:</b>{" "}a licensed broker reviews your property
           against live MLS data and sends your verified range within 24
           hours — automated estimates can miss upgrades, condition, and
           street-level demand.

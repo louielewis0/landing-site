@@ -31,7 +31,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            West Bloomfield suits buyers who want <strong>space, privacy, and water</strong> &mdash;
+            West Bloomfield suits buyers who want <strong>space, privacy, and water</strong>{" "}&mdash;
             larger wooded lots, lake access, and a calmer, residential pace. It&rsquo;s popular with
             move-up families and anyone drawn to lake living within easy reach of Metro Detroit&rsquo;s job
             centers. If walkable downtown nightlife is your priority, this isn&rsquo;t that &mdash; and that&rsquo;s
@@ -46,7 +46,7 @@ const data: GuidePageData = {
         <>
           <p>
             West Bloomfield has one of the highest concentrations of lakes in the region. Life here
-            revolves around <strong>the water</strong> &mdash; lakefront homes, all-sports lakes for
+            revolves around <strong>the water</strong>{" "}&mdash; lakefront homes, all-sports lakes for
             boating, and a network of parks and the West Bloomfield Trail. It&rsquo;s leafy, established,
             and quiet, with strong shopping and dining along Orchard Lake Road and a tight-knit
             community feel.
@@ -60,7 +60,7 @@ const data: GuidePageData = {
         <>
           <p>
             Here&rsquo;s the thing to understand before you buy: the township is split among{" "}
-            <strong>four school districts</strong> &mdash; West Bloomfield, Walled Lake, Bloomfield Hills,
+            <strong>four school districts</strong>{" "}&mdash; West Bloomfield, Walled Lake, Bloomfield Hills,
             and Farmington. Buyers price the district, so the boundary genuinely matters. See{" "}
             <a href="/homes-in-the-west-bloomfield-school-district">the West Bloomfield school district guide</a>{" "}
             and always verify the parcel.
@@ -73,16 +73,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The typical West Bloomfield home value is about <strong>$457,000</strong> (up ~2.8% year
+            The typical West Bloomfield home value is about <strong>$457,000</strong>{" "}(up ~2.8% year
             over year), with a median around 23 days on market. But that township-wide figure blends
-            everything from condos to <strong>custom lakefront estates</strong> &mdash; and waterfront
+            everything from condos to <strong>custom lakefront estates</strong>{" "}&mdash; and waterfront
             homes on all-sports lakes carry substantial premiums, valued on an entirely different comp
             set.
           </p>
           <p>
             <a href="/what-is-my-home-worth-west-bloomfield">See West Bloomfield home values</a>{" "}
             &middot;{" "}
-            <a href="/west-bloomfield-lakefront-homes">West Bloomfield lakefront guide</a> &middot;{" "}
+            <a href="/west-bloomfield-lakefront-homes">West Bloomfield lakefront guide</a>{" "}&middot;{" "}
             <a href="https://themiledetroit.com/markets/west-bloomfield" target="_blank" rel="noopener noreferrer">West Bloomfield market trends on The Mile</a>
           </p>
         </>

@@ -154,7 +154,7 @@ export default function Checker() {
           </div>
           <p style={{ fontSize: 14, color: "var(--s-muted)", marginTop: 8 }}>
             {eligible
-              ? <>Based on your answers, you likely qualify for the <strong>MI Home Loan</strong> plus up to <strong>{fmtUSD(MAX_DPA)}</strong> in down-payment assistance — a 0% second loan with no monthly payment, repaid only when you sell, refinance, or pay off the mortgage.</>
+              ? <>Based on your answers, you likely qualify for the <strong>MI Home Loan</strong>{" "}plus up to <strong>{fmtUSD(MAX_DPA)}</strong>{" "}in down-payment assistance — a 0% second loan with no monthly payment, repaid only when you sell, refinance, or pay off the mortgage.</>
               : <>You may still qualify — the flagged items below aren&rsquo;t always dealbreakers (a targeted-area purchase, another loan program, or a quick credit plan can change the answer). Let&rsquo;s look at your options.</>}
           </p>
 

@@ -46,7 +46,7 @@ const data: GuidePageData = {
             Every good sale starts with an honest price. Overprice and the home sits, goes stale,
             and ultimately sells for less; underprice and you leave money on the table. We price
             on <strong>recorded comparable sales from the last 90 days on your street and in your
-            neighborhood</strong> — then adjust for condition, updates, and what buyers are
+            neighborhood</strong>{" "}— then adjust for condition, updates, and what buyers are
             actually paying right now.
           </p>
           <p>
@@ -67,31 +67,31 @@ const data: GuidePageData = {
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 12 }}>
             <li>
-              <strong>Strategic pricing.</strong> A comparable-sales analysis sets a price that
+              <strong>Strategic pricing.</strong>{" "}A comparable-sales analysis sets a price that
               drives competition and showings in the critical first two weeks — when buyer
               attention and offer strength peak.
             </li>
             <li>
-              <strong>Prep &amp; presentation.</strong> A walkthrough with a punch list of the
+              <strong>Prep &amp; presentation.</strong>{" "}A walkthrough with a punch list of the
               high-ROI fixes and staging moves that actually move the needle — we tell you what&rsquo;s
               worth doing and, just as importantly, what isn&rsquo;t.
             </li>
             <li>
-              <strong>Professional marketing.</strong> High-quality photography, a compelling
+              <strong>Professional marketing.</strong>{" "}High-quality photography, a compelling
               listing, and full MLS syndication to Zillow, Realtor.com, Redfin and the portals
               where buyers actually search — plus targeted social and our own channels.
             </li>
             <li>
-              <strong>Proactive buyer outreach.</strong> We don&rsquo;t just list and wait. We work
+              <strong>Proactive buyer outreach.</strong>{" "}We don&rsquo;t just list and wait. We work
               our buyer network and the agent community directly to put your home in front of the
               right people fast.
             </li>
             <li>
-              <strong>Hard negotiation.</strong> 20+ years of deal experience on your side of the
+              <strong>Hard negotiation.</strong>{" "}20+ years of deal experience on your side of the
               table — on price, contingencies, inspection items, and timing — to protect your net.
             </li>
             <li>
-              <strong>Managed to the closing table.</strong> Appraisal, title, and inspection
+              <strong>Managed to the closing table.</strong>{" "}Appraisal, title, and inspection
               coordination handled, with clear communication the whole way so there are no
               surprises.
             </li>
@@ -108,26 +108,26 @@ const data: GuidePageData = {
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>State &amp; county transfer tax</strong> — about <strong>$8.60 per $1,000</strong> of
+              <strong>State &amp; county transfer tax</strong>{" "}— about <strong>$8.60 per $1,000</strong>{" "}of
               sale price (0.86%), customarily paid by the seller in Michigan.
             </li>
             <li>
-              <strong>Owner&rsquo;s title insurance</strong> — customarily a seller cost in Michigan,
+              <strong>Owner&rsquo;s title insurance</strong>{" "}— customarily a seller cost in Michigan,
               scaled to sale price.
             </li>
             <li>
-              <strong>Real estate commission</strong> — negotiable, and (post-2024 rule changes)
+              <strong>Real estate commission</strong>{" "}— negotiable, and (post-2024 rule changes)
               increasingly negotiated separately for each side. We&rsquo;ll walk you through your
               options transparently before you sign anything.
             </li>
             <li>
               <strong>Prorated property taxes, any seller concessions, and payoff of your
-              mortgage</strong> — netted out at closing.
+              mortgage</strong>{" "}— netted out at closing.
             </li>
           </ul>
           <p>
             Want your real bottom line? Run your numbers on the{" "}
-            <a href="/home-sale-proceeds-calculator">net proceeds calculator</a> — or if you&rsquo;re
+            <a href="/home-sale-proceeds-calculator">net proceeds calculator</a>{" "}— or if you&rsquo;re
             weighing keeping it as a rental, the{" "}
             <a href="/sell-or-rent-calculator">sell-or-rent calculator</a>.
           </p>
@@ -140,7 +140,7 @@ const data: GuidePageData = {
         <>
           <p>
             In today&rsquo;s Metro Detroit market, well-priced, well-prepped homes are still selling
-            in roughly <strong>two to four weeks</strong> of market time, then another ~30–45 days to
+            in roughly <strong>two to four weeks</strong>{" "}of market time, then another ~30–45 days to
             close. The path:
           </p>
           <ol style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
@@ -164,7 +164,7 @@ const data: GuidePageData = {
         <>
           <p>
             At a big franchise, your listing is one of hundreds on a desk. With{" "}
-            {company.name}, you work directly with broker-owner <strong>Sundus Lewis</strong> — the
+            {company.name}, you work directly with broker-owner <strong>Sundus Lewis</strong>{" "}— the
             person whose name is on the door and whose reputation rides on every sale. That means
             senior-level attention, faster decisions, and marketing tailored to your home rather
             than run through a corporate template.

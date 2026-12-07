@@ -41,14 +41,14 @@ export default function Page() {
             <>
               <p>
                 MSHDA — the Michigan State Housing Development Authority — pairs a first mortgage (the{" "}
-                <strong>MI Home Loan</strong>) with the <strong>MI 10K DPA</strong>: up to <strong>$10,000</strong> toward
+                <strong>MI Home Loan</strong>) with the <strong>MI 10K DPA</strong>: up to <strong>$10,000</strong>{" "}toward
                 your down payment, closing costs, and prepaid expenses. The best part is how it&rsquo;s structured — it&rsquo;s
                 a <strong>0% interest second loan with no monthly payment</strong>. You don&rsquo;t pay it back until you sell
                 the home, refinance, or pay off the first mortgage. For many first-time buyers, this is the difference
                 between buying now and waiting years to save.
               </p>
               <p>
-                It&rsquo;s available <strong>statewide</strong> (it replaced the old $7,500 program), and it has to be paired
+                It&rsquo;s available <strong>statewide</strong>{" "}(it replaced the old $7,500 program), and it has to be paired
                 with a MI Home Loan first mortgage through a MSHDA-participating lender.
               </p>
             </>
@@ -60,15 +60,15 @@ export default function Page() {
             <>
               <p>The core requirements, current as of the June 2026 limits:</p>
               <p>
-                <strong>First-time buyer</strong> — you haven&rsquo;t owned a home in the last 3 years. Exception: in MSHDA{" "}
-                <strong>&ldquo;targeted areas&rdquo;</strong> (including Detroit, Pontiac, Southfield, and others), repeat
+                <strong>First-time buyer</strong>{" "}— you haven&rsquo;t owned a home in the last 3 years. Exception: in MSHDA{" "}
+                <strong>&ldquo;targeted areas&rdquo;</strong>{" "}(including Detroit, Pontiac, Southfield, and others), repeat
                 buyers also qualify.
               </p>
               <p>
-                <strong>Credit score of at least 640.</strong> <strong>Household income</strong> under MSHDA&rsquo;s limit —
+                <strong>Credit score of at least 640.</strong> <strong>Household income</strong>{" "}under MSHDA&rsquo;s limit —
                 which varies by county, household size, and whether the area is targeted (roughly $104,800 for a 1–2 person
                 household in non-targeted Oakland, Macomb, or Wayne County, and higher in targeted areas). <strong>Purchase
-                price</strong> under the statewide limit of <strong>$566,355</strong>. And a short{" "}
+                price</strong>{" "}under the statewide limit of <strong>$566,355</strong>. And a short{" "}
                 <strong>homebuyer education course</strong>, usually completed online.
               </p>
               <p>

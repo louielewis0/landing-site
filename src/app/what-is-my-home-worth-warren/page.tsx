@@ -32,9 +32,9 @@ const data: GuidePageData = {
         <>
           <p>
             The typical Warren home value is about <strong>$200,537</strong>, up{" "}
-            <strong>+0.4% year over year</strong> on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
-            sale price is around <strong>$225,000</strong> (+5.6%), with a median of roughly{" "}
-            <strong>21 days on market</strong> on the highest volume we track —{" "}
+            <strong>+0.4% year over year</strong>{" "}on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
+            sale price is around <strong>$225,000</strong>{" "}(+5.6%), with a median of roughly{" "}
+            <strong>21 days on market</strong>{" "}on the highest volume we track —{" "}
             <strong>~483 homes sold</strong>. Warren is a large, liquid, attainable market.
           </p>
           <p>
@@ -50,21 +50,21 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Affordability &amp; demand.</strong> As one of the most attainable markets in the
+              <strong>Affordability &amp; demand.</strong>{" "}As one of the most attainable markets in the
               region, Warren draws a deep pool of first-time buyers and investors, keeping sales
               volume high and well-priced homes moving.
             </li>
             <li>
-              <strong>Jobs &amp; location.</strong> The GM Tech Center and other major employers,
+              <strong>Jobs &amp; location.</strong>{" "}The GM Tech Center and other major employers,
               plus close-in access to Detroit and the I-696/I-75 corridors, anchor steady demand.
             </li>
             <li>
-              <strong>Schools.</strong> Warren is served by several districts — including Warren
+              <strong>Schools.</strong>{" "}Warren is served by several districts — including Warren
               Consolidated, Van Dyke, Fitzgerald, and Center Line — and the specific district affects
               a home&rsquo;s buyer pool.
             </li>
             <li>
-              <strong>Condition premium.</strong> In an affordable, high-turnover market, updated and
+              <strong>Condition premium.</strong>{" "}In an affordable, high-turnover market, updated and
               move-in-ready homes stand out sharply and sell at the top of their range.
             </li>
           </ul>
@@ -94,7 +94,7 @@ const data: GuidePageData = {
             you&rsquo;re selling your first home or an investment property.
           </p>
           <p>
-            <a href="/home-value">Get your free Warren home valuation &rarr;</a> · Investor? See the{" "}
+            <a href="/home-value">Get your free Warren home valuation &rarr;</a>{" "}· Investor? See the{" "}
             <a href="/rental-property-roi-calculator">rental ROI calculator</a>.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

@@ -21,7 +21,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Troy&rsquo;s <strong>typical home value sits roughly in the $450,000&ndash;$510,000 range</strong> (Movoto,
+            Troy&rsquo;s <strong>typical home value sits roughly in the $450,000&ndash;$510,000 range</strong>{" "}(Movoto,
             NeighborhoodScout, 2026, approximate) &mdash; &ldquo;very high for Michigan,&rdquo; and that&rsquo;s the blended
             citywide figure, not the high end. The <strong>luxury tier generally begins around $700K&ndash;$800K</strong>,
             where you move into larger, newer-build and estate-scale homes, with the top of the market running past{" "}
@@ -42,10 +42,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Schools &mdash; the core driver.</strong> Troy School District is consistently among Michigan&rsquo;s best: Troy High (9/10) and Athens High (8/10) are both College Success Award winners, and top elementaries rate 10/10 on GreatSchools. A $555M bond (2022) is reinvesting across the district. For many buyers, the schools <em>are</em> the reason.</li>
-            <li><strong>The Somerset Collection.</strong> One of the country&rsquo;s premier luxury malls &mdash; Nordstrom, Macy&rsquo;s, Neiman Marcus, and Saks under essentially one roof, plus Dior, Herm&egrave;s, and Gucci. A genuine luxury-lifestyle anchor most suburbs can&rsquo;t claim.</li>
-            <li><strong>Jobs &amp; corporate base.</strong> Troy is home to major HQs and offices &mdash; Aptiv, Altair, Kelly Services, J.D. Power, Plex &mdash; and carries Michigan&rsquo;s #2 cumulative property value (after Detroit). That employment base feeds steady executive housing demand.</li>
-            <li><strong>Where the estates cluster.</strong> The largest-lot and newer estate homes tend to concentrate in <strong>north Troy</strong>, toward the Bloomfield and Long Lake corridor; we&rsquo;ll map the specific pockets that fit your price and plan.</li>
+            <li><strong>Schools &mdash; the core driver.</strong>{" "}Troy School District is consistently among Michigan&rsquo;s best: Troy High (9/10) and Athens High (8/10) are both College Success Award winners, and top elementaries rate 10/10 on GreatSchools. A $555M bond (2022) is reinvesting across the district. For many buyers, the schools <em>are</em>{" "}the reason.</li>
+            <li><strong>The Somerset Collection.</strong>{" "}One of the country&rsquo;s premier luxury malls &mdash; Nordstrom, Macy&rsquo;s, Neiman Marcus, and Saks under essentially one roof, plus Dior, Herm&egrave;s, and Gucci. A genuine luxury-lifestyle anchor most suburbs can&rsquo;t claim.</li>
+            <li><strong>Jobs &amp; corporate base.</strong>{" "}Troy is home to major HQs and offices &mdash; Aptiv, Altair, Kelly Services, J.D. Power, Plex &mdash; and carries Michigan&rsquo;s #2 cumulative property value (after Detroit). That employment base feeds steady executive housing demand.</li>
+            <li><strong>Where the estates cluster.</strong>{" "}The largest-lot and newer estate homes tend to concentrate in <strong>north Troy</strong>, toward the Bloomfield and Long Lake corridor; we&rsquo;ll map the specific pockets that fit your price and plan.</li>
           </ul>
         </>
       ),
@@ -55,15 +55,15 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Troy draws a distinct luxury buyer: <strong>relocating executives</strong> (often corporate transfers who
-            prioritize schools and commute), <strong>move-up families</strong> trading up within a top district, and a
-            large, established <strong>Asian-American community</strong> (roughly 27&ndash;28% of the city) for whom
+            Troy draws a distinct luxury buyer: <strong>relocating executives</strong>{" "}(often corporate transfers who
+            prioritize schools and commute), <strong>move-up families</strong>{" "}trading up within a top district, and a
+            large, established <strong>Asian-American community</strong>{" "}(roughly 27&ndash;28% of the city) for whom
             Troy&rsquo;s schools and amenities are a major draw. Median household income runs around{" "}
-            <strong>$120,000</strong> (2024 ACS) &mdash; an affluent, professional base.
+            <strong>$120,000</strong>{" "}(2024 ACS) &mdash; an affluent, professional base.
           </p>
           <p>
             That buyer pool rewards homes that are <strong>turnkey, well-located for schools, and sized for
-            executives</strong> &mdash; and it means well-prepared Troy listings move. For a broader comparison, see{" "}
+            executives</strong>{" "}&mdash; and it means well-prepared Troy listings move. For a broader comparison, see{" "}
             <a href="/troy-vs-birmingham" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Troy vs. Birmingham</a>{" "}
             and{" "}
             <a href="/homes-in-the-troy-school-district" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>homes in the Troy School District</a>.
@@ -76,14 +76,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            In an executive-relocation market, <strong>pricing and presentation decide everything</strong> &mdash; the
+            In an executive-relocation market, <strong>pricing and presentation decide everything</strong>{" "}&mdash; the
             buyers are informed, often on a timeline, and comparing Troy against Rochester Hills, Birmingham, and
             Bloomfield. Getting the school-boundary story, the comp set, and the staging right is the difference between a
             quick strong sale and a stale listing.
           </p>
           <p>
-            <strong>Sundus Lewis</strong> and <strong>Real Estate Market Center</strong> specialize in Troy and the
-            surrounding Oakland County luxury markets, have closed <strong>$100M+</strong> across the metro, and hold a{" "}
+            <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}specialize in Troy and the
+            surrounding Oakland County luxury markets, have closed <strong>$100M+</strong>{" "}across the metro, and hold a{" "}
             <strong>5.0 rating across 110+ Google reviews</strong>. We help executives and move-up buyers find the right
             home in the right school pocket &mdash; and market Troy estates to the buyers who pay for them.
           </p>

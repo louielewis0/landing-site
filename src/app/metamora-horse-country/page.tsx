@@ -23,9 +23,9 @@ const data: GuidePageData = {
           <p>
             Metamora &mdash; a village within Metamora Township in Lapeer County, straddling the north-Oakland line &mdash;
             is genuine <strong>equestrian country</strong>. Its identity is anchored by the <strong>Metamora Hunt</strong>,
-            established in <strong>1928</strong> (recognized 1930) and one of Michigan&rsquo;s oldest recognized hunts,
-            which rides across roughly <strong>36 square miles</strong> of preserved rolling hunt country. The result is a
-            landscape of <strong>horse farms, acreage estates, paddocks, and barns</strong> you simply don&rsquo;t find in
+            established in <strong>1928</strong>{" "}(recognized 1930) and one of Michigan&rsquo;s oldest recognized hunts,
+            which rides across roughly <strong>36 square miles</strong>{" "}of preserved rolling hunt country. The result is a
+            landscape of <strong>horse farms, acreage estates, paddocks, and barns</strong>{" "}you simply don&rsquo;t find in
             the built-up suburbs to the south.
           </p>
           <p>
@@ -41,9 +41,9 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Typical homes (ZIP 48455):</strong> a median around <strong>$413,000</strong> (2026, approximate) covers village and country homes.</li>
-            <li><strong>Equestrian &amp; estate tier:</strong> horse properties and acreage estates run roughly <strong>$500K to $1.5M+</strong>.</li>
-            <li><strong>Trophy horse farms:</strong> the finest estate farms have listed from about <strong>$1.8M up to ~$5.95M</strong> &mdash; including a documented 160-acre estate with its own private lake inside the Metamora Hunt country.</li>
+            <li><strong>Typical homes (ZIP 48455):</strong>{" "}a median around <strong>$413,000</strong>{" "}(2026, approximate) covers village and country homes.</li>
+            <li><strong>Equestrian &amp; estate tier:</strong>{" "}horse properties and acreage estates run roughly <strong>$500K to $1.5M+</strong>.</li>
+            <li><strong>Trophy horse farms:</strong>{" "}the finest estate farms have listed from about <strong>$1.8M up to ~$5.95M</strong>{" "}&mdash; including a documented 160-acre estate with its own private lake inside the Metamora Hunt country.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             High-end figures are list/asking prices (2026), not confirmed closed sales; prices move with this thin,
@@ -60,7 +60,7 @@ const data: GuidePageData = {
             Metamora buyers want <strong>land and the equestrian life</strong>: horse owners, gentleman-farm estates, and
             families who want acreage, privacy, and rolling views within reach of the metro. Buying a working horse
             property is different from buying a suburban home &mdash; <strong>acreage, zoning, water, barns and stabling,
-            pasture, and trail/hunt access</strong> all drive value &mdash; so you want an agent who understands equestrian
+            pasture, and trail/hunt access</strong>{" "}all drive value &mdash; so you want an agent who understands equestrian
             property, not just square footage.
           </p>
           <p>
@@ -78,8 +78,8 @@ const data: GuidePageData = {
         <>
           <p>
             Metamora is a specialized, under-covered market &mdash; the best horse farms and estates often trade quietly
-            among people who know the area and the hunt. <strong>Sundus Lewis</strong> and <strong>Real Estate Market
-            Center</strong> have closed <strong>$100M+</strong> across Metro Detroit and hold a <strong>5.0 rating across
+            among people who know the area and the hunt. <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market
+            Center</strong>{" "}have closed <strong>$100M+</strong>{" "}across Metro Detroit and hold a <strong>5.0 rating across
             110+ Google reviews</strong>. We help buyers evaluate acreage, stabling, and estate value correctly, and help
             sellers reach the narrow pool of buyers who actually want Metamora horse country.
           </p>

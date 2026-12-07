@@ -23,8 +23,8 @@ const data: GuidePageData = {
           <p>
             At roughly <strong>1,280 acres and about 123 feet deep</strong>, Cass Lake is the{" "}
             <strong>largest and deepest lake in Oakland County</strong>. It&rsquo;s a <strong>public, all-sports
-            lake</strong> on the main branch of the Clinton River chain, bordered by <strong>Waterford Township, West
-            Bloomfield, Orchard Lake Village, Keego Harbor,</strong> and the city of Cass Lake, and home to the Pontiac
+            lake</strong>{" "}on the main branch of the Clinton River chain, bordered by <strong>Waterford Township, West
+            Bloomfield, Orchard Lake Village, Keego Harbor,</strong>{" "}and the city of Cass Lake, and home to the Pontiac
             Yacht Club and Dodge No. 4 State Park.
           </p>
           <p>
@@ -43,12 +43,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Cass Lake is unusually <strong>liquid for a luxury-lake market</strong> &mdash; a true estate tier stacked on
-            an accessible base. Recent active inventory has spanned roughly <strong>$400,000 at the entry</strong> to a{" "}
-            <strong>~$10 million lakefront estate</strong> at the top, with a broad mid-range from about{" "}
-            <strong>$415K into the $1M&ndash;$1.4M</strong> band, plus lake lots for buyers who want to build. Because the
+            Cass Lake is unusually <strong>liquid for a luxury-lake market</strong>{" "}&mdash; a true estate tier stacked on
+            an accessible base. Recent active inventory has spanned roughly <strong>$400,000 at the entry</strong>{" "}to a{" "}
+            <strong>~$10 million lakefront estate</strong>{" "}at the top, with a broad mid-range from about{" "}
+            <strong>$415K into the $1M&ndash;$1.4M</strong>{" "}band, plus lake lots for buyers who want to build. Because the
             lake is public and all-sports, <strong>direct frontage with permanent deep-water dockage commands the
-            premium</strong> over canal, lagoon, or lake-access homes.
+            premium</strong>{" "}over canal, lagoon, or lake-access homes.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
             Active-listing ranges are approximate and from a single aggregator, current late 2026 &mdash; we&rsquo;ll pull live, address-level comps and closed sales on request.
@@ -61,10 +61,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Frontage type &amp; dockage.</strong> Direct lakefront with usable deep-water dockage is the top tier; lake-access, lagoon, and canal homes trade well below it. On a lake this deep, dockability for larger boats is a real premium.</li>
-            <li><strong>All-sports, big-water recreation.</strong> Size and depth mean genuine boating, watersports, and a yacht-club scene &mdash; the reason Cass Lake draws lifestyle buyers, not just view buyers.</li>
-            <li><strong>The chain.</strong> Cass sits on the Clinton River chain (connected toward Loon Lake above and Elizabeth/Sylvan below), expanding the usable water.</li>
-            <li><strong>Which shore.</strong> Orchard Lake Village and West Bloomfield addresses, schools, and lot privacy shift value meaningfully from one side of the lake to another.</li>
+            <li><strong>Frontage type &amp; dockage.</strong>{" "}Direct lakefront with usable deep-water dockage is the top tier; lake-access, lagoon, and canal homes trade well below it. On a lake this deep, dockability for larger boats is a real premium.</li>
+            <li><strong>All-sports, big-water recreation.</strong>{" "}Size and depth mean genuine boating, watersports, and a yacht-club scene &mdash; the reason Cass Lake draws lifestyle buyers, not just view buyers.</li>
+            <li><strong>The chain.</strong>{" "}Cass sits on the Clinton River chain (connected toward Loon Lake above and Elizabeth/Sylvan below), expanding the usable water.</li>
+            <li><strong>Which shore.</strong>{" "}Orchard Lake Village and West Bloomfield addresses, schools, and lot privacy shift value meaningfully from one side of the lake to another.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             For the surrounding market, see our{" "}
@@ -86,8 +86,8 @@ const data: GuidePageData = {
             matters at the top.
           </p>
           <p>
-            <strong>Sundus Lewis</strong> and <strong>Real Estate Market Center</strong> help buyers and sellers across
-            Cass Lake and the Orchard Lake / West Bloomfield chain. We&rsquo;ve closed <strong>$100M+</strong> across the
+            <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}help buyers and sellers across
+            Cass Lake and the Orchard Lake / West Bloomfield chain. We&rsquo;ve closed <strong>$100M+</strong>{" "}across the
             metro, hold a <strong>5.0 rating across 110+ Google reviews</strong>, and will tell you honestly what a given
             dock, frontage, and shore are really worth.
           </p>

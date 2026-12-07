@@ -38,8 +38,8 @@ export default function Page() {
                 you&rsquo;d hold it.
               </p>
               <p>
-                <strong>Selling now</strong> gives you a clean lump sum today (your equity minus selling costs) with no
-                tenants, no repairs, and no management. <strong>Renting it out</strong> trades that simplicity for monthly
+                <strong>Selling now</strong>{" "}gives you a clean lump sum today (your equity minus selling costs) with no
+                tenants, no repairs, and no management. <strong>Renting it out</strong>{" "}trades that simplicity for monthly
                 cash flow, continued mortgage paydown, and years of appreciation — plus the tax advantages and headaches of
                 being a landlord. This tool puts real numbers on both paths.
               </p>
@@ -51,8 +51,8 @@ export default function Page() {
           body: (
             <>
               <p>
-                It models the <strong>sell-now net proceeds</strong> (value minus ~8% selling costs minus your mortgage
-                payoff) against the <strong>rent-then-sell total</strong> (your cumulative rental cash flow over the years
+                It models the <strong>sell-now net proceeds</strong>{" "}(value minus ~8% selling costs minus your mortgage
+                payoff) against the <strong>rent-then-sell total</strong>{" "}(your cumulative rental cash flow over the years
                 you&rsquo;d hold, plus the net proceeds when you eventually sell — capturing both mortgage paydown and
                 appreciation).
               </p>

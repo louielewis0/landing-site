@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <p>
             {company.name} is a licensed real estate brokerage in Michigan,
             located at {company.address}. You can reach us at{" "}
-            <a href={`tel:${company.phoneTel}`}>{company.phone}</a> or{" "}
+            <a href={`tel:${company.phoneTel}`}>{company.phone}</a>{" "}or{" "}
             <a href={`mailto:${company.email}`}>{company.email}</a>.
           </p>
 

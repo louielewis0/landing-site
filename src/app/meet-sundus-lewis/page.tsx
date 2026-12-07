@@ -44,7 +44,7 @@ const data: LuxuryBrandData = {
     <>
       Broker and owner of <strong>Real Estate Market Center</strong>, the independent luxury brokerage
       she founded in Troy in 2003 &mdash; and built into the <strong>#1 real estate brokerage in
-      Michigan</strong> for 2026. She built it on honesty and genuine care, with one goal that
+      Michigan</strong>{" "}for 2026. She built it on honesty and genuine care, with one goal that
       hasn&rsquo;t changed in twenty years: helping people get into the home they truly want.
     </>
   ),
@@ -68,8 +68,8 @@ const data: LuxuryBrandData = {
           <p>
             Sundus Lewis founded Real Estate Market Center in 2003 and has spent two decades helping
             Metro Detroit families buy and sell &mdash; 13+ of those years as a licensed broker. Along
-            the way she&rsquo;s closed more than <strong>500 homes</strong> and <strong>$100M+ in
-            sales</strong> across Oakland, Macomb, and Wayne counties.
+            the way she&rsquo;s closed more than <strong>500 homes</strong>{" "}and <strong>$100M+ in
+            sales</strong>{" "}across Oakland, Macomb, and Wayne counties.
           </p>
           <p>
             She built the brokerage on a simple set of principles &mdash; honesty, genuine care for
@@ -88,10 +88,10 @@ const data: LuxuryBrandData = {
       heading: "Her approach",
       body: (
         <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 8 }}>
-          <li><strong>Built on honesty.</strong> Clear, truthful guidance and honest pricing &mdash; even when it&rsquo;s not what you hoped to hear.</li>
-          <li><strong>Client-first, always.</strong> One focus that never changes: helping you get into the home you truly want.</li>
-          <li><strong>Street-level expertise.</strong> Pricing block by block, not off a city-wide average.</li>
-          <li><strong>Discreet, white-glove service.</strong> Especially on luxury and estate transactions where privacy matters.</li>
+          <li><strong>Built on honesty.</strong>{" "}Clear, truthful guidance and honest pricing &mdash; even when it&rsquo;s not what you hoped to hear.</li>
+          <li><strong>Client-first, always.</strong>{" "}One focus that never changes: helping you get into the home you truly want.</li>
+          <li><strong>Street-level expertise.</strong>{" "}Pricing block by block, not off a city-wide average.</li>
+          <li><strong>Discreet, white-glove service.</strong>{" "}Especially on luxury and estate transactions where privacy matters.</li>
         </ul>
       ),
     },
@@ -101,9 +101,9 @@ const data: LuxuryBrandData = {
         <>
           <p>Sundus focuses on full-service residential real estate across Metro Detroit, with deep experience in:</p>
           <ul style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 6 }}>
-            <li>Luxury and estate homes in <a href="/birmingham-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Birmingham</a> and <a href="/bloomfield-hills-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Bloomfield Hills</a></li>
+            <li>Luxury and estate homes in <a href="/birmingham-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Birmingham</a>{" "}and <a href="/bloomfield-hills-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Bloomfield Hills</a></li>
             <li>Sellers who want top dollar with discreet, high-end marketing</li>
-            <li>First-time buyers and move-up families in <a href="/troy-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Troy</a> and <a href="/rochester-hills-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Rochester Hills</a></li>
+            <li>First-time buyers and move-up families in <a href="/troy-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Troy</a>{" "}and <a href="/rochester-hills-real-estate-agent" style={{ color: "var(--s-gold)", fontWeight: 600 }}>Rochester Hills</a></li>
             <li>Relocation and investment buyers new to the Metro Detroit market</li>
           </ul>
         </>

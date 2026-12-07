@@ -24,11 +24,11 @@ const data: GuidePageData = {
             West Bloomfield School District sits within West Bloomfield Township and serves most of the township, all of
             Keego Harbor, roughly 99% of Orchard Lake Village, and only about 10% of Sylvan Lake. But here's the catch
             that trips up nearly every buyer: <strong>West Bloomfield Township is carved up among seven different school
-            districts</strong> — West Bloomfield, Farmington, Birmingham, Bloomfield Hills, Walled Lake, Pontiac, and
+            districts</strong>{" "}— West Bloomfield, Farmington, Birmingham, Bloomfield Hills, Walled Lake, Pontiac, and
             Waterford.
           </p>
           <p>
-            That means a &ldquo;West Bloomfield&rdquo; mailing address does <em>not</em> guarantee West Bloomfield schools.
+            That means a &ldquo;West Bloomfield&rdquo; mailing address does <em>not</em>{" "}guarantee West Bloomfield schools.
             A home on one street can feed this district while a neighbor feeds Walled Lake or Bloomfield Hills — and most
             of Sylvan Lake actually feeds Birmingham, not West Bloomfield. The split was historically so fine-grained that
             single voting precincts once contained two districts. The mailing city is not a reliable guide; only the parcel
@@ -42,14 +42,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            West Bloomfield School District earns a Niche 2026 grade of <strong>A</strong> and ranks around <strong>#26 in
+            West Bloomfield School District earns a Niche 2026 grade of <strong>A</strong>{" "}and ranks around <strong>#26 in
             Michigan</strong>, serving roughly 4,700–5,500 students. It's also one of the most diverse districts in the
             state — a genuine draw for many families.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>West Bloomfield High School</strong> (9–12) — Niche A, ranked ~#35 public high school in Michigan; GreatSchools ~7/10, with a strong AP participation rate and an average ACT around 27.</li>
-            <li><strong>West Bloomfield Middle School</strong> (Abbott Campus, opened 2022) — Niche A-.</li>
-            <li><strong>Elementary schools:</strong> Doherty, Gretchko, Scotch, and Sheiko — Doherty ranks among the state's top elementaries. Plus a district preschool academy.</li>
+            <li><strong>West Bloomfield High School</strong>{" "}(9–12) — Niche A, ranked ~#35 public high school in Michigan; GreatSchools ~7/10, with a strong AP participation rate and an average ACT around 27.</li>
+            <li><strong>West Bloomfield Middle School</strong>{" "}(Abbott Campus, opened 2022) — Niche A-.</li>
+            <li><strong>Elementary schools:</strong>{" "}Doherty, Gretchko, Scotch, and Sheiko — Doherty ranks among the state's top elementaries. Plus a district preschool academy.</li>
           </ul>
         </>
       ),
@@ -59,14 +59,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            The broad West Bloomfield market centers in the <strong>mid-$400,000s</strong> (Zillow's 2026 typical value was
+            The broad West Bloomfield market centers in the <strong>mid-$400,000s</strong>{" "}(Zillow's 2026 typical value was
             around $462K), with most non-waterfront homes roughly $350K–$700K. But in West Bloomfield, the real price
             driver is water:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>Cass Lake</strong> (Oakland County's largest lake) waterfront: roughly <strong>$400K to $950K+</strong>, over $1M for larger or better-positioned homes.</li>
-            <li><strong>Pine Lake</strong> frontage: the top tier — roughly <strong>$800K to $3M+</strong> for prime, newer construction.</li>
-            <li>As a rule, genuine lakefront starts around <strong>$600K–$800K</strong> on the smaller lakes and climbs from there.</li>
+            <li><strong>Cass Lake</strong>{" "}(Oakland County's largest lake) waterfront: roughly <strong>$400K to $950K+</strong>, over $1M for larger or better-positioned homes.</li>
+            <li><strong>Pine Lake</strong>{" "}frontage: the top tier — roughly <strong>$800K to $3M+</strong>{" "}for prime, newer construction.</li>
+            <li>As a rule, genuine lakefront starts around <strong>$600K–$800K</strong>{" "}on the smaller lakes and climbs from there.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures vary by source and month, and lakefront value hinges on frontage, lake type, and dock rights.</p>
         </>
@@ -78,14 +78,14 @@ const data: GuidePageData = {
         <>
           <p>
             West Bloomfield is built around its lakes, and waterfront access is the primary price driver. <strong>Cass
-            Lake</strong> (1,280 acres, shared with Waterford, Orchard Lake, and Keego Harbor) has the most varied housing;{" "}
-            <strong>Pine Lake</strong> is the exclusive, highest-priced frontage; <strong>Orchard Lake Village</strong> is
-            among the most affluent pockets; and <strong>Upper Straits</strong> and <strong>Walnut Lake</strong> round out
+            Lake</strong>{" "}(1,280 acres, shared with Waterford, Orchard Lake, and Keego Harbor) has the most varied housing;{" "}
+            <strong>Pine Lake</strong>{" "}is the exclusive, highest-priced frontage; <strong>Orchard Lake Village</strong>{" "}is
+            among the most affluent pockets; and <strong>Upper Straits</strong>{" "}and <strong>Walnut Lake</strong>{" "}round out
             the upper-end water. Communities frequently cited include The Cliffs on Cass Lake, Wyndham Pointe, Pine Lake
             Estates, and Woodcliff on the Lake.
           </p>
           <p>
-            <strong>Watch the boundary:</strong> Sylvan Lake is the textbook trap — only about 10% of it is in this
+            <strong>Watch the boundary:</strong>{" "}Sylvan Lake is the textbook trap — only about 10% of it is in this
             district; the rest feeds Birmingham schools. Never assume a lake community's district from its name.
           </p>
         </>
@@ -97,7 +97,7 @@ const data: GuidePageData = {
         <>
           <p>
             Because the township is split seven ways, the mailing address and ZIP are unreliable. Confirm the{" "}
-            <strong>parcel's actual attendance boundary</strong> against the district map or directly with West Bloomfield
+            <strong>parcel's actual attendance boundary</strong>{" "}against the district map or directly with West Bloomfield
             School District before you make an offer.
           </p>
           <p>

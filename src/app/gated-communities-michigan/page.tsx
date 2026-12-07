@@ -26,9 +26,9 @@ const data: GuidePageData = {
         <>
           <p>
             Here&rsquo;s the honest answer most sites won&rsquo;t give you: Michigan has very few genuine gated
-            communities, and the concentration of <strong>guard-gated, estate-level</strong> ones is almost entirely in{" "}
-            <strong>Oakland County</strong> &mdash; specifically the <strong>Bloomfield Hills, Birmingham, Rochester
-            Hills, West Bloomfield, and Novi</strong> corridor, the wealthiest stretch of the state. A handful of
+            communities, and the concentration of <strong>guard-gated, estate-level</strong>{" "}ones is almost entirely in{" "}
+            <strong>Oakland County</strong>{" "}&mdash; specifically the <strong>Bloomfield Hills, Birmingham, Rochester
+            Hills, West Bloomfield, and Novi</strong>{" "}corridor, the wealthiest stretch of the state. A handful of
             controlled-entry and private-lake communities exist elsewhere, but if you&rsquo;re picturing a staffed gate
             and multimillion-dollar estates, you&rsquo;re looking at Oakland County.
           </p>
@@ -44,12 +44,12 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Turtle Lake &mdash; Bloomfield Hills.</strong> The state&rsquo;s most exclusive guard-gated enclave; custom estates on a private lake, roughly <strong>$2M to $8M+</strong>.</li>
-            <li><strong>Heron Bay &mdash; Bloomfield Hills.</strong> Gated luxury homes, about <strong>$1.4M&ndash;$3.5M</strong>.</li>
-            <li><strong>Bellagio &mdash; Northville/Novi.</strong> Gated estate community, roughly <strong>$1.25M&ndash;$3.5M+</strong>.</li>
-            <li><strong>Rudgate &mdash; Bloomfield Hills.</strong> Established gated community, about <strong>$1.2M&ndash;$3M</strong>.</li>
-            <li><strong>Walnut Brook Estates &mdash; Rochester Hills.</strong> A small, high-end gated enclave.</li>
-            <li><strong>Private-lake &amp; golf, controlled entry:</strong> <strong>Wabeek</strong> (Bloomfield), <strong>Island Lake of Novi</strong>, <strong>Prestwick Village</strong>, and <strong>Tuscany Reserve</strong> (Novi) offer gated or controlled-access luxury living around golf and water.</li>
+            <li><strong>Turtle Lake &mdash; Bloomfield Hills.</strong>{" "}The state&rsquo;s most exclusive guard-gated enclave; custom estates on a private lake, roughly <strong>$2M to $8M+</strong>.</li>
+            <li><strong>Heron Bay &mdash; Bloomfield Hills.</strong>{" "}Gated luxury homes, about <strong>$1.4M&ndash;$3.5M</strong>.</li>
+            <li><strong>Bellagio &mdash; Northville/Novi.</strong>{" "}Gated estate community, roughly <strong>$1.25M&ndash;$3.5M+</strong>.</li>
+            <li><strong>Rudgate &mdash; Bloomfield Hills.</strong>{" "}Established gated community, about <strong>$1.2M&ndash;$3M</strong>.</li>
+            <li><strong>Walnut Brook Estates &mdash; Rochester Hills.</strong>{" "}A small, high-end gated enclave.</li>
+            <li><strong>Private-lake &amp; golf, controlled entry:</strong> <strong>Wabeek</strong>{" "}(Bloomfield), <strong>Island Lake of Novi</strong>, <strong>Prestwick Village</strong>, and <strong>Tuscany Reserve</strong>{" "}(Novi) offer gated or controlled-access luxury living around golf and water.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Price ranges are directional and move with the market; prime homes inside these communities are tightly held.</p>
         </>
@@ -60,13 +60,13 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Beyond the gate itself, buyers pay for <strong>privacy, security, and prestige</strong> &mdash; controlled
+            Beyond the gate itself, buyers pay for <strong>privacy, security, and prestige</strong>{" "}&mdash; controlled
             access, larger lots, uniform high-end architecture, and an address that signals it. In Michigan these
             communities also pair with the state&rsquo;s best schools (Bloomfield Hills, Birmingham, and Northville
             districts) and country-club living, which is a big part of the premium.
           </p>
           <p>
-            The entry point varies: a gated condo/villa community like <strong>Maple Place Villas</strong> in West
+            The entry point varies: a gated condo/villa community like <strong>Maple Place Villas</strong>{" "}in West
             Bloomfield starts around <strong>$300K&ndash;$400K+</strong>, while the trophy guard-gated estates run deep
             into the millions.
           </p>
@@ -79,7 +79,7 @@ const data: GuidePageData = {
         <>
           <p>
             Outside the Oakland County cluster, gated and controlled-entry living is scattered and far rarer: a few
-            private enclaves in the <strong>Grosse Pointe</strong> waterfront area, select <strong>Grand Rapids</strong>-area
+            private enclaves in the <strong>Grosse Pointe</strong>{" "}waterfront area, select <strong>Grand Rapids</strong>-area
             luxury developments, and resort/lake communities around the state. None matches the density of true
             guard-gated estates you&rsquo;ll find in metro Detroit&rsquo;s north-Oakland corridor. If gated living is a
             must-have, that corridor is where to focus your search.
@@ -93,13 +93,13 @@ const data: GuidePageData = {
         <>
           <p>
             Gated communities are, by design, hard to shop. Inventory is small, tightly held, and a meaningful share of
-            estate sales happen <strong>off-market</strong> through private networks &mdash; owners in these communities
+            estate sales happen <strong>off-market</strong>{" "}through private networks &mdash; owners in these communities
             prize discretion. That&rsquo;s where network access matters most.
           </p>
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
             luxury across the Birmingham&ndash;Bloomfield&ndash;Rochester&ndash;Novi corridor, has closed{" "}
-            <strong>$100M+</strong> in Oakland County, and holds a <strong>5.0 rating across 110+ Google reviews</strong>.
+            <strong>$100M+</strong>{" "}in Oakland County, and holds a <strong>5.0 rating across 110+ Google reviews</strong>.
             We reach off-market opportunities inside these gated communities for buyers, and market gated estates
             discreetly for sellers &mdash; so you see homes a public search will never surface.
           </p>

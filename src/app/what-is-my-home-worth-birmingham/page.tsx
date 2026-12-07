@@ -32,9 +32,9 @@ const data: GuidePageData = {
         <>
           <p>
             The typical Birmingham home value is about <strong>$749,411</strong>, up a market-leading{" "}
-            <strong>+6.5% year over year</strong> on Zillow&rsquo;s index — the strongest appreciation of
+            <strong>+6.5% year over year</strong>{" "}on Zillow&rsquo;s index — the strongest appreciation of
             the Metro Detroit suburbs we track. Redfin&rsquo;s three-month median sale price runs around{" "}
-            <strong>$1.1M</strong> (+13.6%), with a median of roughly <strong>25 days on market</strong>.
+            <strong>$1.1M</strong>{" "}(+13.6%), with a median of roughly <strong>25 days on market</strong>.
             The gap between the two numbers tells the story: Birmingham is a small, high-variance
             market where the mix of what sells swings the median hard.
           </p>
@@ -52,20 +52,20 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Walkable downtown.</strong> Proximity to Old Woodward&rsquo;s dining, shopping, and
+              <strong>Walkable downtown.</strong>{" "}Proximity to Old Woodward&rsquo;s dining, shopping, and
               nightlife is Birmingham&rsquo;s signature premium — in-town and near-town addresses carry it.
             </li>
             <li>
-              <strong>The luxury top end.</strong> Quarton Lake and the Quarton Road corridor hold
+              <strong>The luxury top end.</strong>{" "}Quarton Lake and the Quarton Road corridor hold
               the trophy estates; true luxury inventory generally begins around $1.5M and climbs into
               the multimillions.
             </li>
             <li>
-              <strong>Schools.</strong> Birmingham Public Schools (Groves and Seaholm) is a strong,
+              <strong>Schools.</strong>{" "}Birmingham Public Schools (Groves and Seaholm) is a strong,
               top-tier district that supports family-home demand.
             </li>
             <li>
-              <strong>The off-market reality.</strong> A meaningful share of Birmingham&rsquo;s high end
+              <strong>The off-market reality.</strong>{" "}A meaningful share of Birmingham&rsquo;s high end
               trades privately and never hits the MLS — which means public &ldquo;days on market&rdquo; and
               comps understate true activity. This is where an experienced local broker matters most.
             </li>
@@ -97,7 +97,7 @@ const data: GuidePageData = {
             range within 24 hours, with the discretion the luxury end requires.
           </p>
           <p>
-            <a href="/home-value">Get your free Birmingham home valuation &rarr;</a> · Or explore the{" "}
+            <a href="/home-value">Get your free Birmingham home valuation &rarr;</a>{" "}· Or explore the{" "}
             <a href="/luxury-homes-in-birmingham">Birmingham luxury market guide</a>.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

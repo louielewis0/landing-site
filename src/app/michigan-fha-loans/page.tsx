@@ -25,16 +25,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            An <strong>FHA loan</strong> is a mortgage insured by the Federal Housing Administration. Because the
+            An <strong>FHA loan</strong>{" "}is a mortgage insured by the Federal Housing Administration. Because the
             government backs it, lenders can offer <strong>lower down payments and more forgiving credit</strong>{" "}
             than a conventional loan &mdash; which is exactly why it&rsquo;s the go-to for first-time and
             budget-conscious buyers across Metro Detroit.
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>3.5% down</strong> with a credit score of <strong>580 or higher</strong> (10% down for scores of 500&ndash;579).</li>
-            <li><strong>2026 Michigan loan limit: $541,287</strong> for a single-family home &mdash; the same in <em>every</em> county (Oakland, Macomb, Wayne, Washtenaw, Kent and the rest), since Michigan has no high-cost counties.</li>
-            <li><strong>Must be your primary residence</strong> &mdash; FHA isn&rsquo;t for investment properties (though you can buy a 2&ndash;4 unit and live in one).</li>
-            <li><strong>Mortgage insurance</strong> applies (details below) &mdash; the main trade-off for the low down payment.</li>
+            <li><strong>3.5% down</strong>{" "}with a credit score of <strong>580 or higher</strong>{" "}(10% down for scores of 500&ndash;579).</li>
+            <li><strong>2026 Michigan loan limit: $541,287</strong>{" "}for a single-family home &mdash; the same in <em>every</em>{" "}county (Oakland, Macomb, Wayne, Washtenaw, Kent and the rest), since Michigan has no high-cost counties.</li>
+            <li><strong>Must be your primary residence</strong>{" "}&mdash; FHA isn&rsquo;t for investment properties (though you can buy a 2&ndash;4 unit and live in one).</li>
+            <li><strong>Mortgage insurance</strong>{" "}applies (details below) &mdash; the main trade-off for the low down payment.</li>
           </ul>
         </>
       ),
@@ -45,17 +45,17 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Credit score:</strong> 580+ for 3.5% down; 500&ndash;579 for 10% down. Note that many lenders
-              add their own <strong>overlay of ~620&ndash;640</strong> in practice, so a higher score opens more doors
+              <strong>Credit score:</strong>{" "}580+ for 3.5% down; 500&ndash;579 for 10% down. Note that many lenders
+              add their own <strong>overlay of ~620&ndash;640</strong>{" "}in practice, so a higher score opens more doors
               and better pricing.
             </li>
             <li>
-              <strong>Down payment:</strong> 3.5% of the purchase price &mdash; and it can come from a{" "}
-              <strong>gift</strong> or down-payment-assistance program (see MSHDA below).
+              <strong>Down payment:</strong>{" "}3.5% of the purchase price &mdash; and it can come from a{" "}
+              <strong>gift</strong>{" "}or down-payment-assistance program (see MSHDA below).
             </li>
             <li>
-              <strong>Debt-to-income (DTI):</strong> typically up to about <strong>43%</strong>, and higher &mdash; into
-              the <strong>50% range</strong> &mdash; with strong compensating factors like reserves or a bigger down
+              <strong>Debt-to-income (DTI):</strong>{" "}typically up to about <strong>43%</strong>, and higher &mdash; into
+              the <strong>50% range</strong>{" "}&mdash; with strong compensating factors like reserves or a bigger down
               payment. Automated underwriting can allow more.
             </li>
             <li>
@@ -86,7 +86,7 @@ const data: GuidePageData = {
           </ul>
           <p>
             The multi-unit limits are worth knowing: you can buy a <strong>2&ndash;4 unit property with an FHA loan,
-            live in one unit, and rent the others</strong> &mdash; a &ldquo;house hack&rdquo; that lets your tenants
+            live in one unit, and rent the others</strong>{" "}&mdash; a &ldquo;house hack&rdquo; that lets your tenants
             help cover your mortgage, all on 3.5% down.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Source: HUD Mortgagee Letter 2025-23 (2026 forward limits).</p>
@@ -99,12 +99,12 @@ const data: GuidePageData = {
         <>
           <p>FHA&rsquo;s low down payment comes with mortgage insurance, in two parts:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Upfront MIP: 1.75%</strong> of the loan amount, usually rolled into the loan.</li>
-            <li><strong>Annual MIP: about 0.55% per year</strong> (on a typical 30-year loan with less than 5% down), paid monthly.</li>
+            <li><strong>Upfront MIP: 1.75%</strong>{" "}of the loan amount, usually rolled into the loan.</li>
+            <li><strong>Annual MIP: about 0.55% per year</strong>{" "}(on a typical 30-year loan with less than 5% down), paid monthly.</li>
           </ul>
           <p>
             The catch most buyers miss: if you put down <strong>less than 10%</strong>, FHA mortgage insurance lasts
-            the <strong>life of the loan</strong>. Put down <strong>10% or more</strong> and it drops off after{" "}
+            the <strong>life of the loan</strong>. Put down <strong>10% or more</strong>{" "}and it drops off after{" "}
             <strong>11 years</strong>. By contrast, a conventional loan&rsquo;s PMI can be <strong>cancelled at ~20%
             equity</strong>. That&rsquo;s the key FHA-vs-conventional decision &mdash; and a reason many FHA buyers
             refinance to conventional once they have equity.
@@ -122,8 +122,8 @@ const data: GuidePageData = {
         <>
           <p>
             Here&rsquo;s the move most Michigan first-time buyers don&rsquo;t realize they can make: pair an FHA loan
-            with <strong>MSHDA&rsquo;s MI 10K DPA</strong> &mdash; up to <strong>$10,000</strong> toward your down
-            payment and closing costs. It&rsquo;s a <strong>0% interest, no-monthly-payment</strong> loan you repay
+            with <strong>MSHDA&rsquo;s MI 10K DPA</strong>{" "}&mdash; up to <strong>$10,000</strong>{" "}toward your down
+            payment and closing costs. It&rsquo;s a <strong>0% interest, no-monthly-payment</strong>{" "}loan you repay
             only when you sell, refinance, or pay off the home. Combine it with FHA&rsquo;s 3.5% down and your
             out-of-pocket can be remarkably small.
           </p>
@@ -144,10 +144,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>FHA:</strong> 3.5% down, credit from 580, flexible &mdash; but mortgage insurance usually for the life of the loan. Best for lower credit or thin savings.</li>
-            <li><strong>Conventional 97 / HomeReady / Home Possible:</strong> as little as 3% down; PMI is <strong>cancellable</strong> at ~20% equity. Better if your credit is strong (usually 620+) &mdash; income limits apply to the HomeReady/Home Possible versions.</li>
-            <li><strong>VA loans:</strong> 0% down and no monthly mortgage insurance for eligible veterans, active duty, and surviving spouses. If you qualify, this usually beats FHA.</li>
-            <li><strong>USDA Rural Development:</strong> 0% down in USDA-eligible rural areas (much of outstate Michigan), with household-income limits. Not for the dense Detroit metro core.</li>
+            <li><strong>FHA:</strong>{" "}3.5% down, credit from 580, flexible &mdash; but mortgage insurance usually for the life of the loan. Best for lower credit or thin savings.</li>
+            <li><strong>Conventional 97 / HomeReady / Home Possible:</strong>{" "}as little as 3% down; PMI is <strong>cancellable</strong>{" "}at ~20% equity. Better if your credit is strong (usually 620+) &mdash; income limits apply to the HomeReady/Home Possible versions.</li>
+            <li><strong>VA loans:</strong>{" "}0% down and no monthly mortgage insurance for eligible veterans, active duty, and surviving spouses. If you qualify, this usually beats FHA.</li>
+            <li><strong>USDA Rural Development:</strong>{" "}0% down in USDA-eligible rural areas (much of outstate Michigan), with household-income limits. Not for the dense Detroit metro core.</li>
           </ul>
           <p>
             There&rsquo;s no single &ldquo;best&rdquo; loan &mdash; it depends on your credit, savings, and the home.

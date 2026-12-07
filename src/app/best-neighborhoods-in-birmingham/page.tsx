@@ -31,9 +31,9 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Birmingham&rsquo;s whole identity is <strong>walkable, upscale living</strong> around the Old
+            Birmingham&rsquo;s whole identity is <strong>walkable, upscale living</strong>{" "}around the Old
             Woodward downtown. Depending on the source and the mix of what sold, the overall median
-            runs roughly <strong>$800,000 to $1.2 million</strong> (Redfin has shown ~$818K; other
+            runs roughly <strong>$800,000 to $1.2 million</strong>{" "}(Redfin has shown ~$818K; other
             trackers ~$1.19M), with the <strong>luxury/estate tier generally beginning around $1.5M</strong>.
             Birmingham Public Schools &mdash; Seaholm and Groves &mdash; anchors family demand.
           </p>
@@ -50,33 +50,33 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Quarton Lake Estates (the crown jewel):</strong> historic estates on large lots
+              <strong>Quarton Lake Estates (the crown jewel):</strong>{" "}historic estates on large lots
               wrapped around Quarton Lake and the Rouge River park corridor &mdash; and still walkable to
               downtown. The top of the market (median around $1.9M; listings run into the millions).
             </li>
             <li>
-              <strong>Poppleton Park:</strong> stately, architecturally varied homes on tree-lined
+              <strong>Poppleton Park:</strong>{" "}stately, architecturally varied homes on tree-lined
               streets north of Maple between Woodward and Adams, with active teardown/rebuild. Upper tier.
             </li>
             <li>
-              <strong>Holy Name / Mill Pond:</strong> family-friendly, a mix of newer large homes and
+              <strong>Holy Name / Mill Pond:</strong>{" "}family-friendly, a mix of newer large homes and
               renovated older ones near Maple just east of Old Woodward. Upper-mid.
             </li>
             <li>
-              <strong>Torry &amp; Barnum Park:</strong> well-kept, close-knit residential pockets with
+              <strong>Torry &amp; Barnum Park:</strong>{" "}well-kept, close-knit residential pockets with
               green space &mdash; solid mid-to-upper value.
             </li>
             <li>
-              <strong>Pembroke (Manor &amp; Park):</strong> quiet, tree-lined, a mix of condos and
+              <strong>Pembroke (Manor &amp; Park):</strong>{" "}quiet, tree-lined, a mix of condos and
               single-family, and walkable &mdash; the relatively attainable &ldquo;transition zone&rdquo; between
               downtown and estate pricing.
             </li>
             <li>
-              <strong>Downtown / In-Town:</strong> maximum walkability (Walk Score ~96), steps from Old
+              <strong>Downtown / In-Town:</strong>{" "}maximum walkability (Walk Score ~96), steps from Old
               Woodward, Shain Park, and the Townsend Hotel &mdash; condos up to luxury single-family.
             </li>
             <li>
-              <strong>Rail / Triangle District:</strong> the revitalized, mixed-use loft corridor toward
+              <strong>Rail / Triangle District:</strong>{" "}the revitalized, mixed-use loft corridor toward
               Eton (breweries, studios) &mdash; the most attainable walkable entry point, popular with
               younger buyers.
             </li>
@@ -89,12 +89,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Most prestigious:</strong> Quarton Lake Estates is the consensus top &mdash; its rare
-            mix of estate character <em>and</em> walkable downtown proximity is genuinely unusual for
+            <strong>Most prestigious:</strong>{" "}Quarton Lake Estates is the consensus top &mdash; its rare
+            mix of estate character <em>and</em>{" "}walkable downtown proximity is genuinely unusual for
             Metro Detroit. Poppleton Park and Holy Name are the next tier.
           </p>
           <p>
-            <strong>Most attainable (while staying in Birmingham):</strong> downtown condos and the
+            <strong>Most attainable (while staying in Birmingham):</strong>{" "}downtown condos and the
             Rail/Triangle District are the accessible entry points; Pembroke is the walkable
             middle ground. Entry single-family further from the core generally runs about $600K&ndash;$900K.
           </p>
@@ -106,12 +106,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Walkability is the premium.</strong> Proximity to Old Woodward&rsquo;s dining and retail
+            <strong>Walkability is the premium.</strong>{" "}Proximity to Old Woodward&rsquo;s dining and retail
             and to Shain Park is the single biggest value driver; the closer and more walkable, the
             higher the price per foot.
           </p>
           <p>
-            <strong>Schools:</strong> Birmingham Public Schools runs two high schools &mdash; Seaholm (in
+            <strong>Schools:</strong>{" "}Birmingham Public Schools runs two high schools &mdash; Seaholm (in
             Birmingham proper) and Groves (physically in Beverly Hills, but part of the district).
             Attendance boundaries split the city, so confirm which school a specific home feeds. See{" "}
             <a href="/homes-in-birmingham-public-schools">Birmingham Public Schools: Groves vs Seaholm</a>.

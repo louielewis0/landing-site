@@ -27,21 +27,21 @@ const data: GuidePageData = {
           <p>Four main loan types cover almost every Michigan buyer:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>FHA &mdash; 3.5% down, flexible credit (from 580).</strong> The go-to for first-time and
-              lower-credit buyers. 2026 Michigan limit: <strong>$541,287</strong> statewide. Full details on our{" "}
+              <strong>FHA &mdash; 3.5% down, flexible credit (from 580).</strong>{" "}The go-to for first-time and
+              lower-credit buyers. 2026 Michigan limit: <strong>$541,287</strong>{" "}statewide. Full details on our{" "}
               <a href="/michigan-fha-loans" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Michigan FHA loans guide</a>.
             </li>
             <li>
-              <strong>Conventional &mdash; as little as 3% down.</strong> Best with stronger credit (usually 620+); its
-              PMI is <strong>cancellable at ~20% equity</strong> (unlike FHA&rsquo;s). HomeReady and Home Possible
+              <strong>Conventional &mdash; as little as 3% down.</strong>{" "}Best with stronger credit (usually 620+); its
+              PMI is <strong>cancellable at ~20% equity</strong>{" "}(unlike FHA&rsquo;s). HomeReady and Home Possible
               versions add income limits but allow just 3% down.
             </li>
             <li>
-              <strong>VA &mdash; 0% down</strong> for eligible veterans, active duty, and surviving spouses, with no
+              <strong>VA &mdash; 0% down</strong>{" "}for eligible veterans, active duty, and surviving spouses, with no
               monthly mortgage insurance. If you qualify, it usually beats everything else.
             </li>
             <li>
-              <strong>USDA Rural Development &mdash; 0% down</strong> in USDA-eligible areas (much of outstate Michigan),
+              <strong>USDA Rural Development &mdash; 0% down</strong>{" "}in USDA-eligible areas (much of outstate Michigan),
               with household-income limits.
             </li>
           </ul>
@@ -54,8 +54,8 @@ const data: GuidePageData = {
         <>
           <p>
             On top of those loans, Michigan offers real down-payment help through <strong>MSHDA</strong>. The{" "}
-            <strong>MI 10K DPA</strong> provides up to <strong>$10,000</strong> toward your down payment and closing
-            costs &mdash; a <strong>0% interest, no-monthly-payment</strong> loan you repay only when you sell, refinance,
+            <strong>MI 10K DPA</strong>{" "}provides up to <strong>$10,000</strong>{" "}toward your down payment and closing
+            costs &mdash; a <strong>0% interest, no-monthly-payment</strong>{" "}loan you repay only when you sell, refinance,
             or pay off the home. Pair it with an FHA or conventional loan and your out-of-pocket can be remarkably small.
           </p>
           <p>
@@ -73,15 +73,15 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            For a <strong>$250,000</strong> Michigan home, here&rsquo;s the down payment by loan type:
+            For a <strong>$250,000</strong>{" "}Michigan home, here&rsquo;s the down payment by loan type:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8 }}>
-            <li><strong>VA / USDA:</strong> $0 (if eligible)</li>
-            <li><strong>Conventional 3%:</strong> $7,500</li>
-            <li><strong>FHA 3.5%:</strong> $8,750 &mdash; and up to $10,000 of it can come from MSHDA</li>
+            <li><strong>VA / USDA:</strong>{" "}$0 (if eligible)</li>
+            <li><strong>Conventional 3%:</strong>{" "}$7,500</li>
+            <li><strong>FHA 3.5%:</strong>{" "}$8,750 &mdash; and up to $10,000 of it can come from MSHDA</li>
           </ul>
           <p>
-            In other words, many Michigan buyers get into a home for <strong>a few thousand dollars or less</strong> out
+            In other words, many Michigan buyers get into a home for <strong>a few thousand dollars or less</strong>{" "}out
             of pocket &mdash; not the $50,000 they assumed. Closing costs are separate; see{" "}
             <a href="/michigan-closing-costs" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Michigan closing costs</a>, and run your budget with the{" "}
             <a href="/home-affordability-calculator" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>affordability calculator</a>.
@@ -94,8 +94,8 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Before you tour homes, get <strong>pre-approved</strong> &mdash; it tells you your real budget and makes your
-            offers competitive. Lenders look at your <strong>credit score, income, debt-to-income ratio</strong> (usually
+            Before you tour homes, get <strong>pre-approved</strong>{" "}&mdash; it tells you your real budget and makes your
+            offers competitive. Lenders look at your <strong>credit score, income, debt-to-income ratio</strong>{" "}(usually
             up to ~43%, higher with strong factors), and your <strong>down-payment funds</strong>. The written
             pre-approval is what sellers take seriously.
           </p>
@@ -113,10 +113,10 @@ const data: GuidePageData = {
         <>
           <p>
             The &ldquo;best&rdquo; loan depends on your credit, savings, and the home &mdash; and the wrong one can cost
-            you thousands. <strong>Real Estate Market Center</strong> connects Michigan buyers with trusted local lenders
+            you thousands. <strong>Real Estate Market Center</strong>{" "}connects Michigan buyers with trusted local lenders
             who price FHA, conventional, VA, and MSHDA options side by side, then we find you the home. <strong>Sundus
-            Lewis</strong> and her team have closed <strong>$100M+</strong> across Metro Detroit and hold a{" "}
-            <strong>5.0 rating across 110+ Google reviews</strong> &mdash; and there&rsquo;s no cost to you to get started.
+            Lewis</strong>{" "}and her team have closed <strong>$100M+</strong>{" "}across Metro Detroit and hold a{" "}
+            <strong>5.0 rating across 110+ Google reviews</strong>{" "}&mdash; and there&rsquo;s no cost to you to get started.
           </p>
         </>
       ),

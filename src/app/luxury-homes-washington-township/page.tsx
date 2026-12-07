@@ -25,11 +25,11 @@ const data: GuidePageData = {
             data backs it up: Macomb&rsquo;s median household income (~$77,800) runs below Oakland&rsquo;s (~$97,800), and
             the county holds far less high-end inventory (roughly 134 luxury listings versus ~498 in Oakland, Redfin
             2026). Some relocation guides literally tell $1M buyers to skip Macomb. Yet the <strong>$995K to $2.85M
-            estates are right there on the market</strong> &mdash; just under-marketed.
+            estates are right there on the market</strong>{" "}&mdash; just under-marketed.
           </p>
           <p>
-            Washington Township&rsquo;s typical value sits near <strong>$417,000</strong> (Zillow, 2026, approximate),
-            but the <strong>median sale price runs higher</strong> (sources cluster from the mid-$500,000s into the
+            Washington Township&rsquo;s typical value sits near <strong>$417,000</strong>{" "}(Zillow, 2026, approximate),
+            but the <strong>median sale price runs higher</strong>{" "}(sources cluster from the mid-$500,000s into the
             $700,000s) &mdash; a bimodal market with a thin, real high-dollar tier that generic estimates miss.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures are directional and move with the market (Zillow, Redfin, 2026).</p>
@@ -41,10 +41,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>New-construction estates &mdash; ~$995K to $2.85M+.</strong> Confirmed on live listings: large custom homes on generous lots, often on or near acreage, at prices well below the Oakland equivalent.</li>
-            <li><strong>Bruce Township</strong> &mdash; the priciest of the group (typical values roughly <strong>$555K&ndash;$672K</strong>), rural and estate-oriented.</li>
-            <li><strong>Ray Township</strong> &mdash; a large-acreage and land market (median sale ~<strong>$455K</strong>), ideal for buyers who want room, privacy, or a hobby farm.</li>
-            <li><strong>Luxury subdivisions</strong> &mdash; the Jewell Road corridor and projects like Yates View Estates, Powell Ridge, Bradbury at Stony Creek, Washington Pointe, and Seven Lakes anchor the new-build high end.</li>
+            <li><strong>New-construction estates &mdash; ~$995K to $2.85M+.</strong>{" "}Confirmed on live listings: large custom homes on generous lots, often on or near acreage, at prices well below the Oakland equivalent.</li>
+            <li><strong>Bruce Township</strong>{" "}&mdash; the priciest of the group (typical values roughly <strong>$555K&ndash;$672K</strong>), rural and estate-oriented.</li>
+            <li><strong>Ray Township</strong>{" "}&mdash; a large-acreage and land market (median sale ~<strong>$455K</strong>), ideal for buyers who want room, privacy, or a hobby farm.</li>
+            <li><strong>Luxury subdivisions</strong>{" "}&mdash; the Jewell Road corridor and projects like Yates View Estates, Powell Ridge, Bradbury at Stony Creek, Washington Pointe, and Seven Lakes anchor the new-build high end.</li>
           </ul>
         </>
       ),
@@ -54,10 +54,10 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Three things define northern Macomb luxury. First, <strong>land</strong> &mdash; there&rsquo;s still acreage to
-            build on, so you get estate lots and <strong>equestrian/horse-farm properties</strong> that are scarce and
-            expensive in Oakland. Second, <strong>Stony Creek Metropark</strong> &mdash; 4,461 acres of lake, trails, and
-            open space on the doorstep. Third, <strong>schools</strong> &mdash; Romeo Community Schools (A-rated, among the
+            Three things define northern Macomb luxury. First, <strong>land</strong>{" "}&mdash; there&rsquo;s still acreage to
+            build on, so you get estate lots and <strong>equestrian/horse-farm properties</strong>{" "}that are scarce and
+            expensive in Oakland. Second, <strong>Stony Creek Metropark</strong>{" "}&mdash; 4,461 acres of lake, trails, and
+            open space on the doorstep. Third, <strong>schools</strong>{" "}&mdash; Romeo Community Schools (A-rated, among the
             top districts in Macomb) and Utica Schools serve the area, plus the historic charm of downtown Romeo.
           </p>
           <p>
@@ -75,7 +75,7 @@ const data: GuidePageData = {
           <p>
             Because almost no one markets this area as luxury, the high-end inventory is thin and often quiet &mdash; which
             means knowing the builders, the lots, and the off-market opportunities matters even more than usual.{" "}
-            <strong>Sundus Lewis</strong> and <strong>Real Estate Market Center</strong> have closed <strong>$100M+</strong>{" "}
+            <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}have closed <strong>$100M+</strong>{" "}
             across Metro Detroit and hold a <strong>5.0 rating across 110+ Google reviews</strong>. We help buyers find the
             right estate, acreage, or new build in northern Macomb &mdash; and help sellers position a high-end home that a
             typical Macomb listing badly under-markets.

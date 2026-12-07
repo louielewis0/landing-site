@@ -21,16 +21,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Pine Lake</strong> sits entirely within <strong>West Bloomfield Township</strong> and is defined by
-            the <strong>Pine Lake Country Club</strong> on its shore &mdash; a private club{" "}
-            <strong>founded in 1902</strong> with more than 120 years of history. Where Oakland County&rsquo;s big public
+            <strong>Pine Lake</strong>{" "}sits entirely within <strong>West Bloomfield Township</strong>{" "}and is defined by
+            the <strong>Pine Lake Country Club</strong>{" "}on its shore &mdash; a private club{" "}
+            <strong>founded in 1902</strong>{" "}with more than 120 years of history. Where Oakland County&rsquo;s big public
             lakes sell on size and all-sports boating, Pine Lake sells on something scarcer:{" "}
             <strong>privacy and a prestige address</strong>.
           </p>
           <p>
             The club itself is a serious draw &mdash; an 18-hole course originally designed by{" "}
-            <strong>Willie Park Jr.</strong> and renovated in 2024, plus a private beach and marina, Olympic pool, and
-            tennis, with more than <strong>$22 million invested</strong> in the campus. For many buyers, a Pine Lake home
+            <strong>Willie Park Jr.</strong>{" "}and renovated in 2024, plus a private beach and marina, Olympic pool, and
+            tennis, with more than <strong>$22 million invested</strong>{" "}in the campus. For many buyers, a Pine Lake home
             and the club lifestyle are a single decision.
           </p>
         </>
@@ -41,7 +41,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Pine Lake is a <strong>limited-inventory market</strong> &mdash; typically only a dozen or so homes are listed
+            Pine Lake is a <strong>limited-inventory market</strong>{" "}&mdash; typically only a dozen or so homes are listed
             at a time. Recent active inventory has run from roughly <strong>$400,000 into the high-$1M range</strong>, but
             that public range almost certainly <strong>understates the true top end</strong>: on a tightly held private
             lake, the trophy estate frontage rarely reaches the open MLS. It trades <strong>pocket and off-market</strong>{" "}
@@ -58,10 +58,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Direct lake frontage.</strong> Actual water frontage &mdash; and its quality, privacy, and orientation &mdash; is the core premium, as on any lake.</li>
-            <li><strong>The club address.</strong> The social and exclusivity premium of the Pine Lake Country Club is a value driver in its own right; the address carries weight in the Bloomfield Hills / Birmingham orbit.</li>
-            <li><strong>Scarcity.</strong> A small, tightly held private lake means little ever comes up &mdash; and when great frontage does, it&rsquo;s often spoken for before it lists.</li>
-            <li><strong>Location.</strong> Minutes from West Bloomfield, Orchard Lake, and the Woodward-corridor affluence of Bloomfield Hills and Birmingham.</li>
+            <li><strong>Direct lake frontage.</strong>{" "}Actual water frontage &mdash; and its quality, privacy, and orientation &mdash; is the core premium, as on any lake.</li>
+            <li><strong>The club address.</strong>{" "}The social and exclusivity premium of the Pine Lake Country Club is a value driver in its own right; the address carries weight in the Bloomfield Hills / Birmingham orbit.</li>
+            <li><strong>Scarcity.</strong>{" "}A small, tightly held private lake means little ever comes up &mdash; and when great frontage does, it&rsquo;s often spoken for before it lists.</li>
+            <li><strong>Location.</strong>{" "}Minutes from West Bloomfield, Orchard Lake, and the Woodward-corridor affluence of Bloomfield Hills and Birmingham.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             For nearby options, compare the public all-sports{" "}
@@ -79,12 +79,12 @@ const data: GuidePageData = {
           <p>
             More than almost any lake in the county, Pine Lake is an <strong>off-market game</strong>. Owners prize their
             privacy, the community is small and club-connected, and the best frontage changes hands quietly. For buyers,
-            that means <strong>who your agent knows on the lake</strong> decides what you actually get to see. For sellers,
+            that means <strong>who your agent knows on the lake</strong>{" "}decides what you actually get to see. For sellers,
             a discreet, targeted approach usually beats a public listing.
           </p>
           <p>
-            <strong>Sundus Lewis</strong> and <strong>Real Estate Market Center</strong> specialize in West Bloomfield and
-            the Oakland County lake market, have closed <strong>$100M+</strong> across the metro, and hold a{" "}
+            <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}specialize in West Bloomfield and
+            the Oakland County lake market, have closed <strong>$100M+</strong>{" "}across the metro, and hold a{" "}
             <strong>5.0 rating across 110+ Google reviews</strong>. We reach off-market Pine Lake opportunities for buyers
             and market frontage here with the discretion a private lake demands.
           </p>

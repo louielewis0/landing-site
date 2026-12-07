@@ -25,7 +25,7 @@ const data: BrokerageComparisonData = {
   shortAnswer: (
     <>
       Birmingham is Metro Detroit&rsquo;s luxury real-estate capital. For buyers and sellers here, our
-      recommendation is <strong>Real Estate Market Center</strong> — an independent luxury brokerage
+      recommendation is <strong>Real Estate Market Center</strong>{" "}— an independent luxury brokerage
       led by broker Sundus Lewis, with 20+ years in the business, $100M+ closed across Oakland County,
       and a 5.0 rating across 105+ Google reviews, specializing in the Birmingham&ndash;Bloomfield
       corridor. In 2026 it was named the{" "}

@@ -33,10 +33,10 @@ const data: GuidePageData = {
         <>
           <p>
             Rochester Hills is a deep, in-demand family market &mdash; the median sale price is around{" "}
-            <strong>$475,000&ndash;$480,000</strong> (Redfin, mid-2026, up ~2% year over year), and it&rsquo;s
+            <strong>$475,000&ndash;$480,000</strong>{" "}(Redfin, mid-2026, up ~2% year over year), and it&rsquo;s
             fast: well-priced homes go under contract in roughly <strong>two weeks</strong>. The single
             most useful rule for understanding its neighborhoods: <strong>value generally rises as you
-            move north</strong> (newer, larger-lot, custom homes) and the more attainable entry points
+            move north</strong>{" "}(newer, larger-lot, custom homes) and the more attainable entry points
             cluster to the south.
           </p>
         </>
@@ -48,22 +48,22 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Great Oaks:</strong> the prestige pocket around Great Oaks Country Club &mdash; rolling
+              <strong>Great Oaks:</strong>{" "}the prestige pocket around Great Oaks Country Club &mdash; rolling
               terrain, mature trees, and custom colonials and estates. (Worth noting: it sits right at
               the Rochester border and is sometimes listed under &ldquo;Rochester,&rdquo; but the country club
               address is Rochester Hills.)
             </li>
             <li>
-              <strong>Stony Creek Ridge:</strong> a large, popular community in the northeast with a
+              <strong>Stony Creek Ridge:</strong>{" "}a large, popular community in the northeast with a
               resident clubhouse, pool, and tennis, right by Stony Creek Metropark &mdash; brick homes from
               the late-90s/2000s, including the Meadows and Ravines sub-areas.
             </li>
             <li>
-              <strong>Clear Creek &amp; Butler Ridge:</strong> newer-construction, larger-lot luxury pockets
+              <strong>Clear Creek &amp; Butler Ridge:</strong>{" "}newer-construction, larger-lot luxury pockets
               (Butler Ridge&rsquo;s brick estates sit near Oakland University and M-59).
             </li>
             <li>
-              <strong>Fairview Farms:</strong> traditional 1980s&ndash;90s suburban living with sidewalks and
+              <strong>Fairview Farms:</strong>{" "}traditional 1980s&ndash;90s suburban living with sidewalks and
               mature trees &mdash; solid upper-tier value.
             </li>
           </ul>
@@ -80,18 +80,18 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Brooklands / Brooklands Park:</strong> the city&rsquo;s best-known entry point &mdash; an
+              <strong>Brooklands / Brooklands Park:</strong>{" "}the city&rsquo;s best-known entry point &mdash; an
               eclectic, walkable, revitalizing area along the Auburn Rd corridor with 1920s bungalows,
               mid-century ranches, and new infill. More attainable, and largely in the Avondale school
               zone (see below).
             </li>
             <li>
-              <strong>Condo &amp; townhome communities:</strong> Rochester Hills has a deep condo market
+              <strong>Condo &amp; townhome communities:</strong>{" "}Rochester Hills has a deep condo market
               (Oakbrook, Barrington Park, and many more) &mdash; the most attainable way into the city. See{" "}
               <a href="/rochester-hills-condos">Rochester Hills condos</a>.
             </li>
             <li>
-              <strong>Established 1970s subdivisions (south of Walton/Hamlin):</strong> smaller lots and
+              <strong>Established 1970s subdivisions (south of Walton/Hamlin):</strong>{" "}smaller lots and
               older stock at lower price points than the northern belt.
             </li>
           </ul>
@@ -104,22 +104,22 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Schools.</strong> Rochester Community Schools serves the large majority of the
+              <strong>Schools.</strong>{" "}Rochester Community Schools serves the large majority of the
               city and is the dominant value driver. But the southwest 48309 pocket (Brooklands and
-              nearby) feeds <strong>Avondale</strong> instead &mdash; which is part of why that area prices
+              nearby) feeds <strong>Avondale</strong>{" "}instead &mdash; which is part of why that area prices
               lower. Verify the boundary: see our{" "}
               <a href="/homes-in-the-avondale-school-district">Avondale School District guide</a>.
             </li>
             <li>
-              <strong>Parks &amp; trails.</strong> Stony Creek Metropark, Bloomer Park, and the Clinton
+              <strong>Parks &amp; trails.</strong>{" "}Stony Creek Metropark, Bloomer Park, and the Clinton
               River and Paint Creek trails are major amenities &mdash; proximity adds real value.
             </li>
             <li>
-              <strong>Downtown Rochester proximity.</strong> Easy access to downtown Rochester&rsquo;s dining
+              <strong>Downtown Rochester proximity.</strong>{" "}Easy access to downtown Rochester&rsquo;s dining
               and events (technically the separate City of Rochester) is a premium factor.
             </li>
             <li>
-              <strong>Age &amp; lot size.</strong> North = newer, custom, larger lots; south = older,
+              <strong>Age &amp; lot size.</strong>{" "}North = newer, custom, larger lots; south = older,
               smaller lots. It&rsquo;s the clearest predictor of price in the city.
             </li>
           </ul>

@@ -32,7 +32,7 @@ const data: GuidePageData = {
         <>
           <p>
             The typical Auburn Hills home value is about <strong>$286,000</strong>, up{" "}
-            <strong>~3.3% year over year</strong> on Zillow&rsquo;s smoothed index &mdash; a touch above the
+            <strong>~3.3% year over year</strong>{" "}on Zillow&rsquo;s smoothed index &mdash; a touch above the
             Michigan average. (A recent single month showed a higher median sale near $334K, but in a
             smaller city like Auburn Hills, monthly medians swing on just a few sales &mdash; the index is
             the steadier read.) Homes are selling in roughly <strong>27 days</strong>, with the most
@@ -47,20 +47,20 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>A jobs engine.</strong> Stellantis&rsquo; North American HQ, plus BorgWarner,
+              <strong>A jobs engine.</strong>{" "}Stellantis&rsquo; North American HQ, plus BorgWarner,
               Continental, and dozens of other corporate and automotive employers, mean far more people
               work in the city than live in it &mdash; strong, steady housing demand.
             </li>
             <li>
-              <strong>Oakland University.</strong> 20,000+ students plus faculty and the medical school
+              <strong>Oakland University.</strong>{" "}20,000+ students plus faculty and the medical school
               drive meaningful rental and investment demand.
             </li>
             <li>
-              <strong>Newer housing &amp; access.</strong> Comparatively modern subdivisions and condos,
+              <strong>Newer housing &amp; access.</strong>{" "}Comparatively modern subdivisions and condos,
               downtown development, and direct I-75 access toward Detroit and Oakland County job centers.
             </li>
             <li>
-              <strong>Schools &mdash; four districts.</strong> See below; the district genuinely moves value.
+              <strong>Schools &mdash; four districts.</strong>{" "}See below; the district genuinely moves value.
             </li>
           </ul>
         </>
@@ -72,7 +72,7 @@ const data: GuidePageData = {
         <>
           <p>
             This is the single biggest quirk in Auburn Hills: the city is split among{" "}
-            <strong>four school districts</strong> &mdash; <strong>Avondale</strong> (the primary
+            <strong>four school districts</strong>{" "}&mdash; <strong>Avondale</strong>{" "}(the primary
             district, headquartered here), <strong>Rochester</strong>, <strong>Lake Orion</strong>, and{" "}
             <strong>Pontiac</strong>. Two homes a few blocks apart can feed different districts, which
             affects both price and buyer pool. Always confirm the district for a specific address &mdash;
@@ -92,7 +92,7 @@ const data: GuidePageData = {
             range within 24 hours.
           </p>
           <p>
-            <a href="/home-value">Get your free Auburn Hills home valuation &rarr;</a> &middot;{" "}
+            <a href="/home-value">Get your free Auburn Hills home valuation &rarr;</a>{" "}&middot;{" "}
             <a href="/auburn-hills-real-estate-agent">Auburn Hills real estate</a>
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

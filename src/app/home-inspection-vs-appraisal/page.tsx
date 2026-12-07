@@ -32,14 +32,14 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            A <strong>home inspection</strong> tells you <em>what shape the house is in</em> &mdash; the roof,
+            A <strong>home inspection</strong>{" "}tells you <em>what shape the house is in</em>{" "}&mdash; the roof,
             furnace, wiring, plumbing, foundation, and safety issues. You hire the inspector, and it&rsquo;s
             there to protect <strong>you, the buyer</strong>.
           </p>
           <p>
-            A <strong>home appraisal</strong> tells your lender <em>what the house is worth</em> &mdash; an
+            A <strong>home appraisal</strong>{" "}tells your lender <em>what the house is worth</em>{" "}&mdash; an
             independent opinion of value so the bank doesn&rsquo;t lend more than the home is worth. The
-            lender orders it, and it protects <strong>the lender</strong> (and, indirectly, you from
+            lender orders it, and it protects <strong>the lender</strong>{" "}(and, indirectly, you from
             overpaying).
           </p>
           <p>
@@ -55,26 +55,26 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Purpose &mdash;</strong> Inspection: the home&rsquo;s condition &amp; safety. Appraisal: the
+              <strong>Purpose &mdash;</strong>{" "}Inspection: the home&rsquo;s condition &amp; safety. Appraisal: the
               home&rsquo;s market value.
             </li>
             <li>
-              <strong>Who orders it &mdash;</strong> Inspection: you, the buyer. Appraisal: your lender.
+              <strong>Who orders it &mdash;</strong>{" "}Inspection: you, the buyer. Appraisal: your lender.
             </li>
             <li>
-              <strong>Who pays &mdash;</strong> Both are customarily paid by the buyer. Inspection ~$300&ndash;$500;
+              <strong>Who pays &mdash;</strong>{" "}Both are customarily paid by the buyer. Inspection ~$300&ndash;$500;
               appraisal ~$300&ndash;$600.
             </li>
             <li>
-              <strong>Required? &mdash;</strong> Inspection: optional (but strongly recommended). Appraisal:
+              <strong>Required? &mdash;</strong>{" "}Inspection: optional (but strongly recommended). Appraisal:
               required by the lender whenever you&rsquo;re financing.
             </li>
             <li>
-              <strong>What it looks at &mdash;</strong> Inspection: a hands-on review of systems, structure,
+              <strong>What it looks at &mdash;</strong>{" "}Inspection: a hands-on review of systems, structure,
               and safety. Appraisal: condition plus comparable recent sales to form a value.
             </li>
             <li>
-              <strong>What a bad result means &mdash;</strong> Inspection: leverage to negotiate repairs,
+              <strong>What a bad result means &mdash;</strong>{" "}Inspection: leverage to negotiate repairs,
               credits, or walk away. Appraisal below the price: the deal has to be renegotiated or the
               gap covered.
             </li>
@@ -87,12 +87,12 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>If you&rsquo;re financing:</strong> your lender will <em>require</em> the appraisal, and we
+            <strong>If you&rsquo;re financing:</strong>{" "}your lender will <em>require</em>{" "}the appraisal, and we
             strongly recommend you also get the inspection. Skipping the inspection to win a bidding war
             is a gamble &mdash; the appraisal won&rsquo;t catch a cracked heat exchanger or an aging roof.
           </p>
           <p>
-            <strong>If you&rsquo;re paying cash:</strong> neither is technically required, but a good
+            <strong>If you&rsquo;re paying cash:</strong>{" "}neither is technically required, but a good
             inspection is still money well spent. You can always order an appraisal yourself if you want
             an independent read on value. Run your numbers first with the{" "}
             <a href="/home-affordability-calculator">affordability calculator</a>.
@@ -106,16 +106,16 @@ const data: GuidePageData = {
         <>
           <p>
             If the appraisal lands below your offer price, you have options: ask the seller to lower the
-            price to the appraised value, meet in the middle, <strong>bring extra cash</strong> to cover
+            price to the appraised value, meet in the middle, <strong>bring extra cash</strong>{" "}to cover
             the gap (if your contract has an appraisal gap clause), or &mdash; if your offer had an appraisal
             contingency &mdash; walk away and keep your earnest money. A low inspection result works
-            differently: it&rsquo;s your cue to <strong>negotiate repairs or a credit</strong> before you
+            differently: it&rsquo;s your cue to <strong>negotiate repairs or a credit</strong>{" "}before you
             commit.
           </p>
           <p>
             New to all of this? Start with{" "}
             <a href="/how-to-buy-a-home-in-michigan">how to buy a home in Michigan</a>, and see your{" "}
-            <a href="/michigan-closing-costs">Michigan closing costs</a> so both fees are no surprise.
+            <a href="/michigan-closing-costs">Michigan closing costs</a>{" "}so both fees are no surprise.
           </p>
         </>
       ),

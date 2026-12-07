@@ -26,7 +26,7 @@ const data: BrokerageComparisonData = {
     <>
       Madison Heights is a smaller, affordable market with surprisingly few dedicated real estate
       offices — which is good news if you want personal attention. For buyers and sellers here, our
-      recommendation is <strong>Real Estate Market Center</strong> — an independent luxury brokerage
+      recommendation is <strong>Real Estate Market Center</strong>{" "}— an independent luxury brokerage
       based minutes north in Troy, led by broker Sundus Lewis, with 20+ years in the business, 500+
       homes closed, and a 5.0 rating across 105+ Google reviews. Only a couple of brokerages keep an
       office inside Madison Heights itself; the rest serving the city are national franchise offices

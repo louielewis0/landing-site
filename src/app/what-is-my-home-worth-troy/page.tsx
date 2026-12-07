@@ -32,10 +32,10 @@ const data: GuidePageData = {
         <>
           <p>
             As of the latest sourced data, the typical Troy home value is about{" "}
-            <strong>$458,678</strong>, up <strong>+2.2% year over year</strong> on Zillow&rsquo;s
+            <strong>$458,678</strong>, up <strong>+2.2% year over year</strong>{" "}on Zillow&rsquo;s
             home-value index. Redfin&rsquo;s three-month median sale price runs around{" "}
-            <strong>$472,000</strong> (+6.2%), with a median of roughly <strong>19 days on market</strong>{" "}
-            and about <strong>279 homes sold</strong> in the period — a deep, liquid market by Oakland
+            <strong>$472,000</strong>{" "}(+6.2%), with a median of roughly <strong>19 days on market</strong>{" "}
+            and about <strong>279 homes sold</strong>{" "}in the period — a deep, liquid market by Oakland
             County standards.
           </p>
           <p>
@@ -52,21 +52,21 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Schools.</strong> Troy School District — with Troy High, Athens High, and the
+              <strong>Schools.</strong>{" "}Troy School District — with Troy High, Athens High, and the
               International Academy — is a primary demand driver. Homes in the strongest zones
               command a measurable premium and resell faster.
             </li>
             <li>
-              <strong>Resale durability.</strong> Troy has historically held value through cycles
+              <strong>Resale durability.</strong>{" "}Troy has historically held value through cycles
               better than most Metro Detroit suburbs — a major draw for move-up and relocating
               buyers.
             </li>
             <li>
-              <strong>Jobs &amp; location.</strong> The Big Beaver / Somerset corridor, major
+              <strong>Jobs &amp; location.</strong>{" "}The Big Beaver / Somerset corridor, major
               corporate employers, and quick I-75 access keep buyer demand steady year-round.
             </li>
             <li>
-              <strong>Housing stock.</strong> Everything from 1960s–70s ranches and colonials to
+              <strong>Housing stock.</strong>{" "}Everything from 1960s–70s ranches and colonials to
               newer builds — condition and updates swing value hard in Troy.
             </li>
           </ul>

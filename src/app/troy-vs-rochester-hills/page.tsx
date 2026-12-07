@@ -169,9 +169,9 @@ export default function TroyVsRochesterHillsPage() {
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 It&rsquo;s a coin flip on price — under 2% apart on Zillow&rsquo;s June 2026 typical home
                 value and under $1,000 apart on Redfin&rsquo;s median sale price — so the decision comes down
-                to lifestyle. Choose <strong>Troy</strong> for the #3 school district in Michigan (Niche,
+                to lifestyle. Choose <strong>Troy</strong>{" "}for the #3 school district in Michigan (Niche,
                 2026), the Big Beaver corporate corridor, and I-75 commutes. Choose{" "}
-                <strong>Rochester Hills</strong> for the #5 district plus the Paint Creek Trail, Stony Creek
+                <strong>Rochester Hills</strong>{" "}for the #5 district plus the Paint Creek Trail, Stony Creek
                 Metropark, and walkable downtown Rochester next door — and a slightly faster, more
                 competitive market (15-day median vs 20). Full disclosure: our office is in Troy; the data
                 below is sourced so you can check us.

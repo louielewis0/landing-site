@@ -21,16 +21,16 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Turtle Lake</strong> is a private, <strong>guard-gated community</strong> in{" "}
-            <strong>Bloomfield Hills / Bloomfield Township</strong> &mdash; widely regarded as one of Metro Detroit&rsquo;s
-            most exclusive addresses. It&rsquo;s a master-planned enclave of large <strong>custom-built estates</strong> set
-            on generous lots around a <strong>private lake</strong> and preserved woodlands, behind a staffed, 24-hour
+            <strong>Turtle Lake</strong>{" "}is a private, <strong>guard-gated community</strong>{" "}in{" "}
+            <strong>Bloomfield Hills / Bloomfield Township</strong>{" "}&mdash; widely regarded as one of Metro Detroit&rsquo;s
+            most exclusive addresses. It&rsquo;s a master-planned enclave of large <strong>custom-built estates</strong>{" "}set
+            on generous lots around a <strong>private lake</strong>{" "}and preserved woodlands, behind a staffed, 24-hour
             controlled entrance.
           </p>
           <p>
             Unlike older estate neighborhoods that grew up piecemeal, Turtle Lake was developed as a cohesive luxury
             community, so homes are newer, larger custom builds with the privacy, security, and scale that buyers at this
-            level expect &mdash; all inside the nationally ranked <strong>Bloomfield Hills Schools</strong> district and
+            level expect &mdash; all inside the nationally ranked <strong>Bloomfield Hills Schools</strong>{" "}district and
             minutes from downtown <strong>Birmingham</strong>.
           </p>
         </>
@@ -42,7 +42,7 @@ const data: GuidePageData = {
         <>
           <p>
             Turtle Lake sits at the very top of the Bloomfield Hills market. Estates here are large custom homes, and
-            values generally run from roughly <strong>$2 million into the $7&ndash;8M+ range</strong> depending on size,
+            values generally run from roughly <strong>$2 million into the $7&ndash;8M+ range</strong>{" "}depending on size,
             lot, lake proximity, and finish &mdash; with the largest lakefront and premium-lot estates at the top of that
             band. Inventory is <strong>extremely limited</strong>; often only a few homes are available at any time, and a
             meaningful share change hands privately.
@@ -58,10 +58,10 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Guard-gated security</strong> &mdash; a staffed, 24-hour controlled entrance, which is genuinely uncommon even among luxury Metro Detroit neighborhoods and a core reason buyers choose it.</li>
-            <li><strong>Private lake &amp; preserved land</strong> &mdash; estates are arranged around a private lake and natural woodlands, giving the community a resort-like seclusion within suburban Oakland County.</li>
-            <li><strong>Newer custom estates</strong> &mdash; a cohesive, master-planned enclave of large modern custom homes, rather than a mix of eras and scales.</li>
-            <li><strong>Bloomfield Hills Schools &amp; address</strong> &mdash; one of Michigan&rsquo;s most prestigious public districts, with a Bloomfield Hills mailing address and quick access to Birmingham, Somerset, and the Woodward corridor.</li>
+            <li><strong>Guard-gated security</strong>{" "}&mdash; a staffed, 24-hour controlled entrance, which is genuinely uncommon even among luxury Metro Detroit neighborhoods and a core reason buyers choose it.</li>
+            <li><strong>Private lake &amp; preserved land</strong>{" "}&mdash; estates are arranged around a private lake and natural woodlands, giving the community a resort-like seclusion within suburban Oakland County.</li>
+            <li><strong>Newer custom estates</strong>{" "}&mdash; a cohesive, master-planned enclave of large modern custom homes, rather than a mix of eras and scales.</li>
+            <li><strong>Bloomfield Hills Schools &amp; address</strong>{" "}&mdash; one of Michigan&rsquo;s most prestigious public districts, with a Bloomfield Hills mailing address and quick access to Birmingham, Somerset, and the Woodward corridor.</li>
           </ul>
           <p style={{ marginTop: 12 }}>
             Turtle Lake is one of several marquee addresses at the top of the market &mdash; see the full{" "}
@@ -80,12 +80,12 @@ const data: GuidePageData = {
             At this price point, discretion is the norm. A meaningful share of Turtle Lake estates trade{" "}
             <strong>off-market</strong>, through private broker networks, before they&rsquo;d ever appear on a public
             search &mdash; owners don&rsquo;t want open-house traffic through an eight-figure-adjacent home. That makes{" "}
-            <strong>agent-network access the difference</strong> between seeing the two homes on Zillow and seeing
+            <strong>agent-network access the difference</strong>{" "}between seeing the two homes on Zillow and seeing
             everything that&rsquo;s genuinely available.
           </p>
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
-            Oakland County luxury, has closed <strong>$100M+</strong> across the metro, and holds a <strong>5.0 rating
+            Oakland County luxury, has closed <strong>$100M+</strong>{" "}across the metro, and holds a <strong>5.0 rating
             across 110+ Google reviews</strong>. We reach off-market Turtle Lake opportunities for buyers and market
             estates here with the discretion the address demands.
           </p>

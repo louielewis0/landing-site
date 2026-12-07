@@ -25,15 +25,15 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Named for Section 1031 of the tax code, a <strong>1031 (&ldquo;like-kind&rdquo;) exchange</strong> lets you
-            sell an <strong>investment or business property</strong> and reinvest the proceeds into another one
+            Named for Section 1031 of the tax code, a <strong>1031 (&ldquo;like-kind&rdquo;) exchange</strong>{" "}lets you
+            sell an <strong>investment or business property</strong>{" "}and reinvest the proceeds into another one
             <strong> without paying tax on the gain now</strong>. Instead of losing 20&ndash;35% of your profit to
-            taxes, your <em>full</em> equity keeps working, compounding into a bigger property.
+            taxes, your <em>full</em>{" "}equity keeps working, compounding into a bigger property.
           </p>
           <p>
-            It is <strong>deferral, not forgiveness</strong> &mdash; but investors legally chain exchanges for decades
+            It is <strong>deferral, not forgiveness</strong>{" "}&mdash; but investors legally chain exchanges for decades
             (&ldquo;swap &rsquo;til you drop&rdquo;), and when the property passes to heirs, they receive a{" "}
-            <strong>stepped-up basis</strong> that can erase the deferred gain entirely. It&rsquo;s the single most
+            <strong>stepped-up basis</strong>{" "}that can erase the deferred gain entirely. It&rsquo;s the single most
             powerful wealth-building tool in real estate.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
@@ -49,27 +49,27 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Investment/business property only.</strong> Rentals, commercial, land, and multi-family qualify.
-              Your <strong>primary residence does not</strong> (that uses the separate home-sale exclusion).
+              <strong>Investment/business property only.</strong>{" "}Rentals, commercial, land, and multi-family qualify.
+              Your <strong>primary residence does not</strong>{" "}(that uses the separate home-sale exclusion).
             </li>
             <li>
-              <strong>Like-kind is broad.</strong> Any U.S. real property held for investment is like-kind to any
+              <strong>Like-kind is broad.</strong>{" "}Any U.S. real property held for investment is like-kind to any
               other &mdash; you can swap a rental house for an apartment building, or land for a strip mall.
             </li>
             <li>
-              <strong>45 days to identify.</strong> From the day you close your sale, you have <strong>45 calendar
-              days</strong> to formally identify your replacement property (or properties). No extensions.
+              <strong>45 days to identify.</strong>{" "}From the day you close your sale, you have <strong>45 calendar
+              days</strong>{" "}to formally identify your replacement property (or properties). No extensions.
             </li>
             <li>
-              <strong>180 days to close.</strong> You must <strong>close</strong> on the replacement within{" "}
-              <strong>180 days</strong> of your sale. The 45- and 180-day clocks run at the same time.
+              <strong>180 days to close.</strong>{" "}You must <strong>close</strong>{" "}on the replacement within{" "}
+              <strong>180 days</strong>{" "}of your sale. The 45- and 180-day clocks run at the same time.
             </li>
             <li>
-              <strong>Use a Qualified Intermediary.</strong> You <em>cannot touch the money</em> &mdash; a QI holds the
+              <strong>Use a Qualified Intermediary.</strong>{" "}You <em>cannot touch the money</em>{" "}&mdash; a QI holds the
               proceeds between sales. If the cash hits your account, the exchange is blown.
             </li>
             <li>
-              <strong>Trade equal or up.</strong> To defer <em>all</em> the tax, buy a property of equal or greater
+              <strong>Trade equal or up.</strong>{" "}To defer <em>all</em>{" "}the tax, buy a property of equal or greater
               value and reinvest all your equity (and replace any debt). Take cash out (&ldquo;boot&rdquo;) and that
               portion is taxed.
             </li>
@@ -83,13 +83,13 @@ const data: GuidePageData = {
         <>
           <p>A 1031 defers more than just capital gains &mdash; which is why it&rsquo;s so valuable:</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Federal capital gains tax</strong> &mdash; up to 20% on long-term gains.</li>
-            <li><strong>Depreciation recapture</strong> &mdash; taxed up to 25%, and on a long-held rental this is often the <em>biggest</em> piece.</li>
-            <li><strong>Net Investment Income Tax</strong> &mdash; an extra 3.8% for higher earners.</li>
-            <li><strong>Michigan income tax</strong> &mdash; 4.25% on the gain. Michigan conforms to federal 1031 treatment, so deferring federally defers your Michigan tax too.</li>
+            <li><strong>Federal capital gains tax</strong>{" "}&mdash; up to 20% on long-term gains.</li>
+            <li><strong>Depreciation recapture</strong>{" "}&mdash; taxed up to 25%, and on a long-held rental this is often the <em>biggest</em>{" "}piece.</li>
+            <li><strong>Net Investment Income Tax</strong>{" "}&mdash; an extra 3.8% for higher earners.</li>
+            <li><strong>Michigan income tax</strong>{" "}&mdash; 4.25% on the gain. Michigan conforms to federal 1031 treatment, so deferring federally defers your Michigan tax too.</li>
           </ul>
           <p>
-            Add it up and a 1031 can keep <strong>roughly a third of your gain</strong> invested instead of sent to
+            Add it up and a 1031 can keep <strong>roughly a third of your gain</strong>{" "}invested instead of sent to
             the government &mdash; equity you can leverage into a larger, better-cash-flowing property.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>This is general information, not tax or legal advice &mdash; work with a CPA and a Qualified Intermediary.</p>
@@ -101,10 +101,10 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Yes. <strong>Michigan follows the federal 1031 rules</strong> &mdash; there&rsquo;s no state add-back that
+            Yes. <strong>Michigan follows the federal 1031 rules</strong>{" "}&mdash; there&rsquo;s no state add-back that
             claws the tax back, so a properly structured exchange defers both your federal and your 4.25% Michigan
             tax. Metro Detroit is a strong market to exchange within: investors routinely trade up from single
-            rentals into <strong>2&ndash;4 unit buildings, commercial, or newer construction</strong> in growing
+            rentals into <strong>2&ndash;4 unit buildings, commercial, or newer construction</strong>{" "}in growing
             Oakland, Macomb, and Wayne County submarkets.
           </p>
           <p>
@@ -120,7 +120,7 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            <strong>Real Estate Market Center</strong> helps Michigan investors run clean exchanges: we help you sell
+            <strong>Real Estate Market Center</strong>{" "}helps Michigan investors run clean exchanges: we help you sell
             the relinquished property, and &mdash; critically &mdash; we have your <strong>replacement property
             identified inside the 45-day window</strong>, including off-market opportunities a public search
             won&rsquo;t show. We coordinate with your Qualified Intermediary and CPA so the deadlines are hit and the

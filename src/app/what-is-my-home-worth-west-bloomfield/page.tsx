@@ -32,9 +32,9 @@ const data: GuidePageData = {
         <>
           <p>
             The typical West Bloomfield home value is about <strong>$457,173</strong>, up{" "}
-            <strong>+2.8% year over year</strong> on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
+            <strong>+2.8% year over year</strong>{" "}on Zillow&rsquo;s index. Redfin&rsquo;s three-month median
             sale price was around <strong>$452,000</strong>, with a median of roughly{" "}
-            <strong>23 days on market</strong> across about <strong>289 sales</strong> — a deep,
+            <strong>23 days on market</strong>{" "}across about <strong>289 sales</strong>{" "}— a deep,
             active market. But that township-wide number blends very different homes.
           </p>
           <p>
@@ -51,22 +51,22 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Lakes &amp; water access.</strong> West Bloomfield has one of the highest
+              <strong>Lakes &amp; water access.</strong>{" "}West Bloomfield has one of the highest
               concentrations of lakes in the area. Lakefront, lake-access, and all-sports-lake homes
               carry substantial premiums — and are valued on an entirely different comp set.
             </li>
             <li>
-              <strong>School district — know which one.</strong> The township is split among{" "}
+              <strong>School district — know which one.</strong>{" "}The township is split among{" "}
               <a href="/homes-in-the-west-bloomfield-school-district">West Bloomfield</a>, Walled
               Lake, Bloomfield Hills, and Farmington schools. Buyers price the district, so the
               boundary matters.
             </li>
             <li>
-              <strong>Lots &amp; privacy.</strong> Larger, wooded lots are a core draw and support
+              <strong>Lots &amp; privacy.</strong>{" "}Larger, wooded lots are a core draw and support
               value for move-up and executive buyers.
             </li>
             <li>
-              <strong>Housing variety.</strong> From condos to custom lakefront estates — condition,
+              <strong>Housing variety.</strong>{" "}From condos to custom lakefront estates — condition,
               waterfront status, and district together set your number.
             </li>
           </ul>
@@ -96,7 +96,7 @@ const data: GuidePageData = {
             broker-verified range within 24 hours.
           </p>
           <p>
-            <a href="/home-value">Get your free West Bloomfield home valuation &rarr;</a> · Or see the{" "}
+            <a href="/home-value">Get your free West Bloomfield home valuation &rarr;</a>{" "}· Or see the{" "}
             <a href="/west-bloomfield-lakefront-homes">West Bloomfield lakefront guide</a>.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

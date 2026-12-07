@@ -109,7 +109,7 @@ export default function Calculator() {
           <Row label="Debt service (mortgage)" value={fmtUSD(debtService)} negative />
           <Row label="Annual cash flow" value={fmtUSD(annualCashFlow)} strong />
           <div style={{ marginTop: 12, padding: "12px 14px", borderRadius: 12, background: onePct >= 1 ? "rgba(28,124,74,0.08)" : "rgba(192,57,43,0.06)", border: `1px solid ${onePct >= 1 ? "rgba(28,124,74,0.3)" : "rgba(192,57,43,0.25)"}`, fontSize: 13, color: "var(--s-ink)" }}>
-            <strong>1% rule:</strong> monthly rent is {fmtPct(onePct, 2)} of purchase price.{" "}
+            <strong>1% rule:</strong>{" "}monthly rent is {fmtPct(onePct, 2)} of purchase price.{" "}
             {onePct >= 1 ? "Meets the 1% screening rule." : "Below the 1% rule — common in appreciating metros; look at total return, not just cash flow."}
           </div>
           <p style={{ fontSize: 11, color: "var(--s-muted)", marginTop: 12 }}>

@@ -31,10 +31,10 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Homes in the <strong>City of Rochester</strong> have recently sold for a median of roughly{" "}
-            <strong>$500,000&ndash;$515,000</strong> (Realcomp/Redfin MLS and Zillow, mid-2026), with Zillow&rsquo;s
-            typical-home-value index around <strong>$498,000</strong> (up about <strong>+3.7% year over year</strong>).
-            Active listings ask more &mdash; a median list price near <strong>$639,000</strong> &mdash; reflecting a
+            Homes in the <strong>City of Rochester</strong>{" "}have recently sold for a median of roughly{" "}
+            <strong>$500,000&ndash;$515,000</strong>{" "}(Realcomp/Redfin MLS and Zillow, mid-2026), with Zillow&rsquo;s
+            typical-home-value index around <strong>$498,000</strong>{" "}(up about <strong>+3.7% year over year</strong>).
+            Active listings ask more &mdash; a median list price near <strong>$639,000</strong>{" "}&mdash; reflecting a
             pricier, higher-end for-sale inventory. Homes here typically sell in <strong>about a month</strong>,
             faster in the spring and summer season.
           </p>
@@ -50,15 +50,15 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            This is the mistake almost every online estimate makes. The <strong>City of Rochester</strong> is a small
-            (~3.6 sq mi, ~13,000 residents) historic city &mdash; it is <em>not</em> the same as the much larger{" "}
-            <strong>Rochester Hills</strong> (~76,000 residents) that surrounds it, and it&rsquo;s not the same as the
+            This is the mistake almost every online estimate makes. The <strong>City of Rochester</strong>{" "}is a small
+            (~3.6 sq mi, ~13,000 residents) historic city &mdash; it is <em>not</em>{" "}the same as the much larger{" "}
+            <strong>Rochester Hills</strong>{" "}(~76,000 residents) that surrounds it, and it&rsquo;s not the same as the
             estate-country &ldquo;Rochester&rdquo; mailing areas (ZIP 48306) that are really Oakland Township.
           </p>
           <p>
             Those areas carry very different values &mdash; Rochester Hills&rsquo; typical home runs closer to{" "}
             <strong>$470,000</strong>, while the 48306 mailing area skews much higher. Zillow and Redfin &ldquo;Rochester&rdquo;
-            numbers often blend all of it together, so a generic estimate on your <em>City of Rochester</em> home can
+            numbers often blend all of it together, so a generic estimate on your <em>City of Rochester</em>{" "}home can
             be well off. See our separate{" "}
             <a href="/what-is-my-home-worth-rochester-hills" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Rochester Hills home values</a>{" "}
             guide for that market.
@@ -72,23 +72,23 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Walkable historic downtown.</strong> Main Street shops and dining, year-round events, and the
+              <strong>Walkable historic downtown.</strong>{" "}Main Street shops and dining, year-round events, and the
               Big Bright Light Show make the walkable core genuinely rare for Metro Detroit &mdash; and buyers pay for it.
             </li>
             <li>
-              <strong>Rochester Community Schools.</strong> A consistently well-regarded district and a primary price
+              <strong>Rochester Community Schools.</strong>{" "}A consistently well-regarded district and a primary price
               driver.
             </li>
             <li>
-              <strong>Paint Creek Trail.</strong> Michigan&rsquo;s first rail-trail (8.9 miles) runs from downtown
+              <strong>Paint Creek Trail.</strong>{" "}Michigan&rsquo;s first rail-trail (8.9 miles) runs from downtown
               north; walk-to-trail access is a premium feature.
             </li>
             <li>
-              <strong>Scarcity.</strong> Very little developable land inside the small city limits means limited
+              <strong>Scarcity.</strong>{" "}Very little developable land inside the small city limits means limited
               supply &mdash; a structural premium over the surrounding townships.
             </li>
             <li>
-              <strong>Proximity to Oakland University</strong> and the Automation Alley / M-59 / I-75 job centers.
+              <strong>Proximity to Oakland University</strong>{" "}and the Automation Alley / M-59 / I-75 job centers.
             </li>
           </ul>
           <p>

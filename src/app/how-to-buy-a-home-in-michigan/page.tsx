@@ -32,46 +32,46 @@ const data: GuidePageData = {
         <>
           <ol style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 12 }}>
             <li>
-              <strong>Get your finances ready.</strong> Check your credit, set a realistic budget, and
+              <strong>Get your finances ready.</strong>{" "}Check your credit, set a realistic budget, and
               save for both a down payment and closing costs. Start with the{" "}
-              <a href="/home-affordability-calculator">affordability calculator</a> to see what your
+              <a href="/home-affordability-calculator">affordability calculator</a>{" "}to see what your
               income and today&rsquo;s rates actually buy.
             </li>
             <li>
-              <strong>Get pre-approved (not just pre-qualified).</strong> A real pre-approval from a
+              <strong>Get pre-approved (not just pre-qualified).</strong>{" "}A real pre-approval from a
               lender tells you your true budget and makes your offers competitive. In Michigan&rsquo;s
               fast markets this is non-negotiable &mdash; sellers won&rsquo;t take an un-approved buyer
               seriously.
             </li>
             <li>
-              <strong>Check down-payment assistance.</strong> You may not need as much cash as you
+              <strong>Check down-payment assistance.</strong>{" "}You may not need as much cash as you
               think. Michigan&rsquo;s MSHDA program offers down-payment help to eligible buyers &mdash; see{" "}
-              <a href="/michigan-down-payment-assistance">Michigan down-payment assistance</a> and{" "}
+              <a href="/michigan-down-payment-assistance">Michigan down-payment assistance</a>{" "}and{" "}
               <a href="/first-time-home-buyer-programs-michigan">first-time buyer programs</a>.
             </li>
             <li>
-              <strong>Hire a buyer&rsquo;s agent.</strong> As of August 2024, buyers sign a written
+              <strong>Hire a buyer&rsquo;s agent.</strong>{" "}As of August 2024, buyers sign a written
               buyer-agency agreement before touring homes. A good local agent guides pricing,
               negotiation, and the fine print &mdash; and knows the neighborhoods and school boundaries
               that affect value.
             </li>
             <li>
-              <strong>Search &amp; tour.</strong> Focus your search, and verify the details that matter
+              <strong>Search &amp; tour.</strong>{" "}Focus your search, and verify the details that matter
               in Michigan &mdash; especially the exact school district (boundaries don&rsquo;t always match
               the mailing address) and the home&rsquo;s condition.
             </li>
             <li>
-              <strong>Make an offer.</strong> Your agent helps you structure price, earnest-money
+              <strong>Make an offer.</strong>{" "}Your agent helps you structure price, earnest-money
               deposit, and contingencies (financing, inspection, appraisal). In a two-to-four-week
               market, be ready to move decisively.
             </li>
             <li>
-              <strong>Inspection &amp; appraisal.</strong> A home inspection protects you from costly
+              <strong>Inspection &amp; appraisal.</strong>{" "}A home inspection protects you from costly
               surprises; the lender&rsquo;s appraisal confirms the home is worth the price. Negotiate
               repairs or credits as needed.
             </li>
             <li>
-              <strong>Finalize the mortgage &amp; close.</strong> Underwriting, title work, and a final
+              <strong>Finalize the mortgage &amp; close.</strong>{" "}Underwriting, title work, and a final
               walkthrough lead to closing, where you&rsquo;ll sign, pay your closing costs, and get the
               keys.
             </li>
@@ -84,8 +84,8 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Plan for two separate cash needs: the <strong>down payment</strong> and{" "}
-            <strong>closing costs</strong> (lender fees, title, prepaids, and recording &mdash; typically a
+            Plan for two separate cash needs: the <strong>down payment</strong>{" "}and{" "}
+            <strong>closing costs</strong>{" "}(lender fees, title, prepaids, and recording &mdash; typically a
             few percent of the price). Down payments aren&rsquo;t always 20%: many loans allow far less,
             and assistance programs can reduce the cash you need further.
           </p>
@@ -107,7 +107,7 @@ const data: GuidePageData = {
             <strong>taxable value &ldquo;uncaps&rdquo; the year after you buy it</strong>. That means your
             property-tax bill can be <strong>meaningfully higher than what the current owner pays</strong>{" "}
             &mdash; because their taxable value was capped during their ownership, and it resets when the
-            home transfers. Always budget based on the <em>uncapped</em> estimate, not the seller&rsquo;s
+            home transfers. Always budget based on the <em>uncapped</em>{" "}estimate, not the seller&rsquo;s
             current tax bill. (A good agent and lender will help you estimate this.)
           </p>
         </>
@@ -119,7 +119,7 @@ const data: GuidePageData = {
         <>
           <p>
             Across the Metro Detroit suburbs, well-priced homes are selling in roughly{" "}
-            <strong>two to four weeks</strong> &mdash; and some markets, like Rochester Hills, in about
+            <strong>two to four weeks</strong>{" "}&mdash; and some markets, like Rochester Hills, in about
             two. That&rsquo;s why steps 1&ndash;3 (budget, pre-approval, assistance) matter so much: the
             buyers who win are the ones who are ready to tour and write a strong offer the day the right
             home hits the market.

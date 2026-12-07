@@ -31,17 +31,17 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            By <strong>SafeWise&rsquo;s 2026 Safest Cities in Michigan</strong> report (built on FBI NIBRS 2023 data),
+            By <strong>SafeWise&rsquo;s 2026 Safest Cities in Michigan</strong>{" "}report (built on FBI NIBRS 2023 data),
             these Metro Detroit communities post among the lowest crime rates in the entire state &mdash; most of them
             in Oakland County. Rates are per 1,000 residents:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Oakland Township</strong> &mdash; 0.3 violent / 1.7 property; <strong>#2 safest in Michigan</strong>.</li>
-            <li><strong>Grosse Ile Township</strong> (Wayne) &mdash; 0.0 violent / 2.4 property; <strong>#4 in Michigan</strong>.</li>
-            <li><strong>Lyon Township</strong> &mdash; 0.3 violent / 2.8 property; <strong>#7</strong>.</li>
-            <li><strong>Milford</strong> &mdash; 0.4 violent / 2.9 property; <strong>#8</strong> (Niche safety grade A&minus;).</li>
-            <li><strong>South Lyon</strong> &mdash; 0.4 violent / 2.9 property; <strong>#9</strong> (Niche A&minus;).</li>
-            <li><strong>Berkley</strong> &mdash; 0.3 violent / 3.5 property; <strong>#10</strong>.</li>
+            <li><strong>Oakland Township</strong>{" "}&mdash; 0.3 violent / 1.7 property; <strong>#2 safest in Michigan</strong>.</li>
+            <li><strong>Grosse Ile Township</strong>{" "}(Wayne) &mdash; 0.0 violent / 2.4 property; <strong>#4 in Michigan</strong>.</li>
+            <li><strong>Lyon Township</strong>{" "}&mdash; 0.3 violent / 2.8 property; <strong>#7</strong>.</li>
+            <li><strong>Milford</strong>{" "}&mdash; 0.4 violent / 2.9 property; <strong>#8</strong>{" "}(Niche safety grade A&minus;).</li>
+            <li><strong>South Lyon</strong>{" "}&mdash; 0.4 violent / 2.9 property; <strong>#9</strong>{" "}(Niche A&minus;).</li>
+            <li><strong>Berkley</strong>{" "}&mdash; 0.3 violent / 3.5 property; <strong>#10</strong>.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Source: SafeWise 2026 (FBI NIBRS 2023 data).</p>
         </>
@@ -53,17 +53,17 @@ const data: GuidePageData = {
         <>
           <p>
             The townships above are the statistical safest, but most relocating buyers are weighing the larger,
-            well-known suburbs. By <strong>NeighborhoodScout</strong> (2024 FBI data, released Oct 2025):
+            well-known suburbs. By <strong>NeighborhoodScout</strong>{" "}(2024 FBI data, released Oct 2025):
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Novi</strong> &mdash; about 1.06 violent per 1,000; <strong>safer than ~50% of U.S. cities</strong> (2024 data, released Oct 2025).</li>
-            <li><strong>Rochester Hills</strong> &mdash; 0.97 violent / 5.31 property; <strong>safer than ~58% of U.S. cities</strong>.</li>
-            <li><strong>Troy</strong> &mdash; 1.22 violent / 12.67 property; a low violent rate, with property crime elevated by its huge retail/office base (Somerset Collection and corporate campuses inflate the count). A good reminder that one composite number can mislead.</li>
+            <li><strong>Novi</strong>{" "}&mdash; about 1.06 violent per 1,000; <strong>safer than ~50% of U.S. cities</strong>{" "}(2024 data, released Oct 2025).</li>
+            <li><strong>Rochester Hills</strong>{" "}&mdash; 0.97 violent / 5.31 property; <strong>safer than ~58% of U.S. cities</strong>.</li>
+            <li><strong>Troy</strong>{" "}&mdash; 1.22 violent / 12.67 property; a low violent rate, with property crime elevated by its huge retail/office base (Somerset Collection and corporate campuses inflate the count). A good reminder that one composite number can mislead.</li>
           </ul>
           <p>
-            <strong>Niche&rsquo;s 2026</strong> safety grades add a useful second opinion: <strong>Lake Angelus</strong> (A+),{" "}
-            <strong>Clarkston</strong> and <strong>Grosse Pointe Shores</strong> (A), and <strong>Bloomfield Hills,
-            Rochester, Northville, Milford, and South Lyon</strong> (A&minus;).
+            <strong>Niche&rsquo;s 2026</strong>{" "}safety grades add a useful second opinion: <strong>Lake Angelus</strong>{" "}(A+),{" "}
+            <strong>Clarkston</strong>{" "}and <strong>Grosse Pointe Shores</strong>{" "}(A), and <strong>Bloomfield Hills,
+            Rochester, Northville, Milford, and South Lyon</strong>{" "}(A&minus;).
           </p>
         </>
       ),
@@ -74,26 +74,26 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li>
-              <strong>Troy</strong> &mdash; the metro&rsquo;s premier corporate suburb (Somerset Collection, major
+              <strong>Troy</strong>{" "}&mdash; the metro&rsquo;s premier corporate suburb (Somerset Collection, major
               employers) with a nationally ranked school district; a core move-up market for professionals and
               families. See <a href="/living-in-troy" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>living in Troy</a>.
             </li>
             <li>
-              <strong>Novi</strong> &mdash; a master-planned growth suburb at I-96/I-275 with heavy new construction and
+              <strong>Novi</strong>{" "}&mdash; a master-planned growth suburb at I-96/I-275 with heavy new construction and
               strong, diverse schools; ideal for buyers who want newer, turnkey homes.{" "}
               <a href="/living-in-novi" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Living in Novi</a>.
             </li>
             <li>
-              <strong>Rochester / Rochester Hills</strong> &mdash; affluent north-Oakland communities anchored by a
+              <strong>Rochester / Rochester Hills</strong>{" "}&mdash; affluent north-Oakland communities anchored by a
               walkable historic downtown and Oakland University; a steady, higher-end family market.
             </li>
             <li>
-              <strong>Northville &amp; Milford</strong> &mdash; charming walkable downtowns, sought-after historic homes,
+              <strong>Northville &amp; Milford</strong>{" "}&mdash; charming walkable downtowns, sought-after historic homes,
               and tightly held, low-inventory markets. Compare them in our{" "}
               <a href="/safest-luxury-communities-near-northville" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>safest luxury communities near Northville</a>.
             </li>
             <li>
-              <strong>Beverly Hills &amp; Bloomfield Township</strong> &mdash; leafy, affluent Birmingham-schools-feeder
+              <strong>Beverly Hills &amp; Bloomfield Township</strong>{" "}&mdash; leafy, affluent Birmingham-schools-feeder
               communities &mdash; the quiet old-money core of Oakland County.
             </li>
           </ul>
@@ -109,10 +109,10 @@ const data: GuidePageData = {
             deserves the fine print:
           </p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Sources use different years.</strong> SafeWise&rsquo;s &ldquo;2026&rdquo; report is built on 2023 FBI data; NeighborhoodScout&rsquo;s current figures use 2024 data. Always look at the <em>data</em> year, not the report year.</li>
-            <li><strong>Methods differ.</strong> SafeWise and NeighborhoodScout use FBI data differently; Niche blends FBI data with health stats and resident surveys into a letter grade. Don&rsquo;t compare numbers across sources as if they&rsquo;re identical.</li>
-            <li><strong>Small towns are volatile.</strong> In a community of a few thousand, a handful of incidents swings the per-1,000 rate dramatically. A &ldquo;0.0 violent&rdquo; year isn&rsquo;t a permanent guarantee.</li>
-            <li><strong>Property vs. violent crime.</strong> Retail-heavy suburbs (like Troy) show higher property-crime counts that don&rsquo;t reflect neighborhood safety the way violent-crime rates do.</li>
+            <li><strong>Sources use different years.</strong>{" "}SafeWise&rsquo;s &ldquo;2026&rdquo; report is built on 2023 FBI data; NeighborhoodScout&rsquo;s current figures use 2024 data. Always look at the <em>data</em>{" "}year, not the report year.</li>
+            <li><strong>Methods differ.</strong>{" "}SafeWise and NeighborhoodScout use FBI data differently; Niche blends FBI data with health stats and resident surveys into a letter grade. Don&rsquo;t compare numbers across sources as if they&rsquo;re identical.</li>
+            <li><strong>Small towns are volatile.</strong>{" "}In a community of a few thousand, a handful of incidents swings the per-1,000 rate dramatically. A &ldquo;0.0 violent&rdquo; year isn&rsquo;t a permanent guarantee.</li>
+            <li><strong>Property vs. violent crime.</strong>{" "}Retail-heavy suburbs (like Troy) show higher property-crime counts that don&rsquo;t reflect neighborhood safety the way violent-crime rates do.</li>
           </ul>
           <p>
             The honest version: <strong>Oakland County as a whole is among Michigan&rsquo;s safest areas</strong>, and
@@ -127,7 +127,7 @@ const data: GuidePageData = {
         <>
           <p>
             Safety usually comes bundled with the other things families want &mdash; strong schools, walkable downtowns,
-            and good resale. As an independent Metro Detroit brokerage, <strong>Real Estate Market Center</strong> helps
+            and good resale. As an independent Metro Detroit brokerage, <strong>Real Estate Market Center</strong>{" "}helps
             buyers and relocating families target the right safe suburb for their budget and commute, then find the
             home &mdash; including off-market options. Compare communities with our{" "}
             <a href="/best-metro-detroit-suburbs" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>best suburbs guide</a>{" "}

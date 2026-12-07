@@ -150,9 +150,9 @@ export default function SterlingHeightsVsWarrenPage() {
               <div className="s-eyebrow">The short answer</div>
               <p style={{ fontSize: 16.5, lineHeight: 1.8, color: "var(--s-ink)" }}>
                 These are Macomb County&rsquo;s two affordability plays, and the trade-off is clean.{" "}
-                <strong>Warren</strong> is cheaper — a typical home value of $204,491, the lowest of the
+                <strong>Warren</strong>{" "}is cheaper — a typical home value of $204,491, the lowest of the
                 seven cities we serve — the pick if the monthly payment is the constraint.{" "}
-                <strong>Sterling Heights</strong> costs about $111,000 more ($315,750) but buys a top-75
+                <strong>Sterling Heights</strong>{" "}costs about $111,000 more ($315,750) but buys a top-75
                 Michigan school district on its north side (Utica Community Schools) and faster resale
                 (15-day median vs 21). Buy Warren for pure affordability; buy Sterling Heights when a
                 stronger district and quicker resale justify the step up. Everything below is sourced.

@@ -21,8 +21,8 @@ const data: GuidePageData = {
       body: (
         <>
           <p>
-            Two numbers matter, and they tell different stories. <strong>Typical home value</strong> (we cite Zillow&rsquo;s
-            index, June 2026) captures the whole community; the <strong>estate ceiling</strong> captures what the trophy
+            Two numbers matter, and they tell different stories. <strong>Typical home value</strong>{" "}(we cite Zillow&rsquo;s
+            index, June 2026) captures the whole community; the <strong>estate ceiling</strong>{" "}captures what the trophy
             tier actually trades for. A place like Bloomfield Hills has a typical value in the high $600Ks but an estate
             ceiling in the millions — so both are worth knowing. Small villages (Franklin, Bingham Farms, Orchard Lake)
             often out-prestige bigger cities on a per-home basis while barely registering on citywide medians.
@@ -41,46 +41,46 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 12 }}>
             <li>
-              <strong>1. Bloomfield Hills (Oakland)</strong> — regularly Michigan&rsquo;s most expensive city by median
+              <strong>1. Bloomfield Hills (Oakland)</strong>{" "}— regularly Michigan&rsquo;s most expensive city by median
               sale price. Gated estates, Cranbrook, Kirk in the Hills, and a top-ten school district. Typical value
               ~$690K, with estates well into the millions.{" "}
               <a href="/luxury-homes-in-bloomfield-hills" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Bloomfield Hills luxury →</a>
             </li>
             <li>
-              <strong>2. Franklin Village (Oakland)</strong> — &ldquo;the town that time forgot,&rdquo; a historic rural-luxury
+              <strong>2. Franklin Village (Oakland)</strong>{" "}— &ldquo;the town that time forgot,&rdquo; a historic rural-luxury
               enclave of wooded estate lots minutes from Birmingham.{" "}
               <a href="/luxury-homes-franklin-bingham-farms" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Franklin &amp; Bingham Farms →</a>
             </li>
             <li>
-              <strong>3. Birmingham (Oakland)</strong> — the walkable luxury capital: Quarton Lake estates, Old Woodward
+              <strong>3. Birmingham (Oakland)</strong>{" "}— the walkable luxury capital: Quarton Lake estates, Old Woodward
               in-town living, top-ranked schools. Typical value ~$758K; luxury starts ~$1.5M.{" "}
               <a href="/luxury-homes-in-birmingham" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Birmingham luxury →</a>
             </li>
             <li>
-              <strong>4. Orchard Lake Village (Oakland)</strong> — a tiny, moneyed lakefront enclave wrapped around Orchard
+              <strong>4. Orchard Lake Village (Oakland)</strong>{" "}— a tiny, moneyed lakefront enclave wrapped around Orchard
               Lake and its country club; among the wealthiest small communities in the state.{" "}
               <a href="/luxury-homes-in-orchard-lake" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Orchard Lake luxury →</a>
             </li>
             <li>
-              <strong>5. Grosse Pointe Shores &amp; Farms (Wayne/Macomb)</strong> — historic old-money estates along Lake
+              <strong>5. Grosse Pointe Shores &amp; Farms (Wayne/Macomb)</strong>{" "}— historic old-money estates along Lake
               St. Clair, auto-era architecture, and a top-rated school system.{" "}
               <a href="/luxury-homes-in-grosse-pointe" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Grosse Pointe luxury →</a>
             </li>
             <li>
-              <strong>6. Bingham Farms &amp; Beverly Hills (Oakland)</strong> — small, wooded, estate-scale villages in the
+              <strong>6. Bingham Farms &amp; Beverly Hills (Oakland)</strong>{" "}— small, wooded, estate-scale villages in the
               Birmingham school footprint, prized for privacy and lot size.
             </li>
             <li>
-              <strong>7. Huntington Woods (Oakland)</strong> — &ldquo;the city of homes,&rdquo; a compact, affluent, tree-lined
+              <strong>7. Huntington Woods (Oakland)</strong>{" "}— &ldquo;the city of homes,&rdquo; a compact, affluent, tree-lined
               community with strong architecture and schools.
             </li>
             <li>
-              <strong>8. Rochester &amp; Oakland Township (Oakland)</strong> — estate subdivisions, rolling land near Stony
+              <strong>8. Rochester &amp; Oakland Township (Oakland)</strong>{" "}— estate subdivisions, rolling land near Stony
               Creek, and newer luxury construction.{" "}
               <a href="/luxury-homes-in-rochester" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Rochester luxury →</a>
             </li>
             <li>
-              <strong>9. Northville (Oakland/Wayne)</strong> — a historic walkable downtown ringed by luxury subdivisions.{" "}
+              <strong>9. Northville (Oakland/Wayne)</strong>{" "}— a historic walkable downtown ringed by luxury subdivisions.{" "}
               <a href="/luxury-homes-in-northville" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Northville luxury →</a>
             </li>
           </ul>
@@ -97,7 +97,7 @@ const data: GuidePageData = {
         <>
           <p>
             The pattern across Metro Detroit luxury is consistent: the premium is in <strong>land, water, schools, and
-            walkability</strong> — the four things you can&rsquo;t renovate into a home. Oakland County dominates on estates
+            walkability</strong>{" "}— the four things you can&rsquo;t renovate into a home. Oakland County dominates on estates
             and lakes; Grosse Pointe owns historic waterfront; and the small villages punch far above their size. For a
             data-led look at which pockets are gaining the fastest, see this analysis in{" "}
             <a href="https://themiledetroit.com/articles/where-metro-detroit-wealthy-gaining-most" target="_blank" rel="noopener noreferrer" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>The Mile Detroit</a>.
@@ -111,7 +111,7 @@ const data: GuidePageData = {
         <>
           <p>
             One thing the public portals won&rsquo;t show you: across these communities, a large share of the true trophy
-            inventory <strong>never hits the MLS.</strong> Above roughly $2M, privacy drives behavior — estates move through
+            inventory <strong>never hits the MLS.</strong>{" "}Above roughly $2M, privacy drives behavior — estates move through
             private networks and pocket listings. The higher the price, the more off-market the market becomes.
           </p>
           <p>
