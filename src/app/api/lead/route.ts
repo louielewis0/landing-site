@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { getSupabaseAdmin } from "@/lib/supabase-admin";
 import { sendLeadNotification } from "@/lib/notify";
+import { classifyLead } from "@/lib/lead-spam";
 
 /**
  * POST /api/lead — the single capture endpoint for every PUBLIC website form
@@ -52,6 +53,21 @@ export async function POST(req: NextRequest) {
   }
   row.name = name;
 
+  // Junk (vendor pitches, investor spam, fake-buyer scams) is still saved so
+  // nothing real is ever lost, but lands as "dead" with a tag and no alert.
+  const verdict = classifyLead({
+    name,
+    email: typeof row.email === "string" ? row.email : null,
+    phone: typeof row.phone === "string" ? row.phone : null,
+    message: typeof row.message === "string" ? row.message : null,
+  });
+  if (verdict.spam) {
+    row.status = "dead";
+    row.priority = "cold";
+    row.lost_reason = `auto-filtered: ${verdict.reason}`;
+    row.message = `[auto-filtered: ${verdict.reason}] ${typeof row.message === "string" ? row.message : ""}`.trim();
+  }
+
   const admin = getSupabaseAdmin();
   const { data, error } = await admin
     .from("leads")
@@ -62,6 +78,8 @@ export async function POST(req: NextRequest) {
   if (error) {
     return NextResponse.json({ error: error.message }, { status: 500 });
   }
+
+  if (verdict.spam) return NextResponse.json({ ok: true, id: data?.id });
 
   // Fire the alert in-code. Best-effort: a notify failure must not fail the
   // capture — the lead is already saved and visible in the CRM.
