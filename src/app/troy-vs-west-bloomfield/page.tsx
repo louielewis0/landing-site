@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { plugFaq } from "@/lib/config";
 import SiteShell from "@/components/site/SiteShell";
+import VideoEmbed from "@/components/site/VideoEmbed";
 import { company } from "@/lib/config";
 import { citations, rankedCities } from "@/lib/best-suburbs-guide";
 import { ArrowRight, ChevronRight, CalendarDays, Landmark, Scale, Phone, MapPin } from "lucide-react";
@@ -118,6 +119,14 @@ export default function TroyVsWestBloomfieldPage() {
             </div>
           </div>
         </section>
+
+        <VideoEmbed
+          youtubeId="Vm2k7Xek9xg"
+          title="Troy vs West Bloomfield, MI (2026): Same Price, Opposite Lives"
+          description="Troy vs West Bloomfield, Michigan: typical home values only $5,836 apart (Zillow, June 2026), but Troy's school district ranks 3rd in Michigan vs West Bloomfield's 30th (Niche 2026), while West Bloomfield wins on lakes."
+          uploadDate="2026-12-07"
+          durationISO="PT33S"
+        />
 
         <section className="bg-cream-2" style={{ padding: "70px 0" }}>
           <div className="container" style={{ maxWidth: 860 }}>
