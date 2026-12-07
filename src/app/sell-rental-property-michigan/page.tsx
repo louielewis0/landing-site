@@ -499,12 +499,15 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/keep-or-sell-rental-property-calculator", label: "Keep or sell rental property calculator" },
     { href: "/sell-or-rent-calculator", label: "Sell or rent calculator" },
     { href: "/1031-exchange-michigan", label: "1031 exchange in Michigan" },
     { href: "/home-sale-proceeds-calculator", label: "Net proceeds calculator (sellers)" },
     { href: "/cost-of-selling-a-house-in-michigan", label: "Cost of selling a house in Michigan" },
     { href: "/selling-an-inherited-house-michigan", label: "Selling an inherited house in Michigan" },
     { href: "/best-metro-detroit-suburbs-to-invest", label: "Best Metro Detroit suburbs to invest in" },
+    { href: "/real-estate-investment-warren", label: "Real estate investment in Warren" },
+    { href: "/real-estate-investment-sterling-heights", label: "Real estate investment in Sterling Heights" },
   ],
   ctaHeading: "Thinking about selling your rental?",
   ctaBody: (

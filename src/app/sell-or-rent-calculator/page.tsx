@@ -67,7 +67,12 @@ export default function Page() {
                 <a href="/sell-rental-property-michigan" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
                   how to sell a rental property in Michigan
                 </a>{" "}
-                for the tenant, security-deposit and depreciation-recapture rules.
+                for the tenant, security-deposit and depreciation-recapture rules. Already a landlord and weighing a
+                sale? The{" "}
+                <a href="/keep-or-sell-rental-property-calculator" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+                  keep or sell rental property calculator
+                </a>{" "}
+                runs both paths after tax.
               </p>
             </>
           ),

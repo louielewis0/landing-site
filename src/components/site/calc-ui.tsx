@@ -61,6 +61,7 @@ export function Field({
         {prefix && <span style={{ padding: "0 0 0 14px", color: "var(--s-muted)", fontSize: 15 }}>{prefix}</span>}
         <input
           inputMode="decimal"
+          aria-label={label}
           value={value}
           onChange={(e) => onChange(e.target.value)}
           placeholder={placeholder}

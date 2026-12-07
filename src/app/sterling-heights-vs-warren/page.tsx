@@ -274,6 +274,14 @@ export default function SterlingHeightsVsWarrenPage() {
               <a href="/first-time-home-buyer-programs-michigan" style={{ color: "var(--s-gold)", fontWeight: 600 }}>
                 Michigan first-time buyer down-payment programs
               </a>
+              . Buying to rent instead? Read our investor guides to{" "}
+              <a href="/real-estate-investment-sterling-heights" style={{ color: "var(--s-gold)", fontWeight: 600 }}>
+                real estate investment in Sterling Heights
+              </a>{" "}
+              and{" "}
+              <a href="/real-estate-investment-warren" style={{ color: "var(--s-gold)", fontWeight: 600 }}>
+                real estate investment in Warren
+              </a>
               .
             </p>
           </div>

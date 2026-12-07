@@ -130,6 +130,9 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/real-estate-investment-sterling-heights", label: "Real estate investment in Sterling Heights" },
+    { href: "/real-estate-investment-warren", label: "Real estate investment in Warren" },
+    { href: "/keep-or-sell-rental-property-calculator", label: "Keep or sell rental property calculator" },
     { href: "/rental-property-roi-calculator", label: "Rental property ROI calculator" },
     { href: "/michigan-property-taxes-explained", label: "Michigan property taxes (uncapping)" },
     { href: "/1031-exchange-michigan", label: "1031 exchange in Michigan" },

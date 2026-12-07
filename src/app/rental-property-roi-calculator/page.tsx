@@ -73,6 +73,22 @@ export default function Page() {
                 owner paid. Michigan caps a home&rsquo;s taxable value while it&rsquo;s owned, then it &ldquo;uncaps&rdquo; to
                 roughly half of market value when the property sells — and rentals don&rsquo;t get the owner-occupant
                 Principal Residence Exemption (about 18 mills of school tax). Budget for the higher, non-homestead bill.
+                For worked examples with real 2026 rents and tax rates, see our guides to{" "}
+                <a href="/real-estate-investment-sterling-heights" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+                  investing in Sterling Heights
+                </a>{" "}
+                and{" "}
+                <a href="/real-estate-investment-warren" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+                  investing in Warren
+                </a>
+                .
+              </p>
+              <p>
+                Already own a rental and wondering whether to cash out? The{" "}
+                <a href="/keep-or-sell-rental-property-calculator" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+                  keep or sell rental property calculator
+                </a>{" "}
+                compares holding it against selling now, after depreciation recapture and Michigan&rsquo;s 4.25% tax.
               </p>
             </>
           ),

@@ -129,6 +129,7 @@ const data: GuidePageData = {
     { href: "/sell-your-home-metro-detroit", label: "How we sell homes for more" },
     { href: "/warren-real-estate-agent", label: "Warren real estate agent" },
     { href: "/best-real-estate-agent-warren", label: "Best real estate agent in Warren" },
+    { href: "/real-estate-investment-warren", label: "Real estate investment in Warren" },
   ],
   ctaHeading: "What's your Warren home really worth?",
   ctaBody: (
