@@ -131,6 +131,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Birmingham luxury home questions",
   related: [
+    { href: "/birmingham-vs-royal-oak", label: "Birmingham vs Royal Oak" },
     { href: "/off-market-luxury-homes-metro-detroit", label: "Off-market luxury homes" },
     { href: "/bloomfield-village", label: "Bloomfield Village" },
     { href: "/best-real-estate-agent-birmingham", label: "Meet Birmingham's luxury broker" },

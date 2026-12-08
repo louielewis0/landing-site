@@ -365,6 +365,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/indian-village-detroit-homes", label: "Indian Village homes, Detroit" },
     { href: "/richest-neighborhoods-in-detroit", label: "Richest neighborhoods in Detroit" },
     { href: "/most-expensive-neighborhoods-metro-detroit", label: "Most expensive neighborhoods in Metro Detroit" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in Grosse Pointe" },

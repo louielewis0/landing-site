@@ -33,7 +33,7 @@ const data: GuidePageData = {
             we could actually verify. Here are the real ones, from most to least exclusive:
           </p>
           <ol style={{ margin: 0, paddingLeft: 20, display: "grid", gap: 14 }}>
-            <li><strong>Turtle Lake — Bloomfield Hills.</strong>{" "}Guard-gated, 24-hour security. A 37-lot custom-estate enclave on a former 311-acre private estate, around a private lake; home sites roughly 0.5 to 7+ acres. Prices from about <strong>$2M to $8M+</strong>. Bloomfield Hills Schools. The county's most exclusive gated address.</li>
+            <li><strong>Turtle Lake — Bloomfield Hills.</strong>{" "}Guard-gated, 24-hour security. A small custom-estate enclave around a private lake, with home sites of roughly 0.4 to 5.7 acres in recent listings and past asking prices in the <strong>multi-millions</strong>. Bloomfield Hills mailing address; verify the municipality and school district per parcel. The county's most exclusive gated address.</li>
             <li><strong>Heron Bay — Bloomfield Hills.</strong>{" "}Guard-gated, 24-hour security, on all-sports Upper Long Lake. Lakefront and custom estates roughly <strong>$1.4M–$3.5M</strong>{" "}(lots/teardowns from ~$950K).</li>
             <li><strong>Bellagio — Northville (Oakland County side).</strong>{" "}Guard-gated (24-hour guardhouse). About 55 estate sites on ~73 acres, homes of 4,000–10,000+ sq ft on half-acre-plus lots, private roads. Roughly <strong>$1.25M–$3.5M+</strong>.</li>
             <li><strong>Rudgate — Bloomfield Hills.</strong>{" "}Gated, 24-hour gated access. An established estate enclave with tennis courts and 0.5–1.5 acre lots. Roughly <strong>$1.2M–$3M</strong>.</li>
@@ -88,7 +88,7 @@ const data: GuidePageData = {
     {
       question: "What is the most exclusive gated community in Oakland County?",
       answer:
-        "Turtle Lake in Bloomfield Hills. It's guard-gated with 24-hour security, built around a private lake, with only 37 multi-acre custom-estate sites and a price floor in the millions (roughly $2M to $8M+). Heron Bay and Bellagio are the next tier of guard-gated estate enclaves.",
+        "Turtle Lake in Bloomfield Hills. It's guard-gated with 24-hour security, built around a private lake, with a small number of custom-estate sites and past asking prices in the multi-millions. Heron Bay and Bellagio are the next tier of guard-gated estate enclaves.",
     },
     {
       question: "Is there an affordable gated community in Oakland County?",

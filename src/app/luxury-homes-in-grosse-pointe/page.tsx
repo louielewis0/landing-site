@@ -40,7 +40,7 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Grosse Pointe Shores</strong>{" "}— the smallest and wealthiest, a lakefront enclave of estates along Lake Shore Road, home to the Edsel &amp; Eleanor Ford House. Trophy waterfront territory.</li>
+            <li><strong>Grosse Pointe Shores</strong>{" "}— the least populated and most lake-focused, a lakefront enclave of estates along Lake Shore Road, home to the Edsel &amp; Eleanor Ford House. Trophy waterfront territory.</li>
             <li><strong>Grosse Pointe Farms</strong>{" "}— historic estates, &ldquo;The Hill&rdquo; village shopping, the Country Club of Detroit, and a private lakefront park. The classic old-money address.</li>
             <li><strong>Grosse Pointe Park</strong>{" "}— architecturally rich and walkable, with Windmill Pointe waterfront; a magnet for younger luxury buyers who want character and a Detroit-adjacent lifestyle.</li>
             <li><strong>Grosse Pointe (City)</strong>{" "}— the most walkable, built around &ldquo;the Village&rdquo; shopping and dining, with in-town luxury homes and condos.</li>
@@ -106,7 +106,7 @@ const data: GuidePageData = {
     {
       question: "Which Grosse Pointe is the most expensive?",
       answer:
-        "Grosse Pointe Shores is the smallest and wealthiest, with trophy Lake St. Clair estates along Lake Shore Road and homes reaching well past $2.5 million to $8 million and beyond. Grosse Pointe Farms is the classic old-money address with historic estates and a private lakefront park. Grosse Pointe Woods offers the strongest value of the five.",
+        "Grosse Pointe Shores is the least populated of the five, with trophy Lake St. Clair estates along Lake Shore Road and homes reaching well past $2.5 million to $8 million and beyond. Grosse Pointe Farms is the classic old-money address with historic estates and a private lakefront park. Grosse Pointe Woods offers the strongest value of the five.",
     },
     {
       question: "Where does 'luxury' start in Grosse Pointe, MI?",
@@ -131,6 +131,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Grosse Pointe luxury home questions",
   related: [
+    { href: "/luxury-homes-grosse-pointe-farms", label: "Luxury homes in Grosse Pointe Farms" },
     { href: "/luxury-homes-grosse-pointe-shores", label: "Luxury homes in Grosse Pointe Shores" },
     { href: "/luxury-homes-in-birmingham", label: "Luxury homes in Birmingham" },
     { href: "/luxury-homes-in-bloomfield-hills", label: "Luxury homes in Bloomfield Hills" },

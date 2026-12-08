@@ -153,6 +153,7 @@ const data: GuidePageData = {
     durationISO: "PT58S",
   },
   related: [
+    { href: "/lakeville-lake-homes", label: "Lakeville Lake homes, Addison Twp" },
     { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
     { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },
     { href: "/wing-lake-homes-bloomfield", label: "Wing Lake homes, Bloomfield" },

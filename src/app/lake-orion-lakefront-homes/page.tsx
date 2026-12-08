@@ -375,6 +375,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/lakeville-lake-homes", label: "Lakeville Lake homes, Addison Twp" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakefront homes" },
     { href: "/metro-detroit-lake-living-guide", label: "Metro Detroit lake living guide" },
     { href: "/luxury-homes-in-clarkston", label: "Luxury homes in Clarkston" },

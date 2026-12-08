@@ -129,6 +129,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/birmingham-vs-royal-oak", label: "Birmingham vs Royal Oak" },
     { href: "/birmingham-real-estate-agent", label: "Birmingham real estate & neighborhoods" },
     { href: "/what-is-my-home-worth-birmingham", label: "What's my Birmingham home worth?" },
     { href: "/luxury-homes-in-birmingham", label: "Luxury homes in Birmingham" },

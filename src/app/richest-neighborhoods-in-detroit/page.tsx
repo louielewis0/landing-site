@@ -270,6 +270,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/indian-village-detroit-homes", label: "Indian Village homes, Detroit" },
     { href: "/most-expensive-neighborhoods-metro-detroit", label: "Richest & most expensive communities in Metro Detroit" },
     { href: "/most-exclusive-neighborhoods-oakland-county", label: "Most exclusive neighborhoods in Oakland County" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in Grosse Pointe" },

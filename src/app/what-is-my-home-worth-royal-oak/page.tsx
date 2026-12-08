@@ -123,6 +123,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/birmingham-vs-royal-oak", label: "Birmingham vs Royal Oak" },
     { href: "/home-value", label: "Free home valuation" },
     { href: "/home-sale-proceeds-calculator", label: "Net proceeds calculator" },
     { href: "/sell-your-home-metro-detroit", label: "How we sell homes for more" },

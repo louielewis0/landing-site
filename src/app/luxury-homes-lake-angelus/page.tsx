@@ -30,7 +30,7 @@ const data: GuidePageData = {
           <p>
             It&rsquo;s also extraordinarily affluent: Lake Angelus is frequently cited as the <strong>wealthiest city in
             Michigan by income</strong>, with an average household income reported around <strong>$372,000</strong>{" "}
-            (2024). Typical home value sits near <strong>$1.7 million</strong>{" "}(Zillow/Redfin, 2026, approximate) &mdash;
+            (2024). Typical home value sits near <strong>$1.7 million</strong>{" "}by Zillow/Redfin estimates (2026, approximate), while the U.S. Census puts the median owner-occupied value at about <strong>$1.05 million</strong>{" "}(ACS 2020&ndash;2024; a small sample with a wide margin of error) &mdash; either way the highest in Oakland County by the Census measure &mdash;
             and the finest lakefront estates run well beyond that.
           </p>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Figures are approximate and move with this very thin market (2026).</p>

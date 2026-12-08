@@ -37,7 +37,7 @@ const data: GuidePageData = {
   h1Text: "Luxury Homes in Grosse Pointe Shores, MI (2026): Lake Shore Road, Prices & the County Line",
   sub: (
     <>
-      Grosse Pointe Shores is the smallest and most lake-focused of the five Pointes: a little over one square mile of
+      Grosse Pointe Shores is the least populated and most lake-focused of the five Pointes: a little over one square mile of
       land, most of it facing Lake St. Clair. Here is what sets it apart, what Lake Shore Road waterfront is really about,
       and the Wayne and Macomb county line every buyer should check.
     </>
@@ -357,7 +357,7 @@ const data: GuidePageData = {
     {
       question: "Is Grosse Pointe Shores the same as Grosse Pointe?",
       answer:
-        "No. There are five separate cities: Grosse Pointe, Grosse Pointe Park, Grosse Pointe Farms, Grosse Pointe Woods, and Grosse Pointe Shores. The Shores is the smallest by land area, the only one that doesn't border Detroit, and the only one split between Wayne and Macomb counties.",
+        "No. There are five separate cities: Grosse Pointe, Grosse Pointe Park, Grosse Pointe Farms, Grosse Pointe Woods, and Grosse Pointe Shores. The Shores has the fewest residents (about 2,647 in 2020), is the only one that doesn't border Detroit, and the only one split between Wayne and Macomb counties.",
     },
     {
       question: "Can Grosse Pointe Shores residents keep a boat in the city?",
@@ -371,6 +371,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/luxury-homes-grosse-pointe-farms", label: "Luxury homes in Grosse Pointe Farms" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in the five Grosse Pointes" },
     { href: "/lake-st-clair-waterfront-homes", label: "Lake St. Clair waterfront homes" },
     { href: "/most-expensive-neighborhoods-metro-detroit", label: "Richest & most expensive neighborhoods" },
