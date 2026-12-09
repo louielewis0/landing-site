@@ -252,6 +252,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/novi-vs-northville", label: "Novi vs Northville" },
     { href: "/living-in-novi", label: "Living in Novi: the relocation guide" },
     { href: "/terra-at-novi", label: "Terra at Novi" },
     { href: "/home-value", label: "What's my home worth? (free valuation)" },

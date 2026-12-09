@@ -130,6 +130,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/novi-vs-northville", label: "Novi vs Northville" },
     { href: "/luxury-homes-in-northville", label: "Luxury homes in Northville" },
     { href: "/what-is-my-home-worth-northville", label: "What's my Northville home worth?" },
     { href: "/how-to-buy-a-home-in-michigan", label: "How to buy a home in Michigan" },

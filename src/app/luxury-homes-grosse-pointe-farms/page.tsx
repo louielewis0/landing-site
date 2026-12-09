@@ -41,7 +41,7 @@ const pointes = [
     land: "2.17 sq mi",
     median: "$492,250",
     listings: "34",
-    feature: "About 3.5 miles of border with Detroit; residents-only Windmill Pointe Park",
+    feature: "About 3.5 miles of border with Detroit; Windmill Pointe Park on the lake",
   },
   {
     name: "Grosse Pointe (City)",
@@ -515,6 +515,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/luxury-homes-grosse-pointe-park", label: "Luxury homes in Grosse Pointe Park" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in the five Grosse Pointes" },
     { href: "/luxury-homes-grosse-pointe-shores", label: "Luxury homes in Grosse Pointe Shores" },
     { href: "/lake-st-clair-waterfront-homes", label: "Lake St. Clair waterfront homes" },

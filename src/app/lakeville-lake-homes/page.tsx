@@ -497,6 +497,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/union-lake-homes", label: "Union Lake homes, Commerce Twp" },
     { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakefront homes" },
     { href: "/metro-detroit-lake-living-guide", label: "Metro Detroit lake living guide" },

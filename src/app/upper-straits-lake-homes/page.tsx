@@ -363,6 +363,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/union-lake-homes", label: "Union Lake homes, Commerce Twp" },
     { href: "/luxury-homes-in-orchard-lake", label: "Luxury homes in Orchard Lake" },
     { href: "/luxury-homes-in-west-bloomfield", label: "Luxury homes in West Bloomfield" },
     { href: "/west-bloomfield-lakefront-homes", label: "West Bloomfield lakefront homes" },

@@ -371,6 +371,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/luxury-homes-grosse-pointe-park", label: "Luxury homes in Grosse Pointe Park" },
     { href: "/luxury-homes-grosse-pointe-farms", label: "Luxury homes in Grosse Pointe Farms" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in the five Grosse Pointes" },
     { href: "/lake-st-clair-waterfront-homes", label: "Lake St. Clair waterfront homes" },

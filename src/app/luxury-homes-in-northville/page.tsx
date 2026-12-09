@@ -167,6 +167,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/novi-vs-northville", label: "Novi vs Northville" },
     { href: "/golf-course-homes-oakland-county", label: "Golf course homes in Oakland County" },
     { href: "/living-in-northville", label: "Living in Northville: the relocation guide" },
     { href: "/home-value", label: "What's my home worth? (free valuation)" },

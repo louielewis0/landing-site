@@ -137,6 +137,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/oakland-township-homes-for-sale", label: "Oakland Township homes for sale" },
     { href: "/home-value", label: "Free home valuation" },
     { href: "/what-is-my-home-worth-rochester-hills", label: "Rochester Hills home values" },
     { href: "/sell-your-home-metro-detroit", label: "How we sell homes for more" },

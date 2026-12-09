@@ -44,7 +44,7 @@ const data: GuidePageData = {
           <p>Whole-city median sale prices rank the market cleanly (approximate, 2026):</p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li><strong>Grosse Pointe Shores &mdash; ~$900K median</strong>{" "}(Movoto, Nov 2026). The priciest Grosse Pointe and the heart of the true-lakefront estate market; direct-lakefront trophy homes trade well into the millions, above the city-wide median.</li>
-            <li><strong>Grosse Pointe Park &mdash; ~$510K median</strong>{" "}(up ~14% YoY) and <strong>Grosse Pointe Farms &mdash; ~$485K median</strong>{" "}&mdash; affluent lakeshore communities in the Grosse Pointe Public Schools district.</li>
+            <li><strong>Grosse Pointe Park &mdash; ~$492K median list</strong>{" "}(up ~9.6% YoY) and <strong>Grosse Pointe Farms &mdash; ~$445K median list</strong>{" "}(Movoto, Dec 2026) &mdash; affluent lakeshore communities in the Grosse Pointe Public Schools district.</li>
             <li><strong>Harrison Township &mdash; ~$355K median</strong>{" "}&mdash; a boating township (Lake St. Clair Metropark, Clinton River mouth) with a mix of lakefront and canal homes.</li>
             <li><strong>St. Clair Shores &mdash; ~$259K median</strong>{" "}(NeighborhoodScout, 2026) &mdash; the most affordable way onto the lake, mostly via canals, anchored by the Nautical Mile.</li>
           </ul>
@@ -106,7 +106,7 @@ const data: GuidePageData = {
     {
       question: "How much do Lake St. Clair waterfront homes cost?",
       answer:
-        "By whole-city median (2026, approximate): Grosse Pointe Shores ~$900K (the true-lakefront estate market, with trophy lakefront well into the millions), Grosse Pointe Park ~$510K, Grosse Pointe Farms ~$485K, Harrison Township ~$355K, and St. Clair Shores ~$259K — the cheapest entry to lake boating, mostly via canals. These medians blend inland and waterfront stock; direct-lakefront and premium canal parcels trade above them (Movoto, NeighborhoodScout, 2026).",
+        "By whole-city median (2026, approximate): Grosse Pointe Shores ~$900K (the true-lakefront estate market, with trophy lakefront well into the millions), Grosse Pointe Park ~$492K, Grosse Pointe Farms ~$445K (median list, Movoto, Dec 2026), Harrison Township ~$355K, and St. Clair Shores ~$259K — the cheapest entry to lake boating, mostly via canals. These medians blend inland and waterfront stock; direct-lakefront and premium canal parcels trade above them (Movoto, NeighborhoodScout, 2026).",
     },
     {
       question: "Where is the most prestigious Lake St. Clair waterfront?",
@@ -125,6 +125,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/luxury-homes-grosse-pointe-park", label: "Luxury homes in Grosse Pointe Park" },
     { href: "/luxury-homes-grosse-pointe-farms", label: "Luxury homes in Grosse Pointe Farms" },
     { href: "/luxury-homes-grosse-pointe-shores", label: "Luxury homes in Grosse Pointe Shores" },
     { href: "/luxury-homes-in-grosse-pointe", label: "Luxury homes in Grosse Pointe" },

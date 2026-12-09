@@ -322,6 +322,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/novi-vs-northville", label: "Novi vs Northville" },
     { href: "/luxury-homes-in-northville", label: "Luxury homes in Northville" },
     { href: "/living-in-northville", label: "Living in Northville" },
     { href: "/luxury-homes-in-novi", label: "Luxury homes in Novi" },

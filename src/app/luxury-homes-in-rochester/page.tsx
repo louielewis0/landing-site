@@ -162,6 +162,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/oakland-township-homes-for-sale", label: "Oakland Township homes for sale" },
     { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },
     { href: "/home-value", label: "What's my home worth? (free valuation)" },
     { href: "/what-is-my-home-worth-rochester-hills", label: "What's my Rochester Hills home worth?" },

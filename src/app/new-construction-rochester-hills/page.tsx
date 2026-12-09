@@ -136,6 +136,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/oakland-township-homes-for-sale", label: "Oakland Township homes for sale" },
     { href: "/best-neighborhoods-in-rochester-hills", label: "Best neighborhoods in Rochester Hills" },
     { href: "/rochester-hills-condos", label: "Rochester Hills condos" },
     { href: "/luxury-homes-in-rochester", label: "Rochester & Oakland Township luxury" },

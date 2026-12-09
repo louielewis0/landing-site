@@ -153,6 +153,7 @@ const data: GuidePageData = {
     durationISO: "PT58S",
   },
   related: [
+    { href: "/union-lake-homes", label: "Union Lake homes, Commerce Twp" },
     { href: "/lakeville-lake-homes", label: "Lakeville Lake homes, Addison Twp" },
     { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
     { href: "/lake-orion-lakefront-homes", label: "Lake Orion lakefront homes" },

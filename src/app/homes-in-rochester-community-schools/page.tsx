@@ -125,6 +125,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Rochester Community Schools questions",
   related: [
+    { href: "/oakland-township-homes-for-sale", label: "Oakland Township homes for sale" },
     { href: "/rochester-hills-real-estate-agent", label: "Rochester Hills real estate guide" },
     { href: "/best-real-estate-agent-rochester-hills", label: "Meet Rochester Hills' top broker" },
     { href: "/best-real-estate-brokerages-rochester-hills", label: "Compare Rochester Hills brokerages" },

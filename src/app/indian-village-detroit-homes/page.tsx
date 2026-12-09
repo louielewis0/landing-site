@@ -511,6 +511,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/luxury-homes-grosse-pointe-park", label: "Luxury homes in Grosse Pointe Park" },
     { href: "/palmer-woods-homes-for-sale", label: "Palmer Woods homes for sale" },
     { href: "/richest-neighborhoods-in-detroit", label: "Richest neighborhoods in Detroit" },
     { href: "/most-expensive-neighborhoods-metro-detroit", label: "Most expensive neighborhoods in Metro Detroit" },

@@ -118,6 +118,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "West Bloomfield lakefront questions",
   related: [
+    { href: "/union-lake-homes", label: "Union Lake homes, Commerce Twp" },
     { href: "/upper-straits-lake-homes", label: "Upper Straits Lake homes" },
     { href: "/oakland-county-lakefront-homes", label: "Oakland County lakes: lakefront buyer's guide" },
     { href: "/luxury-homes-cass-lake", label: "Cass Lake waterfront homes" },
