@@ -205,8 +205,7 @@ const data: GuidePageData = {
             ))}
           </div>
           <p style={{ fontSize: 13, color: "var(--s-muted)", marginTop: 12 }}>
-            Real, verbatim 5-star Google reviews for {company.name}.{" "}
-            <a href="/reviews">Read more &rarr;</a>
+            Real, verbatim 5-star Google reviews for {company.name}.
           </p>
         </>
       ),

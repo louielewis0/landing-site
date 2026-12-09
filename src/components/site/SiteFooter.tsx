@@ -55,7 +55,6 @@ export default function SiteFooter() {
     { label: "Search Homes", href: "/homes" },
     { label: "Listings", href: "/#listings" },
     { label: "Team", href: "/#about" },
-    { label: "Reviews", href: "/reviews" },
     { label: "Contact", href: "/contact" },
     { label: "Market Update", href: "/metro-detroit-housing-market-update" },
     { label: "Best Suburbs Guide", href: "/best-metro-detroit-suburbs" },

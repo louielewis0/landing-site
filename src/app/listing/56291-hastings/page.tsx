@@ -152,10 +152,6 @@ export default function HastingsListing() {
                 Thinking about your own move?{" "}
                 <Link href="/home-value" style={{ color: "var(--s-gold)", fontWeight: 600 }}>
                   See what your home is worth
-                </Link>{" "}
-                or{" "}
-                <Link href="/reviews" style={{ color: "var(--s-gold)", fontWeight: 600 }}>
-                  read our client reviews
                 </Link>
                 .
               </p>

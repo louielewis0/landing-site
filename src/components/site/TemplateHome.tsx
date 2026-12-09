@@ -79,9 +79,6 @@ export function TemplateReviews() {
         </div>
       </div>
 
-      <div style={{ textAlign: "center", marginTop: 24 }}>
-        <Link href="/reviews" className="t-pill">Read more &amp; leave a review</Link>
-      </div>
     </div>
   );
 }

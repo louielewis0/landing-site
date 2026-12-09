@@ -68,8 +68,8 @@ const data: LuxuryBrandData = {
             &mdash; first of 1,634 eligible brokerages statewide, on a methodology that businesses
             cannot pay to influence. We also hold a perfect <strong>5.0 rating across 115+ Google
             reviews</strong>, with clients consistently describing the process as smooth, professional,
-            and handled start to finish. Read them on our{" "}
-            <a href="/reviews" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>reviews page</a>.
+            and handled start to finish. Read them on{" "}
+            <a href="https://www.google.com/maps/search/Real+Estate+Market+Center+Troy+MI" target="_blank" rel="noopener noreferrer" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Google</a>.
           </p>
         </>
       ),
@@ -120,7 +120,6 @@ const data: LuxuryBrandData = {
   related: [
     { href: "/meet-sundus-lewis", label: "Meet broker Sundus Lewis" },
     { href: "/best-real-estate-brokerage-in-michigan", label: "Why we're #1 in Michigan" },
-    { href: "/reviews", label: "Read our reviews" },
     { href: "/home-value", label: "Get your home value" },
   ],
   ctaHeading: "Work with Metro Detroit's #1-ranked brokerage",

@@ -30,6 +30,12 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        // /reviews (star-gated review capture) is hidden for now; code kept in src/app/_reviews-hidden.
+        source: "/reviews",
+        destination: "/about",
+        permanent: false,
+      },
+      {
         source: "/dashboard",
         destination: "/crm",
         permanent: true,

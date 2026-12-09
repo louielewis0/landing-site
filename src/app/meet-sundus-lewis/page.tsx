@@ -140,7 +140,6 @@ const data: LuxuryBrandData = {
   related: [
     { href: "/about", label: "About Real Estate Market Center" },
     { href: "/best-real-estate-brokerage-in-michigan", label: "Why we're #1 in Michigan" },
-    { href: "/reviews", label: "Read client reviews" },
     { href: "/home-value", label: "Get your home value" },
   ],
   ctaHeading: "Work with Sundus",

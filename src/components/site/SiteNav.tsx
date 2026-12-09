@@ -31,7 +31,6 @@ export default function SiteNav() {
   const aboutLinks = [
     { label: "About Real Estate Market Center", href: "/about" },
     { label: "Meet Our Team", href: "/meet-sundus-lewis" },
-    { label: "Reviews & Testimonials", href: "/reviews" },
   ];
 
   return (

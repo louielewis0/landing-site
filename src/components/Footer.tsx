@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { company } from "@/lib/config";
 import { cityPages } from "@/lib/city-pages";
-import { Phone, Mail, MapPin, ExternalLink } from "lucide-react";
+import { Phone, Mail, MapPin } from "lucide-react";
 
 export default function Footer() {
   const year = new Date().getFullYear();
@@ -106,12 +106,6 @@ export default function Footer() {
             <li><a href="/#lead-magnet" className="hover:text-bone transition-colors">Free Home Valuation</a></li>
             <li><a href="/#about" className="hover:text-bone transition-colors">About Us</a></li>
             <li><a href="/#contact" className="hover:text-bone transition-colors">Contact</a></li>
-            <li>
-              <a href="/reviews" className="hover:text-bone transition-colors flex items-center gap-1.5">
-                Leave a Review
-                <ExternalLink className="w-3 h-3 text-bone/30" />
-              </a>
-            </li>
           </FooterCol>
 
           <FooterCol title="Connect">

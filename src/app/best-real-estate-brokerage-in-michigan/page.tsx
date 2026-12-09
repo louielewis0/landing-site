@@ -195,9 +195,7 @@ const data: GuidePageData = {
           </blockquote>
           <p>
             We also reply &mdash; to 69 of our 115+ reviews, good and otherwise. You can read every one,
-            unfiltered, on our{" "}
-            <a href="/reviews" style={{ color: "var(--s-gold)", fontWeight: 600 }}>reviews page</a>{" "}
-            or straight on{" "}
+            unfiltered, straight on{" "}
             <a href="https://www.google.com/maps/search/Real+Estate+Market+Center+Troy+MI" target="_blank" rel="noopener noreferrer" style={{ color: "var(--s-gold)", fontWeight: 600 }}>
               Google
             </a>
@@ -326,7 +324,6 @@ const data: GuidePageData = {
   related: [
     { href: "/best-real-estate-brokerages-michigan", label: "Michigan brokerages compared" },
     { href: "/best-real-estate-agent-michigan", label: "Best real estate agent in Michigan" },
-    { href: "/reviews", label: "Read our reviews" },
     { href: "/home-value", label: "Get your home value" },
     { href: "/sell-your-home-metro-detroit", label: "Sell your home" },
   ],
