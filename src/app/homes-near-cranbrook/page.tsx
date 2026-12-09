@@ -178,7 +178,7 @@ const data: GuidePageData = {
           </ul>
           <p>
             Real Estate Market Center has helped buyers and sellers across Oakland County since 2003, with more than $100
-            million closed and a 5.0-star rating across 110+ Google reviews.{" "}
+            million closed and a 5.0-star rating across 115+ Google reviews.{" "}
             <a href="/homes?location=Bloomfield%20Hills" style={link}>Browse Bloomfield Hills homes for sale</a>{" "}or{" "}
             <a href="/what-is-my-home-worth-bloomfield-hills" style={link}>see what your Bloomfield Hills home is worth</a>.
           </p>

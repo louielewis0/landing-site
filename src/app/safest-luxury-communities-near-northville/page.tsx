@@ -280,7 +280,7 @@ const data: GuidePageData = {
           </p>
           <p>
             Real Estate Market Center has helped Metro Detroit families buy and sell since 2003, with more than $100
-            million closed and a 5.0-star rating across 110+ Google reviews.{" "}
+            million closed and a 5.0-star rating across 115+ Google reviews.{" "}
             <a href="/homes?location=Northville" style={link}>Browse Northville homes for sale</a>, or if you own in the
             area, <a href="/what-is-my-home-worth-northville" style={link}>see what your Northville home is worth</a>.
           </p>

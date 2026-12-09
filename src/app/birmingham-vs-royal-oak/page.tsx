@@ -464,7 +464,7 @@ const data: GuidePageData = {
           <p>
             Real Estate Market Center is an independent, family-run brokerage serving Oakland County since 2003, led by
             broker and owner <strong>Sundus Lewis</strong>, who has more than 20 years in Metro Detroit real estate. Our
-            team has closed more than $100 million in sales and holds a 5.0-star rating across 110+ Google reviews.
+            team has closed more than $100 million in sales and holds a 5.0-star rating across 115+ Google reviews.
             We have an office at 280 N. Old Woodward Ave. in downtown Birmingham, a few miles up Woodward from Royal
             Oak.
           </p>

@@ -116,7 +116,7 @@ const data: GuidePageData = {
             you thousands. <strong>Real Estate Market Center</strong>{" "}connects Michigan buyers with trusted local lenders
             who price FHA, conventional, VA, and MSHDA options side by side, then we find you the home. <strong>Sundus
             Lewis</strong>{" "}and her team have closed <strong>$100M+</strong>{" "}across Metro Detroit and hold a{" "}
-            <strong>5.0 rating across 110+ Google reviews</strong>{" "}&mdash; and there&rsquo;s no cost to you to get started.
+            <strong>5.0 rating across 115+ Google reviews</strong>{" "}&mdash; and there&rsquo;s no cost to you to get started.
           </p>
         </>
       ),

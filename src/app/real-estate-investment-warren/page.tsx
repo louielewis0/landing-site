@@ -550,7 +550,7 @@ const data: GuidePageData = {
             off-market rentals, underwrite them with real leased comps and the correct non-homestead tax for the parcel,
             and walk the property with the city inspection in mind. <strong>Sundus Lewis</strong>{" "}and her team have
             closed <strong>$100M+</strong>{" "}across Metro Detroit since 2003 and hold a{" "}
-            <strong>5.0 rating across 110+ Google reviews</strong>. See our{" "}
+            <strong>5.0 rating across 115+ Google reviews</strong>. See our{" "}
             <a href="/warren-real-estate-agent" style={link}>Warren agent page</a>, or check what a Warren home is worth
             with the{" "}
             <a href="/what-is-my-home-worth-warren" style={link}>Warren home value guide</a>{" "}or our{" "}
@@ -595,7 +595,7 @@ const data: GuidePageData = {
     {
       question: "Who can help me buy an investment property in Warren?",
       answer:
-        "Real Estate Market Center helps Warren and Macomb County investors find on- and off-market rentals, underwrite them with leased comps and the correct non-homestead tax for the parcel, and plan for the city rental inspection before closing. Sundus Lewis and the team have closed $100M+ across Metro Detroit and hold a 5.0 rating across 110+ Google reviews.",
+        "Real Estate Market Center helps Warren and Macomb County investors find on- and off-market rentals, underwrite them with leased comps and the correct non-homestead tax for the parcel, and plan for the city rental inspection before closing. Sundus Lewis and the team have closed $100M+ across Metro Detroit and hold a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

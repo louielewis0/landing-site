@@ -30,7 +30,7 @@ const data: BestAgentData = {
     {
       question: "Who is the best real estate agent in Novi, MI?",
       answer:
-        "There's no single 'best' for everyone, but Novi's fast, relocation-driven market rewards an agent who prices to current demand, moves quickly, and knows the school-district splits. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 105+ Google reviews.",
+        "There's no single 'best' for everyone, but Novi's fast, relocation-driven market rewards an agent who prices to current demand, moves quickly, and knows the school-district splits. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 115+ Google reviews.",
     },
     {
       question: "What school district is Novi, MI in?",
@@ -50,14 +50,14 @@ const data: BestAgentData = {
     {
       question: "How do I choose a good Novi agent?",
       answer:
-        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA. A strong Novi agent should also know the school-district boundaries cold. Sundus offers 500+ closings, a public 5.0 rating across 105+ reviews, and street-level knowledge of the city.",
+        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA. A strong Novi agent should also know the school-district boundaries cold. Sundus offers 500+ closings, a public 5.0 rating across 115+ reviews, and street-level knowledge of the city.",
     },
   ],
   cityPage: { href: "/luxury-homes-in-novi", label: "See our Novi luxury homes guide" },
   brokeragePage: { href: "/best-real-estate-brokerages-oakland-county", label: "Best brokerages in Oakland County" },
   metaTitle: "Best Real Estate Agent in Novi, MI | Sundus Lewis, Broker | Real Estate Market Center",
   metaDescription:
-    "Looking for the best real estate agent in Novi, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 105+ Google reviews.",
+    "Looking for the best real estate agent in Novi, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 115+ Google reviews.",
 };
 
 export const metadata: Metadata = bestAgentMetadata(data);

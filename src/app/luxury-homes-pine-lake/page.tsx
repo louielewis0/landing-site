@@ -85,7 +85,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}specialize in West Bloomfield and
             the Oakland County lake market, have closed <strong>$100M+</strong>{" "}across the metro, and hold a{" "}
-            <strong>5.0 rating across 110+ Google reviews</strong>. We reach off-market Pine Lake opportunities for buyers
+            <strong>5.0 rating across 115+ Google reviews</strong>. We reach off-market Pine Lake opportunities for buyers
             and market frontage here with the discretion a private lake demands.
           </p>
         </>
@@ -117,7 +117,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best agent for Pine Lake?",
       answer:
-        "For a private-lake purchase or sale, you want discretion, local relationships, and off-market access. Sundus Lewis and Real Estate Market Center specialize in West Bloomfield and the Oakland County lake market, have closed $100M+ across the metro, and hold a 5.0 rating across 110+ Google reviews.",
+        "For a private-lake purchase or sale, you want discretion, local relationships, and off-market access. Sundus Lewis and Real Estate Market Center specialize in West Bloomfield and the Oakland County lake market, have closed $100M+ across the metro, and hold a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

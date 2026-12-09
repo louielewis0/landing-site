@@ -532,7 +532,7 @@ const data: GuidePageData = {
           </p>
           <p>
             Sundus Lewis, broker and owner of Real Estate Market Center, has worked the Oakland County luxury market since
-            2003. The firm has closed <strong>$100M+</strong>{" "}in sales and holds a <strong>5.0 rating across 110+ Google
+            2003. The firm has closed <strong>$100M+</strong>{" "}in sales and holds a <strong>5.0 rating across 115+ Google
             reviews</strong>. We are a Realcomp MLS member with offices in Birmingham, Bloomfield Hills, Troy and Rochester
             Hills. If you own in one of these neighborhoods, start with a{" "}
             <a href="/home-value" style={link}>free home valuation</a>; if you are buying, browse{" "}

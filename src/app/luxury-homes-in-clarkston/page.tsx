@@ -83,7 +83,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
             north Oakland luxury, has closed <strong>$100M+</strong>{" "}in the county, and holds a <strong>5.0 rating across
-            110+ Google reviews</strong>. We reach off-market Deer Lake and Oakhurst opportunities for buyers and market
+            115+ Google reviews</strong>. We reach off-market Deer Lake and Oakhurst opportunities for buyers and market
             Clarkston estates discreetly for sellers.
           </p>
         </>
@@ -110,7 +110,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best luxury real estate agent in Clarkston?",
       answer:
-        "For a Deer Lake, Oakhurst, or estate purchase or sale, you want genuine high-end experience, discretion, and off-market access. Sundus Lewis, broker and owner of Real Estate Market Center, specializes in north Oakland County luxury, has closed $100M+ in the county, and holds a 5.0 rating across 110+ Google reviews.",
+        "For a Deer Lake, Oakhurst, or estate purchase or sale, you want genuine high-end experience, discretion, and off-market access. Sundus Lewis, broker and owner of Real Estate Market Center, specializes in north Oakland County luxury, has closed $100M+ in the county, and holds a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

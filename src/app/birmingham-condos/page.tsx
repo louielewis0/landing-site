@@ -264,7 +264,7 @@ const data: GuidePageData = {
           </ul>
           <p>
             Real Estate Market Center has sold homes across Oakland County since 2003, with more than $100 million
-            closed and a 5.0-star rating across 110+ Google reviews. Broker-owner Sundus Lewis works the
+            closed and a 5.0-star rating across 115+ Google reviews. Broker-owner Sundus Lewis works the
             Birmingham&ndash;Bloomfield market every day. Already own a Birmingham condo?{" "}
             <a href="/what-is-my-home-worth-birmingham" style={link}>See what it&rsquo;s worth</a>, or compare with{" "}
             <a href="/rochester-hills-condos" style={link}>Rochester Hills condos</a>{" "}and the wider{" "}

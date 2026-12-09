@@ -453,7 +453,7 @@ const data: GuidePageData = {
           </p>
           <p>
             Real Estate Market Center is an independent, family-run brokerage that has helped Metro Detroit buyers and
-            sellers since 2003, with more than $100 million closed and a 5.0-star rating across 110+ Google reviews.
+            sellers since 2003, with more than $100 million closed and a 5.0-star rating across 115+ Google reviews.
             Broker-owner <strong>Sundus Lewis</strong>{" "}has 20+ years of experience pricing distinctive and high-end
             homes. We share public data so you can decide for yourself; we don&rsquo;t steer buyers toward or away from any
             neighborhood.{" "}

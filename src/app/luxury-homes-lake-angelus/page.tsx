@@ -62,7 +62,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
             Oakland County&rsquo;s most exclusive lakefront and estate markets, has closed <strong>$100M+</strong>{" "}in the
-            county, and holds a <strong>5.0 rating across 110+ Google reviews</strong>. For a market like Lake Angelus,
+            county, and holds a <strong>5.0 rating across 115+ Google reviews</strong>. For a market like Lake Angelus,
             discretion and off-market reach are everything.
           </p>
         </>
@@ -89,7 +89,7 @@ const data: GuidePageData = {
     {
       question: "How do I buy a home in Lake Angelus?",
       answer:
-        "Work with an agent who has genuine off-market reach, because estates here rarely appear on public portals. Sundus Lewis of Real Estate Market Center specializes in Oakland County's most exclusive lakefront and estate markets, has closed $100M+ in the county, and holds a 5.0 rating across 110+ Google reviews.",
+        "Work with an agent who has genuine off-market reach, because estates here rarely appear on public portals. Sundus Lewis of Real Estate Market Center specializes in Oakland County's most exclusive lakefront and estate markets, has closed $100M+ in the county, and holds a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

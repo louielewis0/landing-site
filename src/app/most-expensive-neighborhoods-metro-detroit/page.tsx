@@ -118,7 +118,7 @@ const data: GuidePageData = {
             That&rsquo;s why network access is the real differentiator at this level. <strong>Sundus Lewis, broker and owner
             of Real Estate Market Center</strong>, is an independent luxury broker working across Metro Detroit&rsquo;s most
             prestigious communities — reaching off-market estates for buyers and marketing landmark homes discreetly for
-            sellers, with $100M+ closed and a 5.0 rating across 105+ Google reviews.
+            sellers, with $100M+ closed and a 5.0 rating across 115+ Google reviews.
           </p>
         </>
       ),
@@ -148,7 +148,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best luxury real estate agent in Metro Detroit?",
       answer:
-        "For a luxury purchase or sale you want high-end experience, discretion, and off-market access. Sundus Lewis, broker and owner of Real Estate Market Center, is an independent luxury broker serving Metro Detroit's most prestigious communities, has closed $100M+ in sales, and holds a 5.0 rating across 105+ Google reviews.",
+        "For a luxury purchase or sale you want high-end experience, discretion, and off-market access. Sundus Lewis, broker and owner of Real Estate Market Center, is an independent luxury broker serving Metro Detroit's most prestigious communities, has closed $100M+ in sales, and holds a 5.0 rating across 115+ Google reviews.",
     },
   ],
   faqHeading: "Metro Detroit luxury market questions",

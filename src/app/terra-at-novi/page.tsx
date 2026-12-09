@@ -85,7 +85,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}specialize in Novi and
             west-Oakland luxury, have closed <strong>$100M+</strong>{" "}across the metro, and hold a <strong>5.0 rating across
-            110+ Google reviews</strong>. We&rsquo;ll represent you at Terra (or find you a comparable Novi luxury or gated
+            115+ Google reviews</strong>. We&rsquo;ll represent you at Terra (or find you a comparable Novi luxury or gated
             home), and make sure you buy right.
           </p>
         </>
@@ -112,7 +112,7 @@ const data: GuidePageData = {
     {
       question: "Should I use my own agent to buy at Terra?",
       answer:
-        "Yes — it costs you nothing and protects your interests. The builder's on-site representative works for the builder, not the buyer. Sundus Lewis of Real Estate Market Center specializes in Novi and west-Oakland luxury (5.0 across 110+ Google reviews, $100M+ closed) and can represent you at Terra on your price, options, and contract, or find a comparable Novi luxury home.",
+        "Yes — it costs you nothing and protects your interests. The builder's on-site representative works for the builder, not the buyer. Sundus Lewis of Real Estate Market Center specializes in Novi and west-Oakland luxury (5.0 across 115+ Google reviews, $100M+ closed) and can represent you at Terra on your price, options, and contract, or find a comparable Novi luxury home.",
     },
   ],
   related: [

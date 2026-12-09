@@ -311,7 +311,7 @@ const data: GuidePageData = {
           <p>
             Real Estate Market Center is an independent, family-run brokerage based in Troy, in Oakland County, and we
             represent luxury buyers and sellers across Metro Detroit, including the Grosse Pointes. Broker-owner Sundus
-            Lewis has been selling homes since 2003, with more than $100 million closed and a 5.0-star rating across 110+
+            Lewis has been selling homes since 2003, with more than $100 million closed and a 5.0-star rating across 115+
             Google reviews.
           </p>
           <ul style={list}>

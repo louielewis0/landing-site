@@ -31,7 +31,7 @@ const data: BestAgentData = {
     {
       question: "Who is the best real estate agent in Northville, MI?",
       answer:
-        "There's no single 'best' for everyone, but Northville's tight, high-demand market rewards an agent who prices to the exact location and verifies the county, taxes, and schools for each address. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 105+ Google reviews.",
+        "There's no single 'best' for everyone, but Northville's tight, high-demand market rewards an agent who prices to the exact location and verifies the county, taxes, and schools for each address. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 115+ Google reviews.",
     },
     {
       question: "Is Northville in Oakland or Wayne County?",
@@ -51,14 +51,14 @@ const data: BestAgentData = {
     {
       question: "How do I choose a good Northville agent?",
       answer:
-        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA. A strong Northville agent should also be able to confirm the county, taxes, and school zone for any address. Sundus offers 500+ closings, a public 5.0 rating across 105+ reviews, and real local knowledge.",
+        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA. A strong Northville agent should also be able to confirm the county, taxes, and school zone for any address. Sundus offers 500+ closings, a public 5.0 rating across 115+ reviews, and real local knowledge.",
     },
   ],
   cityPage: { href: "/luxury-homes-in-northville", label: "See our Northville luxury homes guide" },
   brokeragePage: { href: "/best-real-estate-brokerages-oakland-county", label: "Best brokerages in Oakland County" },
   metaTitle: "Best Real Estate Agent in Northville, MI | Sundus Lewis, Broker | Real Estate Market Center",
   metaDescription:
-    "Looking for the best real estate agent in Northville, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 105+ Google reviews.",
+    "Looking for the best real estate agent in Northville, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 115+ Google reviews.",
 };
 
 export const metadata: Metadata = bestAgentMetadata(data);

@@ -438,7 +438,7 @@ const data: GuidePageData = {
           <p>
             Real Estate Market Center is an independent, family-run brokerage in Troy that has helped Oakland, Macomb,
             and Wayne County owners buy and sell since 2003, with more than $100 million closed and a 5.0-star rating
-            across 110+ Google reviews. Broker-owner Sundus Lewis has sold investor and owner-occupant homes for over
+            across 115+ Google reviews. Broker-owner Sundus Lewis has sold investor and owner-occupant homes for over
             20 years, so we can tell you honestly which buyer pays more for your house.
           </p>
           <ul style={list}>

@@ -31,7 +31,7 @@ const data: BestAgentData = {
     {
       question: "Who is the best real estate agent in Shelby Township, MI?",
       answer:
-        "There's no single 'best' for everyone, but Shelby Township is a strong family market where newer subdivisions price differently from older pockets and school boundaries vary — so neighborhood-level knowledge matters. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 105+ Google reviews.",
+        "There's no single 'best' for everyone, but Shelby Township is a strong family market where newer subdivisions price differently from older pockets and school boundaries vary — so neighborhood-level knowledge matters. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 115+ Google reviews.",
     },
     {
       question: "What school district is Shelby Township in?",
@@ -51,14 +51,14 @@ const data: BestAgentData = {
     {
       question: "How do I choose a good Shelby Township agent?",
       answer:
-        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA — and an agent who knows the subdivisions and school boundaries. Sundus offers 500+ closings and a public 5.0 rating across 105+ reviews.",
+        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA — and an agent who knows the subdivisions and school boundaries. Sundus offers 500+ closings and a public 5.0 rating across 115+ reviews.",
     },
   ],
   cityPage: { href: "/homes?location=Shelby%20Township", label: "Browse Shelby Township homes for sale" },
   brokeragePage: { href: "/best-real-estate-brokerages-sterling-heights", label: "Compare nearby Macomb brokerages" },
   metaTitle: "Best Real Estate Agent in Shelby Township, MI | Sundus Lewis, Broker | Real Estate Market Center",
   metaDescription:
-    "Looking for the best real estate agent in Shelby Township, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 105+ Google reviews.",
+    "Looking for the best real estate agent in Shelby Township, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 115+ Google reviews.",
 };
 
 export const metadata: Metadata = bestAgentMetadata(data);

@@ -96,7 +96,7 @@ const data: GuidePageData = {
             That makes network access decisive. <strong>Sundus Lewis of Real Estate Market Center</strong>{" "}is an
             independent luxury broker representing buyers and sellers across Metro Detroit, including the Grosse Pointes —
             reaching off-market estates for buyers and marketing landmark homes discreetly for sellers, with $100M+ closed
-            and a 5.0 rating across 110+ Google reviews.
+            and a 5.0 rating across 115+ Google reviews.
           </p>
         </>
       ),
@@ -126,7 +126,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best luxury real estate agent in Grosse Pointe?",
       answer:
-        "You want genuine high-end experience, discretion, and access to off-market inventory. Sundus Lewis, broker and owner of Real Estate Market Center, is an independent luxury broker serving buyers and sellers across Metro Detroit including the Grosse Pointes, with $100M+ closed and a 5.0 rating across 110+ Google reviews.",
+        "You want genuine high-end experience, discretion, and access to off-market inventory. Sundus Lewis, broker and owner of Real Estate Market Center, is an independent luxury broker serving buyers and sellers across Metro Detroit including the Grosse Pointes, with $100M+ closed and a 5.0 rating across 115+ Google reviews.",
     },
   ],
   faqHeading: "Grosse Pointe luxury home questions",

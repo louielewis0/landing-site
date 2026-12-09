@@ -88,7 +88,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}help buyers and sellers across
             both sides of Lake St. Clair, from the Grosse Pointe lakeshore to the St. Clair Shores and Harrison Township
-            canals. We&rsquo;ve closed <strong>$100M+</strong>{" "}across the metro and hold a <strong>5.0 rating across 110+
+            canals. We&rsquo;ve closed <strong>$100M+</strong>{" "}across the metro and hold a <strong>5.0 rating across 115+
             Google reviews</strong>{" "}&mdash; and we&rsquo;ll tell you honestly what a given dock, canal, or seawall is
             really worth.
           </p>
@@ -121,7 +121,7 @@ const data: GuidePageData = {
     {
       question: "Can Real Estate Market Center help on both the Grosse Pointe and Macomb sides?",
       answer:
-        "Yes. We work the full Lake St. Clair waterfront — the Grosse Pointe lakeshore estates and the St. Clair Shores and Harrison Township canals. Sundus Lewis and Real Estate Market Center have closed $100M+ across the metro and hold a 5.0 rating across 110+ Google reviews, and we'll tell you honestly what a given dock, canal, or seawall is really worth.",
+        "Yes. We work the full Lake St. Clair waterfront — the Grosse Pointe lakeshore estates and the St. Clair Shores and Harrison Township canals. Sundus Lewis and Real Estate Market Center have closed $100M+ across the metro and hold a 5.0 rating across 115+ Google reviews, and we'll tell you honestly what a given dock, canal, or seawall is really worth.",
     },
   ],
   related: [

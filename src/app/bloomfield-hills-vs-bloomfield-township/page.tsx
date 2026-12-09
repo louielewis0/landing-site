@@ -173,7 +173,7 @@ const data: GuidePageData = {
           </ul>
           <p>
             Real Estate Market Center has sold homes across Oakland County since 2003, with more than $100 million closed
-            and a 5.0-star rating across 110+ Google reviews. Compare with our{" "}
+            and a 5.0-star rating across 115+ Google reviews. Compare with our{" "}
             <a href="/west-bloomfield-vs-bloomfield-hills" style={link}>West Bloomfield vs. Bloomfield Hills</a>{" "}and{" "}
             <a href="/birmingham-vs-bloomfield-hills" style={link}>Birmingham vs. Bloomfield Hills</a>{" "}guides.
           </p>

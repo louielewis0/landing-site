@@ -502,7 +502,7 @@ const data: GuidePageData = {
             Real Estate Market Center is an independent, family-run brokerage serving Oakland County and Metro Detroit
             since 2003, led by broker and owner <strong>Sundus Lewis</strong>, who has more than 20 years in Metro
             Detroit real estate. Our team has closed more than $100 million in sales and holds a 5.0-star rating
-            across 110+ Google reviews.
+            across 115+ Google reviews.
           </p>
           <p>
             For any home you consider in Novi, the City of Northville, or Northville Township, we&rsquo;ll pull the

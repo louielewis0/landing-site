@@ -494,7 +494,7 @@ const data: GuidePageData = {
             Real Estate Market Center is an independent, family-run brokerage in Oakland County with an office at 6700
             Rochester Road in Rochester Hills, the city just south of the township. Broker-owner{" "}
             <strong>Sundus Lewis</strong>{" "}has more than 20 years in the business, and the brokerage has been selling homes
-            since 2003, with more than $100 million closed and a 5.0-star rating across 110+ Google reviews.
+            since 2003, with more than $100 million closed and a 5.0-star rating across 115+ Google reviews.
           </p>
           <ul style={list}>
             <li>

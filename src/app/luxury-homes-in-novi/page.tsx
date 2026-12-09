@@ -200,7 +200,7 @@ const data: GuidePageData = {
           </p>
           <p>
             Real Estate Market Center has helped Metro Detroit families buy and sell since 2003, with more than $100
-            million closed and a 5.0-star rating across 110+ Google reviews.{" "}
+            million closed and a 5.0-star rating across 115+ Google reviews.{" "}
             <a href="/homes?location=Novi" style={link}>Browse Novi homes for sale</a>, or if you already own,{" "}
             <a href="/what-is-my-home-worth-novi" style={link}>see what your Novi home is worth</a>.
           </p>

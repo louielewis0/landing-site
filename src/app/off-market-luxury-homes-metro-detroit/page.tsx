@@ -207,7 +207,7 @@ const data: GuidePageData = {
           </p>
           <p>
             Real Estate Market Center is an independent, family-run Oakland County brokerage and Realcomp MLS member
-            since 2003, with more than $100 million closed and a 5.0-star rating across 110+ Google reviews.
+            since 2003, with more than $100 million closed and a 5.0-star rating across 115+ Google reviews.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>
             Sources: National Association of REALTORS (2019, 2025, 2026); Realcomp II Ltd. listing policies (May 2026);

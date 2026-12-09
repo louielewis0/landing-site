@@ -99,7 +99,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
             luxury across the Birmingham&ndash;Bloomfield&ndash;Rochester&ndash;Novi corridor, has closed{" "}
-            <strong>$100M+</strong>{" "}in Oakland County, and holds a <strong>5.0 rating across 110+ Google reviews</strong>.
+            <strong>$100M+</strong>{" "}in Oakland County, and holds a <strong>5.0 rating across 115+ Google reviews</strong>.
             We reach off-market opportunities inside these gated communities for buyers, and market gated estates
             discreetly for sellers &mdash; so you see homes a public search will never surface.
           </p>
@@ -127,7 +127,7 @@ const data: GuidePageData = {
     {
       question: "How do I buy a home in a Michigan gated community?",
       answer:
-        "Work with an agent who has access to these communities, because inventory is small and many estate sales happen off-market. Sundus Lewis of Real Estate Market Center specializes in luxury across the Bloomfield–Birmingham–Novi corridor, has closed $100M+ in Oakland County, and holds a 5.0 rating across 110+ Google reviews — reaching off-market gated listings for buyers and marketing them discreetly for sellers.",
+        "Work with an agent who has access to these communities, because inventory is small and many estate sales happen off-market. Sundus Lewis of Real Estate Market Center specializes in luxury across the Bloomfield–Birmingham–Novi corridor, has closed $100M+ in Oakland County, and holds a 5.0 rating across 115+ Google reviews — reaching off-market gated listings for buyers and marketing them discreetly for sellers.",
     },
   ],
   related: [

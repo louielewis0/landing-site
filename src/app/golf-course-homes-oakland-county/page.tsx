@@ -171,7 +171,7 @@ const data: GuidePageData = {
           </ul>
           <p>
             Real Estate Market Center has helped Oakland County buyers and sellers since 2003, with more than $100 million
-            closed and a 5.0-star rating across 110+ Google reviews. Browse the{" "}
+            closed and a 5.0-star rating across 115+ Google reviews. Browse the{" "}
             <a href="/most-exclusive-neighborhoods-oakland-county" style={link}>most exclusive neighborhoods in Oakland County</a>{" "}
             or{" "}
             <a href="/homes?location=Bloomfield%20Hills" style={link}>Bloomfield-area homes for sale</a>.

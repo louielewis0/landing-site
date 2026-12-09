@@ -321,7 +321,7 @@ const data: GuidePageData = {
         <>
           <p>
             Real Estate Market Center is an independent, family-run Oakland County brokerage that has helped lakefront
-            buyers and sellers since 2003, with more than $100 million closed and a 5.0-star rating across 110+ Google
+            buyers and sellers since 2003, with more than $100 million closed and a 5.0-star rating across 115+ Google
             reviews. Broker-owner Sundus Lewis prices waterfront the way buyers actually shop it: by frontage type,
             water depth, and view.
           </p>

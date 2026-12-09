@@ -310,7 +310,7 @@ const data: GuidePageData = {
           <p>
             Real Estate Market Center is an independent, family-run brokerage in Troy led by broker-owner Sundus Lewis,
             selling Oakland County homes since 2003, with more than $100 million closed and a 5.0-star rating across
-            110+ Google reviews. Compare nearby communities in our{" "}
+            115+ Google reviews. Compare nearby communities in our{" "}
             <a href="/luxury-homes-in-bloomfield-hills" style={link}>Bloomfield Hills luxury homes guide</a>{" "}and{" "}
             <a href="/bloomfield-village" style={link}>Bloomfield Village guide</a>.
           </p>

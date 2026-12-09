@@ -223,7 +223,7 @@ const data: GuidePageData = {
           <p>
             We share public data so you can decide for yourself; we don&rsquo;t steer buyers toward or away from any
             neighborhood. Real Estate Market Center has helped Metro Detroit buyers and sellers since 2003, with more
-            than $100 million closed and a 5.0-star rating across 110+ Google reviews.{" "}
+            than $100 million closed and a 5.0-star rating across 115+ Google reviews.{" "}
             <a href="/homes?location=Detroit" style={link}>Browse Detroit homes for sale</a>{" "}or{" "}
             <a href="/home-value" style={link}>get a free valuation</a>.
           </p>

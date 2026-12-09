@@ -88,7 +88,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}help buyers and sellers across
             Cass Lake and the Orchard Lake / West Bloomfield chain. We&rsquo;ve closed <strong>$100M+</strong>{" "}across the
-            metro, hold a <strong>5.0 rating across 110+ Google reviews</strong>, and will tell you honestly what a given
+            metro, hold a <strong>5.0 rating across 115+ Google reviews</strong>, and will tell you honestly what a given
             dock, frontage, and shore are really worth.
           </p>
         </>
@@ -120,7 +120,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best agent for Cass Lake waterfront?",
       answer:
-        "For a Cass Lake purchase or sale, you want someone who reads frontage, dockage, seawalls, and shore-by-shore value correctly. Sundus Lewis and Real Estate Market Center work the Cass Lake and Orchard Lake / West Bloomfield chain, have closed $100M+ across the metro, and hold a 5.0 rating across 110+ Google reviews.",
+        "For a Cass Lake purchase or sale, you want someone who reads frontage, dockage, seawalls, and shore-by-shore value correctly. Sundus Lewis and Real Estate Market Center work the Cass Lake and Orchard Lake / West Bloomfield chain, have closed $100M+ across the metro, and hold a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

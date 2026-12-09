@@ -86,7 +86,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>, broker and owner of <strong>Real Estate Market Center</strong>, specializes in
             north Oakland County luxury, has closed <strong>$100M+</strong>{" "}in the county, and holds a <strong>5.0 rating
-            across 110+ Google reviews</strong>. We reach off-market Oakhurst opportunities for buyers and market estates
+            across 115+ Google reviews</strong>. We reach off-market Oakhurst opportunities for buyers and market estates
             here discreetly for sellers.
           </p>
         </>
@@ -118,7 +118,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best agent for buying or selling in Oakhurst?",
       answer:
-        "For a gated-community purchase or sale, you want high-end experience, discretion, and off-market access inside the gate. Sundus Lewis, broker and owner of Real Estate Market Center, specializes in north Oakland County luxury, has closed $100M+ in the county, and holds a 5.0 rating across 110+ Google reviews.",
+        "For a gated-community purchase or sale, you want high-end experience, discretion, and off-market access inside the gate. Sundus Lewis, broker and owner of Real Estate Market Center, specializes in north Oakland County luxury, has closed $100M+ in the county, and holds a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

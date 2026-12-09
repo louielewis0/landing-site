@@ -30,7 +30,7 @@ const data: BestAgentData = {
     {
       question: "Who is the best real estate agent in Royal Oak, MI?",
       answer:
-        "There's no single 'best' for everyone, but Royal Oak's fast, competitive market rewards an agent who prices precisely, preps a home to stand out, and can win multiple-offer situations. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 105+ Google reviews.",
+        "There's no single 'best' for everyone, but Royal Oak's fast, competitive market rewards an agent who prices precisely, preps a home to stand out, and can win multiple-offer situations. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 115+ Google reviews.",
     },
     {
       question: "Do homes sell fast in Royal Oak?",
@@ -50,14 +50,14 @@ const data: BestAgentData = {
     {
       question: "How do I choose a good Royal Oak agent?",
       answer:
-        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA — and in a fast market, an agent's track record on pricing and multiple offers. Sundus offers 500+ closings and a public 5.0 rating across 105+ reviews.",
+        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA — and in a fast market, an agent's track record on pricing and multiple offers. Sundus offers 500+ closings and a public 5.0 rating across 115+ reviews.",
     },
   ],
   cityPage: { href: "/homes?location=Royal%20Oak", label: "Browse Royal Oak homes for sale" },
   brokeragePage: { href: "/best-real-estate-brokerages-oakland-county", label: "Best brokerages in Oakland County" },
   metaTitle: "Best Real Estate Agent in Royal Oak, MI | Sundus Lewis, Broker | Real Estate Market Center",
   metaDescription:
-    "Looking for the best real estate agent in Royal Oak, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 105+ Google reviews.",
+    "Looking for the best real estate agent in Royal Oak, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 115+ Google reviews.",
 };
 
 export const metadata: Metadata = bestAgentMetadata(data);

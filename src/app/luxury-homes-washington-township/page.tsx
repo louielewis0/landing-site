@@ -76,7 +76,7 @@ const data: GuidePageData = {
             Because almost no one markets this area as luxury, the high-end inventory is thin and often quiet &mdash; which
             means knowing the builders, the lots, and the off-market opportunities matters even more than usual.{" "}
             <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}have closed <strong>$100M+</strong>{" "}
-            across Metro Detroit and hold a <strong>5.0 rating across 110+ Google reviews</strong>. We help buyers find the
+            across Metro Detroit and hold a <strong>5.0 rating across 115+ Google reviews</strong>. We help buyers find the
             right estate, acreage, or new build in northern Macomb &mdash; and help sellers position a high-end home that a
             typical Macomb listing badly under-markets.
           </p>
@@ -104,7 +104,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best agent for luxury homes in northern Macomb?",
       answer:
-        "You want an agent who actually knows this under-marketed high end — the builders, the acreage, and the off-market deals. Sundus Lewis of Real Estate Market Center has closed $100M+ across Metro Detroit and holds a 5.0 rating across 110+ Google reviews, helping buyers find estate and new-construction homes and helping sellers position a high-end home that typical Macomb listings under-market.",
+        "You want an agent who actually knows this under-marketed high end — the builders, the acreage, and the off-market deals. Sundus Lewis of Real Estate Market Center has closed $100M+ across Metro Detroit and holds a 5.0 rating across 115+ Google reviews, helping buyers find estate and new-construction homes and helping sellers position a high-end home that typical Macomb listings under-market.",
     },
   ],
   related: [

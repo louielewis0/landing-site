@@ -92,7 +92,7 @@ const data: GuidePageData = {
             Metro Detroit investors buy right: we underwrite deals with the real uncapped taxes, find on- and off-market
             opportunities, and &mdash; critically &mdash; tell you honestly when a deal <em>doesn&rsquo;t</em>{" "}work.{" "}
             <strong>Sundus Lewis</strong>{" "}and her team have closed <strong>$100M+</strong>{" "}across the metro and hold a{" "}
-            <strong>5.0 rating across 110+ Google reviews</strong>.
+            <strong>5.0 rating across 115+ Google reviews</strong>.
           </p>
         </>
       ),
@@ -126,7 +126,7 @@ const data: GuidePageData = {
     {
       question: "Can Real Estate Market Center help me invest, not just buy a home?",
       answer:
-        "Yes. We help Metro Detroit investors underwrite deals with the real uncapped taxes, find on- and off-market rental and multi-unit opportunities, and evaluate appreciation vs. cash-flow markets. Sundus Lewis and Real Estate Market Center have closed $100M+ across the metro and hold a 5.0 rating across 110+ Google reviews.",
+        "Yes. We help Metro Detroit investors underwrite deals with the real uncapped taxes, find on- and off-market rental and multi-unit opportunities, and evaluate appreciation vs. cash-flow markets. Sundus Lewis and Real Estate Market Center have closed $100M+ across the metro and hold a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

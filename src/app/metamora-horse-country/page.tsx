@@ -80,7 +80,7 @@ const data: GuidePageData = {
             Metamora is a specialized, under-covered market &mdash; the best horse farms and estates often trade quietly
             among people who know the area and the hunt. <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market
             Center</strong>{" "}have closed <strong>$100M+</strong>{" "}across Metro Detroit and hold a <strong>5.0 rating across
-            110+ Google reviews</strong>. We help buyers evaluate acreage, stabling, and estate value correctly, and help
+            115+ Google reviews</strong>. We help buyers evaluate acreage, stabling, and estate value correctly, and help
             sellers reach the narrow pool of buyers who actually want Metamora horse country.
           </p>
         </>
@@ -107,7 +107,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best agent for equestrian properties near Metro Detroit?",
       answer:
-        "Buying a working horse property is different from buying a suburban home — acreage, zoning, water, barns, pasture, and trail access all drive value. Sundus Lewis of Real Estate Market Center has closed $100M+ across Metro Detroit and holds a 5.0 rating across 110+ Google reviews, helping buyers and sellers of acreage and equestrian estates in the Metamora horse country.",
+        "Buying a working horse property is different from buying a suburban home — acreage, zoning, water, barns, pasture, and trail access all drive value. Sundus Lewis of Real Estate Market Center has closed $100M+ across Metro Detroit and holds a 5.0 rating across 115+ Google reviews, helping buyers and sellers of acreage and equestrian estates in the Metamora horse country.",
     },
   ],
   related: [

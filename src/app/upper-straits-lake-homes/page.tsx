@@ -317,7 +317,7 @@ const data: GuidePageData = {
           <p>
             Real Estate Market Center is an independent, family-run brokerage in Troy, led by broker-owner{" "}
             <strong>Sundus Lewis</strong>. We&rsquo;ve helped Oakland County families buy and sell since 2003, with more
-            than $100 million closed and a 5.0-star rating across 110+ Google reviews. Start with a{" "}
+            than $100 million closed and a 5.0-star rating across 115+ Google reviews. Start with a{" "}
             <a href="/home-value" style={link}>free home valuation</a>{" "}or call (248) 568-6081.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

@@ -316,7 +316,7 @@ const data: GuidePageData = {
           </p>
           <p>
             Real Estate Market Center is an independent, family-run brokerage that has helped Metro Detroit buyers and
-            sellers since 2003, with more than $100 million closed and a 5.0-star rating across 110+ Google reviews.
+            sellers since 2003, with more than $100 million closed and a 5.0-star rating across 115+ Google reviews.
             Broker-owner Sundus Lewis has 20+ years of experience pricing unusual and high-end homes.{" "}
             <a href="/home-value" style={link}>Get a free valuation</a>, or compare other historic estate areas such as{" "}
             <a href="/luxury-homes-in-grosse-pointe" style={link}>Grosse Pointe</a>{" "}and the{" "}

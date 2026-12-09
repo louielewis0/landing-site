@@ -167,7 +167,7 @@ const data: GuidePageData = {
           </ul>
           <p>
             Real Estate Market Center is a family-run Oakland County brokerage that has helped local families buy and
-            sell since 2003, with more than $100 million closed and a 5.0-star rating across 110+ Google reviews. We can
+            sell since 2003, with more than $100 million closed and a 5.0-star rating across 115+ Google reviews. We can
             handle both sides of the move.
           </p>
           <p style={{ fontSize: 12, color: "var(--s-muted)" }}>

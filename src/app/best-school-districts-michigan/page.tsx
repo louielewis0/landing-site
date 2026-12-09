@@ -86,7 +86,7 @@ const data: GuidePageData = {
             Buying for schools is really buying the <em>right home in the verified boundary</em>{" "}&mdash; and in a
             top-district market, the best homes move fast. <strong>Sundus Lewis</strong>{" "}and{" "}
             <strong>Real Estate Market Center</strong>{" "}have closed <strong>$100M+</strong>{" "}across Oakland County&rsquo;s
-            top-district communities and hold a <strong>5.0 rating across 110+ Google reviews</strong>. We confirm the
+            top-district communities and hold a <strong>5.0 rating across 115+ Google reviews</strong>. We confirm the
             exact school boundary on every home, so you never overpay for a district you&rsquo;re not actually in.
           </p>
         </>
@@ -113,7 +113,7 @@ const data: GuidePageData = {
     {
       question: "How do I buy a home in a top Michigan school district?",
       answer:
-        "Work with an agent who knows the districts and verifies boundaries on every home. Sundus Lewis of Real Estate Market Center has closed $100M+ across Oakland County's top-district communities and holds a 5.0 rating across 110+ Google reviews. We confirm the exact school zone on every property so you buy into the district you're actually paying for.",
+        "Work with an agent who knows the districts and verifies boundaries on every home. Sundus Lewis of Real Estate Market Center has closed $100M+ across Oakland County's top-district communities and holds a 5.0 rating across 115+ Google reviews. We confirm the exact school zone on every property so you buy into the district you're actually paying for.",
     },
   ],
   related: [

@@ -568,7 +568,7 @@ const data: GuidePageData = {
             taxes. <strong>Real Estate Market Center</strong>{" "}helps Sterling Heights and Macomb investors find on- and
             off-market rentals, run honest numbers (uncapped, non-homestead taxes included), and avoid the deals that only{" "}
             <em>look</em>{" "}good. <strong>Sundus Lewis</strong>{" "}and her team have closed <strong>$100M+</strong>{" "}
-            across Metro Detroit since 2003 and hold a <strong>5.0 rating across 110+ Google reviews</strong>. See our{" "}
+            across Metro Detroit since 2003 and hold a <strong>5.0 rating across 115+ Google reviews</strong>. See our{" "}
             <a href="/sterling-heights-real-estate-agent" style={link}>Sterling Heights agent page</a>{" "}or what your
             current place is worth with the{" "}
             <a href="/what-is-my-home-worth-sterling-heights" style={link}>Sterling Heights home value guide</a>.
@@ -612,7 +612,7 @@ const data: GuidePageData = {
     {
       question: "Who can help me invest in Sterling Heights?",
       answer:
-        "Real Estate Market Center helps Sterling Heights and Macomb County investors find on- and off-market rentals, underwrite them with the real uncapped, non-homestead taxes and leased rent comps, and steer clear of deals that only look good on paper. Sundus Lewis and the team have closed $100M+ across Metro Detroit and hold a 5.0 rating across 110+ Google reviews.",
+        "Real Estate Market Center helps Sterling Heights and Macomb County investors find on- and off-market rentals, underwrite them with the real uncapped, non-homestead taxes and leased rent comps, and steer clear of deals that only look good on paper. Sundus Lewis and the team have closed $100M+ across Metro Detroit and hold a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

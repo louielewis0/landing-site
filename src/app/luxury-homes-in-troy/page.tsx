@@ -84,7 +84,7 @@ const data: GuidePageData = {
           <p>
             <strong>Sundus Lewis</strong>{" "}and <strong>Real Estate Market Center</strong>{" "}specialize in Troy and the
             surrounding Oakland County luxury markets, have closed <strong>$100M+</strong>{" "}across the metro, and hold a{" "}
-            <strong>5.0 rating across 110+ Google reviews</strong>. We help executives and move-up buyers find the right
+            <strong>5.0 rating across 115+ Google reviews</strong>. We help executives and move-up buyers find the right
             home in the right school pocket &mdash; and market Troy estates to the buyers who pay for them.
           </p>
         </>
@@ -116,7 +116,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best luxury agent in Troy?",
       answer:
-        "For a Troy luxury purchase or sale, you want someone who knows the school boundaries, the executive-relocation buyer, and how to price and present against Birmingham, Bloomfield, and Rochester Hills. Sundus Lewis and Real Estate Market Center specialize in Troy and Oakland County luxury, have closed $100M+ across the metro, and hold a 5.0 rating across 110+ Google reviews.",
+        "For a Troy luxury purchase or sale, you want someone who knows the school boundaries, the executive-relocation buyer, and how to price and present against Birmingham, Bloomfield, and Rochester Hills. Sundus Lewis and Real Estate Market Center specialize in Troy and Oakland County luxury, have closed $100M+ across the metro, and hold a 5.0 rating across 115+ Google reviews.",
     },
   ],
   related: [

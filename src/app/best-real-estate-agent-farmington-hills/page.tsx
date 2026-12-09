@@ -41,7 +41,7 @@ const data: BestAgentData = {
     {
       question: "Who is the best real estate agent in Farmington Hills, MI?",
       answer:
-        "There's no single 'best' for everyone, but Farmington Hills is a large, varied market where pricing and school boundaries change from neighborhood to neighborhood — so you want an agent with real street-level knowledge. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 105+ Google reviews.",
+        "There's no single 'best' for everyone, but Farmington Hills is a large, varied market where pricing and school boundaries change from neighborhood to neighborhood — so you want an agent with real street-level knowledge. Sundus Lewis is a strong choice — broker and owner of Real Estate Market Center, with 20+ years in the business, 500+ homes closed, $100M+ sold, and a perfect 5.0 rating across 115+ Google reviews.",
     },
     {
       question: "Is Farmington Hills a good place to buy a home?",
@@ -61,14 +61,14 @@ const data: BestAgentData = {
     {
       question: "How do I choose a good Farmington Hills agent?",
       answer:
-        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA. In a city this large, local, neighborhood-level knowledge matters most. Sundus offers 500+ closings and a public 5.0 rating across 105+ reviews.",
+        "Weigh recent local closings, current Google reviews you can read yourself, and a license verifiable through Michigan LARA. In a city this large, local, neighborhood-level knowledge matters most. Sundus offers 500+ closings and a public 5.0 rating across 115+ reviews.",
     },
   ],
   cityPage: { href: "/homes?location=Farmington%20Hills", label: "Browse Farmington Hills homes for sale" },
   brokeragePage: { href: "/best-real-estate-brokerages-oakland-county", label: "Best brokerages in Oakland County" },
   metaTitle: "Best Real Estate Agent in Farmington Hills, MI | Sundus Lewis, Broker | Real Estate Market Center",
   metaDescription:
-    "Looking for the best real estate agent in Farmington Hills, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 105+ Google reviews.",
+    "Looking for the best real estate agent in Farmington Hills, MI? Meet Sundus Lewis — broker & owner of Real Estate Market Center, 20+ years, 500+ homes closed, $100M+ sold, 5.0 across 115+ Google reviews.",
 };
 
 export const metadata: Metadata = bestAgentMetadata(data);

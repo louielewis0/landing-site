@@ -134,7 +134,7 @@ const data: GuidePageData = {
     {
       question: "Who is the best luxury real estate agent in West Bloomfield?",
       answer:
-        "For a lakefront or luxury purchase or sale, you want genuine high-end experience, discretion, and access to off-market inventory. Sundus Lewis, broker and owner of Real Estate Market Center, specializes in luxury across the Birmingham–Bloomfield–West Bloomfield corridor, has closed $100M+ in Oakland County, and holds a 5.0 rating across 105+ Google reviews.",
+        "For a lakefront or luxury purchase or sale, you want genuine high-end experience, discretion, and access to off-market inventory. Sundus Lewis, broker and owner of Real Estate Market Center, specializes in luxury across the Birmingham–Bloomfield–West Bloomfield corridor, has closed $100M+ in Oakland County, and holds a 5.0 rating across 115+ Google reviews.",
     },
   ],
   faqHeading: "West Bloomfield luxury home questions",
