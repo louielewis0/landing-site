@@ -57,7 +57,7 @@ const data: GuidePageData = {
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
             <li><strong>Deer Lake</strong>{" "}&mdash; the crown-jewel address: a 137-acre all-sports lake ringed by estate frontage. Lakefront commands a steep premium over comparable inland homes.</li>
-            <li><strong>Oakhurst</strong>{" "}&mdash; a private, <strong>gated golf community</strong>{" "}built around an 18-hole Arthur Hills course (opened 1998), recognized among Michigan&rsquo;s top private courses. Guard-gated living and estate homes.</li>
+            <li><strong><a href="/oakhurst-clarkston" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Oakhurst</a></strong>{" "}&mdash; a private, <strong>gated golf community</strong>{" "}built around an 18-hole Arthur Hills course (opened 1998), recognized among Michigan&rsquo;s top private courses. Guard-gated living and estate homes.</li>
             <li><strong>Pine Knob</strong>{" "}&mdash; the ski hill, 27-hole golf, and the legendary outdoor music theatre, all minutes away &mdash; a rare year-round recreation cluster.</li>
             <li><strong>Schools &amp; village</strong>{" "}&mdash; Clarkston Community Schools is A-rated (roughly top-50 in Michigan on Niche, 2026), and the historic, walkable <strong>Village of Clarkston</strong>{" "}&mdash; 100+ historic structures along Main Street and Depot Road &mdash; is the area&rsquo;s brand anchor.</li>
           </ul>

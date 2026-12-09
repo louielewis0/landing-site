@@ -16,8 +16,9 @@ import StarGate from "./StarGate";
  * Google href anywhere on this page.
  */
 export const metadata: Metadata = {
-  title: "Leave a Review | Real Estate Market Center",
+  title: "Leave a Review",
   description: `Share your experience with ${company.name}. Your feedback helps Metro Detroit families find a team they can trust.`,
+  alternates: { canonical: "https://marketcenterrealty.com/reviews" },
 };
 
 export default function ReviewPage() {

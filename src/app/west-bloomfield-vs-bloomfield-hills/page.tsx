@@ -11,12 +11,12 @@ const SLUG = "west-bloomfield-vs-bloomfield-hills";
 const URL = `${BASE}/${SLUG}`;
 
 export const metadata: Metadata = {
-  title: "West Bloomfield vs Bloomfield Hills (2026): They're Not the Same Place",
+  title: "West Bloomfield vs Bloomfield Hills (2026): A $224K Price Gap",
   description:
-    "West Bloomfield and Bloomfield Hills are constantly confused but couldn't be more different — a lake-living township vs a tiny estate city. Compared with sourced 2026 home values, schools, and who each fits. By a Metro Detroit brokerage.",
+    "West Bloomfield vs Bloomfield Hills: a 65,888-resident lake township vs a 4,460-resident estate city. Typical value $466,635 vs $690,654 (Zillow, June 2026).",
   alternates: { canonical: URL },
   openGraph: {
-    title: "West Bloomfield vs Bloomfield Hills (2026): They're Not the Same Place",
+    title: "West Bloomfield vs Bloomfield Hills (2026): A $224K Price Gap",
     description: "Lake township vs estate city — the two 'Bloomfields' compared with sourced data.",
     type: "article",
     locale: "en_US",

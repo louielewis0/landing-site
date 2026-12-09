@@ -179,9 +179,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/home-value", label: "Get your home's value" },
-  metaTitle: "Michigan Seller Disclosure Requirements (2026): What to Disclose",
+  metaTitle: "Michigan Seller Disclosure Form: What to Disclose (2026)",
   metaDescription:
-    "Michigan seller disclosure requirements explained: the Seller Disclosure Act requires a completed Seller's Disclosure Statement for 1–4 unit homes before signing. What you must disclose, who's exempt, as-is rules, and penalties for concealing defects.",
+    "Michigan's seller disclosure form explained: required for 1–4 unit homes before the deal is signed. What you must disclose, who's exempt, and as-is rules.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

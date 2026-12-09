@@ -1,3 +1,5 @@
+import { getVideoByYoutubeId } from "@/lib/videos";
+
 const BASE = "https://marketcenterrealty.com";
 
 export type VideoEmbedData = {
@@ -66,6 +68,8 @@ export default function VideoEmbed({ youtubeId, src, poster, title, description,
       logo: { "@type": "ImageObject", url: `${BASE}/mcr-logo-color-3d.png` },
     },
   };
+  // Link to the dedicated /videos/<slug> watch page when this video has one.
+  const watchPage = youtubeId ? getVideoByYoutubeId(youtubeId) : undefined;
   return (
     <section className="bg-cream" style={{ padding: "6px 0 44px" }}>
       <div className="container" style={{ maxWidth: 860 }}>
@@ -84,6 +88,17 @@ export default function VideoEmbed({ youtubeId, src, poster, title, description,
           <video controls preload="none" poster={poster} aria-label={title} style={frame}>
             <source src={src} type="video/mp4" />
           </video>
+        )}
+        {watchPage && (
+          <p style={{ margin: "12px 0 0", fontSize: 13.5, textAlign: "right" }}>
+            <a
+              href={`/videos/${watchPage.slug}`}
+              aria-label={`Watch on its own page: ${watchPage.title}`}
+              style={{ color: "var(--s-gold-ink)", fontWeight: 600, textDecoration: "none" }}
+            >
+              Watch on its own page <span aria-hidden="true">→</span>
+            </a>
+          </p>
         )}
       </div>
     </section>

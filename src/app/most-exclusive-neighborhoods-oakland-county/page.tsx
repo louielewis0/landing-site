@@ -62,6 +62,14 @@ const data: GuidePageData = {
   sub: "From the private shores of Lake Angelus to the estate streets of Bloomfield Hills and the guard-gated enclaves of Turtle Lake and Heron Bay: 11 neighborhoods ranked with U.S. Census values, current listing data, and a source on every number.",
   publishedISO: "2026-10-05",
   publishedLabel: "October 5, 2026",
+  video: {
+    youtubeId: "IQCzFBVK55w",
+    title: "Most Exclusive Neighborhoods in Oakland County, MI (2026)",
+    description:
+      "The most exclusive neighborhoods in Oakland County, Michigan, ranked. Lake Angelus has the county's highest median home value at about $1.05M, ahead of the City of Bloomfield Hills at about $948K (U.S. Census ACS 2020-2024).",
+    uploadDate: "2026-12-08",
+    durationISO: "PT33S",
+  },
   bullets: [
     "Census-ranked: Lake Angelus #1 at $1,052,100",
     "Live Realcomp asking prices, Dec 8 2026",

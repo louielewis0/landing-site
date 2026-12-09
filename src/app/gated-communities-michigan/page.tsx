@@ -44,12 +44,12 @@ const data: GuidePageData = {
       body: (
         <>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 10 }}>
-            <li><strong>Turtle Lake &mdash; Bloomfield Hills.</strong>{" "}The state&rsquo;s most exclusive guard-gated enclave; custom estates on a private lake, roughly <strong>$2M to $8M+</strong>.</li>
+            <li><strong><a href="/turtle-lake-bloomfield-hills" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Turtle Lake</a>{" "}&mdash; Bloomfield Hills.</strong>{" "}The state&rsquo;s most exclusive guard-gated enclave; custom estates on a private lake, roughly <strong>$2M to $8M+</strong>.</li>
             <li><strong>Heron Bay &mdash; Bloomfield Hills.</strong>{" "}Gated luxury homes, about <strong>$1.4M&ndash;$3.5M</strong>.</li>
             <li><strong>Bellagio &mdash; Northville/Novi.</strong>{" "}Gated estate community, roughly <strong>$1.25M&ndash;$3.5M+</strong>.</li>
             <li><strong>Rudgate &mdash; Bloomfield Hills.</strong>{" "}Established gated community, about <strong>$1.2M&ndash;$3M</strong>.</li>
             <li><strong>Walnut Brook Estates &mdash; Rochester Hills.</strong>{" "}A small, high-end gated enclave.</li>
-            <li><strong>Private-lake &amp; golf, controlled entry:</strong> <strong>Wabeek</strong>{" "}(Bloomfield), <strong>Island Lake of Novi</strong>, <strong>Prestwick Village</strong>, and <strong>Tuscany Reserve</strong>{" "}(Novi) offer gated or controlled-access luxury living around golf and water.</li>
+            <li><strong>Private-lake &amp; golf, controlled entry:</strong> <strong>Wabeek</strong>{" "}(Bloomfield), <strong>Island Lake of Novi</strong>, <strong>Prestwick Village</strong>, and <strong>Tuscany Reserve</strong>{" "}(Novi), plus Clarkston&rsquo;s{" "}<a href="/oakhurst-clarkston" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Oakhurst golf community</a>,{" "}offer gated or controlled-access luxury living around golf and water.</li>
           </ul>
           <p style={{ fontSize: 13, color: "var(--s-muted)" }}>Price ranges are directional and move with the market; prime homes inside these communities are tightly held.</p>
         </>

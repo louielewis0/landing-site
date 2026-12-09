@@ -192,9 +192,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/contact", label: "Talk to a local expert" },
-  metaTitle: "Michigan Property Taxes Explained (2026): SEV, Uncapping & PRE",
+  metaTitle: "Michigan Real Estate Taxes (2026): Rates, Uncapping & PRE",
   metaDescription:
-    "Michigan property taxes explained: how SEV and Taxable Value work, why your bill uncaps the year after you buy, the Principal Residence Exemption (18 mills), summer/winter bills, and Metro Detroit rates (~1.2–1.3%). From Real Estate Market Center.",
+    "Michigan real estate taxes explained: your bill uncaps the year after you buy, the homestead exemption saves ~18 mills, and Metro Detroit runs ~1.2–1.3%.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

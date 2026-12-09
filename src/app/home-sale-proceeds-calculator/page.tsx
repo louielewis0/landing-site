@@ -6,9 +6,9 @@ const SLUG = "home-sale-proceeds-calculator";
 
 export const metadata: Metadata = calcMetadata({
   slug: SLUG,
-  title: "Home Sale Proceeds Calculator (Michigan) — What Will You Walk Away With?",
+  title: "Home Sale Proceeds Calculator: What You'll Net in Michigan",
   description:
-    "Free Michigan home-sale net-proceeds calculator. Enter your sale price, mortgage payoff, and commission to see exactly what you'll net after transfer tax, title, and closing costs. Built by a local Metro Detroit brokerage.",
+    "Free Michigan home sale proceeds calculator. Enter price, payoff, and commission to see your net after the 0.86% transfer tax, title, and closing costs.",
 });
 
 export default function Page() {

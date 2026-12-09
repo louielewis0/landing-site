@@ -9,6 +9,9 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/admin", "/pipeline", "/scripts", "/r/"],
       },
     ],
-    sitemap: "https://marketcenterrealty.com/sitemap.xml",
+    sitemap: [
+      "https://marketcenterrealty.com/sitemap.xml",
+      "https://marketcenterrealty.com/video-sitemap.xml",
+    ],
   };
 }

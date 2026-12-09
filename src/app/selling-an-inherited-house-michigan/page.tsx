@@ -164,9 +164,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/home-value", label: "Get a free home valuation" },
-  metaTitle: "Selling an Inherited House in Michigan: Probate, Taxes & Timeline (2026)",
+  metaTitle: "Selling an Inherited House in Michigan (2026): Probate & Taxes",
   metaDescription:
-    "Selling an inherited house in Michigan: when you need probate (vs. a trust or Lady Bird deed), who can sell, the stepped-up basis that usually means little or no capital gains tax, no Michigan inheritance tax, and whether to sell as-is. From a Metro Detroit brokerage.",
+    "Selling an inherited house in Michigan? The stepped-up basis often means little or no capital gains tax, and no state inheritance tax. Probate explained.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

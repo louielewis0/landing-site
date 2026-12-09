@@ -131,9 +131,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/contact", label: "Talk to a local expert" },
-  metaTitle: "Best School Districts in Michigan (2026): Statewide Rankings",
+  metaTitle: "Best School Districts in Michigan (2026): Where the Top 6 Are",
   metaDescription:
-    "The best school districts in Michigan: Northville, Troy, Birmingham, Bloomfield Hills, Rochester, and Novi lead the state (all in Oakland County), with Ann Arbor, Saline, Okemos, East Grand Rapids, and Grosse Pointe close behind — plus why you must verify a home's exact school boundary before buying.",
+    "The best school districts in Michigan for 2026: Northville, Troy, Birmingham, Bloomfield Hills, Rochester, and Novi, all in Oakland County. Verify boundaries.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

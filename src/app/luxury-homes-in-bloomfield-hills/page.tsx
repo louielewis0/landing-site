@@ -57,7 +57,7 @@ const data: GuidePageData = {
         <>
           <p><strong>Gated communities:</strong></p>
           <ul style={{ margin: 0, paddingLeft: 18, display: "grid", gap: 8, marginBottom: 6 }}>
-            <li><strong>Turtle Lake</strong>{" "}— private, gated, with a private lake and custom estates on acre-plus lots; listings run roughly $1.5M to $14.9M. Among the most exclusive addresses in Southeast Michigan.</li>
+            <li><strong><a href="/turtle-lake-bloomfield-hills" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>Turtle Lake</a></strong>{" "}— private, gated, with a private lake and custom estates on acre-plus lots; listings run roughly $1.5M to $14.9M. Among the most exclusive addresses in Southeast Michigan.</li>
             <li><strong>Heron Bay</strong>{" "}— guard-gated (24-hour security) with lakefront on all-sports Upper Long Lake; homes commonly 8,000+ sq ft.</li>
             <li><strong>Wabeek</strong>{" "}— a gated golf community around the private Wabeek Club, with several sub-neighborhoods and some lakefront.</li>
           </ul>

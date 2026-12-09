@@ -184,9 +184,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/contact", label: "Talk to a local expert" },
-  metaTitle: "Safest Suburbs in Metro Detroit (2026): Ranked by Crime Data",
+  metaTitle: "Safest Suburbs of Detroit (2026): Ranked by FBI Crime Data",
   metaDescription:
-    "The safest suburbs in Metro Detroit, ranked from FBI-sourced data: Oakland Township, Grosse Ile, Lyon Township, Milford, South Lyon, Berkley (SafeWise 2026), plus how Novi, Rochester Hills, and Troy rate (NeighborhoodScout) — with the data year on every figure.",
+    "The safest suburbs of Detroit, from FBI data: Oakland Township ranks #2 safest in Michigan (SafeWise 2026). Plus Grosse Ile, Lyon, Milford, Novi, and Troy.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

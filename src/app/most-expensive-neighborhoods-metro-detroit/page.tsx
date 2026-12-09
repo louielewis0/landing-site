@@ -174,9 +174,9 @@ const data: GuidePageData = {
   ctaHeading: "Buying or selling at the top of the Metro Detroit market?",
   ctaBody: "Tell us which communities you're weighing and we'll show you the market, including the off-market estates a public search never surfaces. Selling a luxury home? We'll market it discreetly to the right buyers.",
   ctaPrimary: { href: "/contact", label: "Talk to a luxury specialist" },
-  metaTitle: "Richest & Most Expensive Communities in Metro Detroit (2026), Ranked",
+  metaTitle: "Richest Suburbs of Detroit (2026): The 9 Wealthiest, Ranked",
   metaDescription:
-    "The richest, most expensive communities in Metro Detroit, ranked — Bloomfield Hills, Franklin, Birmingham, Orchard Lake, Grosse Pointe and more — with sourced home values, estate ceilings, and why the trophy homes sell off-market.",
+    "Richest, wealthiest Detroit suburbs for 2026, ranked: Bloomfield Hills (~$690K typical value, estates in the millions), Franklin, Birmingham, Orchard Lake.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

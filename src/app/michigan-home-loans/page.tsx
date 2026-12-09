@@ -168,9 +168,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/contact", label: "Talk to us about getting pre-approved" },
-  metaTitle: "Michigan Home Loans (2026): Loan Types, Down Payment & First-Time Help",
+  metaTitle: "Michigan Home Loans (2026): FHA 3.5% Down, VA 0%, $10K Help",
   metaDescription:
-    "Every Michigan home loan option explained: FHA (3.5% down), conventional (3%), VA & USDA (0% down), plus up to $10,000 in MSHDA down-payment assistance. How much you really need to buy, what credit score, and how to get pre-approved — from Real Estate Market Center.",
+    "Michigan home loans for first-time buyers: FHA at 3.5% down (580 credit), conventional 3%, VA and USDA 0%, plus up to $10,000 in MSHDA down-payment help.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

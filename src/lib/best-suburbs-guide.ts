@@ -52,9 +52,9 @@ export type RankedCity = {
 
 export const guideMeta = {
   title: "The 7 Best Metro Detroit Suburbs to Buy a Home in 2026, Ranked",
-  metaTitle: "7 Best Metro Detroit Suburbs to Buy a Home in 2026 | Ranked with Data",
+  metaTitle: "Best Suburbs of Detroit (2026): 7 Nicest, Ranked With Data",
   metaDescription:
-    "Troy, Rochester Hills, Birmingham, Sterling Heights, West Bloomfield, Bloomfield Hills, and Warren — ranked for 2026 with sourced home values, sale prices, days on market, and school district facts. By a Troy, MI brokerage.",
+    "The best, nicest suburbs of Detroit for 2026. Troy ranks #1: Michigan's #3 school district (Niche) at a $472K typical home value. All 7 compared with sources.",
   slug: "best-metro-detroit-suburbs",
   datePublished: "2026-07-27",
   dateModified: "2026-07-27",

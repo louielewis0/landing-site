@@ -189,9 +189,9 @@ const data: GuidePageData = {
     </>
   ),
   ctaPrimary: { href: "/contact", label: "Get a clear cost estimate" },
-  metaTitle: "Michigan Closing Costs (2026): Who Pays What + Transfer Tax",
+  metaTitle: "How Much Are Closing Costs in Michigan? (2026 Buyer & Seller)",
   metaDescription:
-    "Michigan closing costs explained: buyers ~2–5%, sellers ~4% plus a negotiable commission. Transfer tax is 0.86% (seller-paid), who pays title insurance, recording fees, and full buyer/seller breakdowns. From Real Estate Market Center.",
+    "How much are closing costs in Michigan? Buyers pay about 2–5%; sellers about 4% plus commission. The 0.86% transfer tax is $3,440 on a $400K sale.",
 };
 
 export const metadata: Metadata = guideMetadata(data);

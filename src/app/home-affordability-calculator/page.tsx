@@ -6,9 +6,9 @@ const SLUG = "home-affordability-calculator";
 
 export const metadata: Metadata = calcMetadata({
   slug: SLUG,
-  title: "How Much House Can I Afford in Metro Detroit? | Affordability Calculator",
+  title: "Home Affordability Calculator: How Much House Can I Afford?",
   description:
-    "Free home affordability calculator for Metro Detroit. See how much house you can afford based on your income, debts, and down payment — with real Oakland, Macomb, and Wayne County property tax rates built in.",
+    "How much house can you afford in Metro Detroit? A $400K home takes about $115K a year (20% down, ~6.9% rate). Run your own numbers with real county taxes.",
 });
 
 export default function Page() {
