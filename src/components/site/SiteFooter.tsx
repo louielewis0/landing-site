@@ -57,6 +57,7 @@ export default function SiteFooter() {
     { label: "Team", href: "/#about" },
     { label: "Contact", href: "/contact" },
     { label: "Market Update", href: "/metro-detroit-housing-market-update" },
+    { label: "Buyer's or Seller's Market?", href: "/buyers-or-sellers-market-metro-detroit" },
     { label: "Best Suburbs Guide", href: "/best-metro-detroit-suburbs" },
     { label: "Safest Suburbs in Metro Detroit", href: "/safest-suburbs-metro-detroit" },
     { label: "Safest Luxury Near Northville", href: "/safest-luxury-communities-near-northville" },

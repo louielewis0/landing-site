@@ -188,6 +188,7 @@ const data: GuidePageData = {
     { href: "/home-affordability-calculator", label: "Affordability calculator (buyers)" },
     { href: "/rent-vs-buy-calculator", label: "Rent vs. buy calculator" },
     { href: "/metro-detroit-housing-market-update", label: "Metro Detroit market update" },
+    { href: "/buyers-or-sellers-market-metro-detroit", label: "Buyer's or seller's market? Live city meter" },
     { href: "/sell-your-home-metro-detroit", label: "Sell your home for more" },
     { href: "/who-pays-realtor-commission-michigan", label: "Who pays realtor commission now?" },
   ],

@@ -3,6 +3,7 @@ import { unstable_cache } from "next/cache";
 import { getIdxConfig } from "./config";
 import { resolveLocation, POSTAL_CITIES, prettyCity } from "./cities";
 import type { FeaturedQuery, IdxListing, IdxListingDetail, SearchResult } from "./types";
+import type { MarketMeterData, MeterRow, TierRow } from "@/lib/market-meter";
 
 /** Bump when the normalized listing shape changes, to bust stale cache entries. */
 const IDX_CACHE_VERSION = "v2";
@@ -816,6 +817,149 @@ export async function getCityMarketStats(): Promise<CityMarketStat[]> {
     () => fetchCityMarketStatsUncached(),
     ["idx-city-market-v3-percity", IDX_CACHE_VERSION],
     { revalidate: 21600, tags: ["idx", "idx-market"] }
+  );
+  return cached();
+}
+
+// ---- Buyer's or seller's market meter (powers /buyers-or-sellers-market-metro-detroit)
+
+// Display name -> [PostalCity token, Realcomp numeric code] pairs. Mailing
+// cities, not municipalities. Grouped aggregates return PostalCity only as the
+// numeric code, so the codes (looked up 2026-12-10) let one groupby call cover
+// every city. If Realcomp ever renumbers, those cities drop out and the page
+// falls back to the dated snapshot rather than showing wrong names.
+const METER_CITIES: [string, [string, number][]][] = [
+  ["Troy", [["Troy_Oakland", 1467]]],
+  ["Birmingham", [["Birmingham_Oakland", 1415]]],
+  ["Bloomfield Hills", [["BloomfieldHills_Oakland", 1417]]],
+  ["Rochester Hills", [["RochesterHills_Oakland", 1460]]],
+  ["Rochester", [["Rochester_Oakland", 1459]]],
+  ["West Bloomfield", [["WestBloomfield_Oakland", 1471]]],
+  ["Novi", [["Novi_Oakland", 1450]]],
+  ["Northville", [["Northville_Oakland", 1449], ["Northville_Wayne", 1936]]],
+  ["Royal Oak", [["RoyalOak_Oakland", 1462]]],
+  ["Farmington Hills", [["FarmingtonHills_Oakland", 1427]]],
+  ["Sterling Heights", [["SterlingHeights_Macomb", 1124]]],
+  ["Warren", [["Warren_Macomb", 1126]]],
+  ["Shelby Township", [["ShelbyTwp_Macomb", 1122], ["Shelby_Macomb", 1121]]],
+  ["Macomb", [["Macomb_Macomb", 1111]]],
+  ["Clarkston", [["Clarkston_Oakland", 1419]]],
+  ["Lake Orion", [["LakeOrion_Oakland", 1441]]],
+  ["Commerce Township", [["CommerceTwp_Oakland", 1421]]],
+  ["Ferndale", [["Ferndale_Oakland", 1429]]],
+  ["Southfield", [["Southfield_Oakland", 1464]]],
+  ["Auburn Hills", [["AuburnHills_Oakland", 1411]]],
+  ["Madison Heights", [["MadisonHeights_Oakland", 1446]]],
+  ["Detroit", [["Detroit_Wayne", 1916]]],
+  ["Grosse Pointe", [["GrossePointe_Wayne", 1922], ["GrossePointePark_Wayne", 1924], ["GrossePointeWoods_Wayne", 1926]]],
+  ["Livonia", [["Livonia_Wayne", 1933]]],
+  ["Canton", [["Canton_Wayne", 1913]]],
+  ["Clinton Township", [["ClintonTownship_Macomb", 1102], ["ClintonTwp_Macomb", 2530]]],
+  ["Plymouth", [["Plymouth_Wayne", 1937]]],
+];
+
+const METER_TIERS: [string, number, number][] = [
+  ["Under $300K", 0, 300000],
+  ["$300K\u2013$500K", 300000, 500000],
+  ["$500K\u2013$750K", 500000, 750000],
+  ["$750K\u2013$1M", 750000, 1000000],
+  ["$1M\u2013$2M", 1000000, 2000000],
+  ["$2M+", 2000000, 99000000], // Realcomp rejects larger bounds
+];
+
+async function fetchMarketMeterUncached(): Promise<MarketMeterData> {
+  const cfg = getIdxConfig();
+  const token = await getAccessToken();
+  const day = (n: number) => new Date(Date.now() - n * 86400_000).toISOString().slice(0, 10);
+  const since = day(90);
+  const RES = "PropertyType eq 'Residential'";
+  const METRO = `${RES} and (CountyOrParish eq 'Oakland' or CountyOrParish eq 'Macomb' or CountyOrParish eq 'Wayne')`;
+  const CITIES = `${RES} and (${METER_CITIES.flatMap(([, pcs]) => pcs.map(([pc]) => `PostalCity eq '${pc}'`)).join(" or ")})`;
+  const SOLD = "aggregate($count as n, ClosePrice with average as cp, ListPrice with average as lp, DaysOnMarket with average as dom)";
+
+  // Realcomp returns sporadic 401s even on valid tokens; retry before giving up.
+  const rows = async (expr: string): Promise<Record<string, number>[]> => {
+    for (let attempt = 0; ; attempt++) {
+      try {
+        return await applyAgg(cfg, token, expr);
+      } catch (e) {
+        if (attempt >= 3) throw e;
+        await new Promise((r) => setTimeout(r, 400 * (attempt + 1)));
+      }
+    }
+  };
+  const one = async (expr: string) => (await rows(expr))[0] ?? {};
+  const mos = (active: number, sold: number) => (sold > 0 ? Math.round((active / (sold / 3)) * 10) / 10 : 0);
+  const byCode = (rs: Record<string, number>[]) => new Map(rs.map((r) => [Number(r.PostalCity), r]));
+
+  const [activeRows, pendingRows, soldRows, ma, mc, tiers] = await Promise.all([
+    rows(`filter(StandardStatus eq 'Active' and ${CITIES})/groupby((PostalCity),aggregate($count as n))`).then(byCode),
+    rows(`filter(StandardStatus eq 'Pending' and ${CITIES})/groupby((PostalCity),aggregate($count as n))`).then(byCode),
+    rows(`filter(StandardStatus eq 'Closed' and ${CITIES} and CloseDate ge ${since})/groupby((PostalCity),${SOLD})`).then(byCode),
+    one(`filter(StandardStatus eq 'Active' and ${METRO})/aggregate($count as n)`),
+    one(`filter(StandardStatus eq 'Closed' and ${METRO} and CloseDate ge ${since})/${SOLD}`),
+    mapLimit(METER_TIERS, 3, async ([label, lo, hi]) => {
+      const [a, c] = await Promise.all([
+        one(`filter(StandardStatus eq 'Active' and ${METRO} and ListPrice ge ${lo} and ListPrice lt ${hi})/aggregate($count as n)`),
+        one(`filter(StandardStatus eq 'Closed' and ${METRO} and CloseDate ge ${since} and ClosePrice ge ${lo} and ClosePrice lt ${hi})/${SOLD}`),
+      ]);
+      const active = Number(a.n) || 0;
+      const sold90 = Number(c.n) || 0;
+      const stl = c.lp ? Math.round((1000 * c.cp) / c.lp) / 10 : 0;
+      return { label, lo, active, sold90, mos: mos(active, sold90), stl, dom: Math.round(Number(c.dom) || 0) } satisfies TierRow;
+    }),
+  ]);
+
+  const cities: MeterRow[] = [];
+  for (const [city, pcs] of METER_CITIES) {
+    let active = 0, pending = 0, sold90 = 0, cpSum = 0, lpSum = 0, domSum = 0;
+    for (const [, code] of pcs) {
+      active += Number(activeRows.get(code)?.n) || 0;
+      pending += Number(pendingRows.get(code)?.n) || 0;
+      const s = soldRows.get(code);
+      const n = Number(s?.n) || 0;
+      sold90 += n;
+      cpSum += (Number(s?.cp) || 0) * n;
+      lpSum += (Number(s?.lp) || 0) * n;
+      domSum += (Number(s?.dom) || 0) * n;
+    }
+    if (!active || !sold90) continue;
+    cities.push({
+      city, active, pending, sold90, mos: mos(active, sold90),
+      avgSold: Math.round(cpSum / sold90),
+      stl: lpSum ? Math.round((1000 * cpSum) / lpSum) / 10 : 0,
+      dom: Math.round(domSum / sold90),
+    });
+  }
+  cities.sort((x, y) => x.mos - y.mos);
+
+  // A partial city list (API trouble, renumbered codes) would make the page
+  // look thin; let the caller fall back to the dated snapshot instead.
+  if (cities.length < 20 || !Number(mc.n)) throw new Error("market meter: incomplete data");
+  const mActive = Number(ma.n) || 0;
+  const mSold = Number(mc.n) || 0;
+  return {
+    asOf: day(0),
+    windowStart: since,
+    live: true,
+    metro: {
+      active: mActive, sold90: mSold, mos: mos(mActive, mSold),
+      stl: mc.lp ? Math.round((1000 * mc.cp) / mc.lp) / 10 : 0,
+      dom: Math.round(Number(mc.dom) || 0), avgSold: Math.round(Number(mc.cp) || 0),
+    },
+    cities,
+    tiers,
+  };
+}
+
+/** Live buyer's-or-seller's-market meter, cached 12h. Throws on failure; the
+ *  page falls back to MARKET_METER_SNAPSHOT. Aggregates only, credited to
+ *  Realcomp: no listing, address or MLS number is exposed. */
+export async function getMarketMeter(): Promise<MarketMeterData> {
+  const cached = unstable_cache(
+    () => fetchMarketMeterUncached(),
+    ["idx-market-meter-g", IDX_CACHE_VERSION],
+    { revalidate: 43200, tags: ["idx", "idx-market"] }
   );
   return cached();
 }

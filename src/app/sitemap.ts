@@ -33,6 +33,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/troy-vs-west-bloomfield`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/oakland-county-vs-macomb-county`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/metro-detroit-housing-market-update`, lastModified: now, changeFrequency: "weekly", priority: 0.9 },
+    { url: `${base}/buyers-or-sellers-market-metro-detroit`, lastModified: now, changeFrequency: "daily", priority: 0.9 },
     { url: `${base}/sterling-heights-vs-rochester-hills`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/metro-detroit-lake-living-guide`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/relocating-to-metro-detroit`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },

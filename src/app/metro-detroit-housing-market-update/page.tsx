@@ -179,7 +179,12 @@ export default async function MarketUpdatePage() {
                   The sale-price trends below are a Q3 snapshot. These supply-side
                   numbers refresh continuously from the Realcomp MLS &mdash; active
                   inventory, fresh listings, and current asking prices across
-                  Oakland, Macomb, and Wayne counties.
+                  Oakland, Macomb, and Wayne counties. Want to know who has the
+                  leverage in your city? Our{" "}
+                  <a href="/buyers-or-sellers-market-metro-detroit" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+                    buyer&rsquo;s or seller&rsquo;s market meter
+                  </a>{" "}
+                  ranks Metro Detroit cities by months of supply.
                 </p>
               </div>
               <div className="mkt-stats reveal">
