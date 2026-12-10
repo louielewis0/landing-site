@@ -21,6 +21,34 @@ export type SiteVideo = {
 
 export const videos: SiteVideo[] = [
   {
+    "slug": "buyers-or-sellers-market-metro-detroit",
+    "youtubeId": "pf6AxCXR1No",
+    "title": "Is Metro Detroit a Buyer's or Seller's Market? It Depends on Price (Dec 2026 MLS Data)",
+    "description": "Is Metro Detroit a buyer's or seller's market? It depends on price. Homes over $2 million have 11.7 months of supply, a buyer's market, while homes from $300K to $500K have just 2.5 months (Realcomp MLS, 90 days to Dec 10, 2026).",
+    "uploadDate": "2026-12-10",
+    "durationISO": "PT32S",
+    "hostPage": "/buyers-or-sellers-market-metro-detroit",
+    "transcript": [
+      "There's a buyer's market in Metro Detroit.\nJust not where you'd think.",
+      "It starts at $2M+.\nHomes over two million dollars.",
+      "Homes over $2 million: 11.7 months of supply.\nBalanced is 4 to 6. This is a buyer's market. [Realcomp MLS, 172 for sale, 44 sold, 90 days to Dec 10, 2026]",
+      "Homes $300K to $500K: 2.5 months of supply.\nSame metro. Opposite market. [Realcomp MLS, 2,172 for sale, 2,637 sold]",
+      "Where sellers hold the cards:\nLivonia 1.6 · Grosse Pointe 1.9 · Plymouth 2.2 · Northville 2.4 months",
+      "The exception: Birmingham, 4.7 months.\nNear balanced, while its neighbors run under 4.",
+      "Selling over $2M? Price it right on day one.\nBuying up there? You have leverage.",
+      "Is your city a buyer's or seller's market?\n27 cities. Live MLS data. Free."
+    ]
+  },
+  {
+    "slug": "birmingham-vs-royal-oak",
+    "youtubeId": "hat-FyDyoMc",
+    "title": "Birmingham vs Royal Oak, MI (2026): Same Road, $418K Apart",
+    "description": "Birmingham vs Royal Oak, Michigan: neighbors on Woodward with typical home values about $418K apart ($742K vs $324K, Zillow ZHVI Oct 2026). Price per square foot, home size and school rankings (18th vs 147th of 862 districts) compared.",
+    "uploadDate": "2026-12-09",
+    "durationISO": "PT33S",
+    "hostPage": "/birmingham-vs-royal-oak"
+  },
+  {
     "slug": "most-exclusive-neighborhoods-oakland-county",
     "youtubeId": "IQCzFBVK55w",
     "title": "Most Exclusive Neighborhoods in Oakland County, MI (2026): It's Not Bloomfield Hills",

@@ -55,6 +55,14 @@ const data: GuidePageData = {
   ],
   publishedISO: "2026-12-08",
   publishedLabel: "December 8, 2026",
+  video: {
+    youtubeId: "hat-FyDyoMc",
+    title: "Birmingham vs Royal Oak, MI (2026): Same Road, $418K Apart",
+    description:
+      "Birmingham vs Royal Oak, Michigan: neighbors on Woodward with typical home values about $418K apart ($742K vs $324K, Zillow ZHVI Oct 2026). Price per square foot, home size and school rankings (18th vs 147th of 862 districts) compared.",
+    uploadDate: "2026-12-09",
+    durationISO: "PT33S",
+  },
   sections: [
     {
       heading: "The short answer",

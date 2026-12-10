@@ -90,6 +90,14 @@ export default async function Page() {
         </>
       }
       bullets={["Realcomp MLS data, refreshed twice a day", `${data.cities.length} cities plus 6 price tiers`, "Free, no email required"]}
+      video={{
+        youtubeId: "pf6AxCXR1No",
+        title: "Is Metro Detroit a Buyer's or Seller's Market? It Depends on Price (Dec 2026 MLS Data)",
+        description:
+          "Is Metro Detroit a buyer's or seller's market? It depends on price. Homes over $2 million have 11.7 months of supply, a buyer's market, while homes from $300K to $500K have just 2.5 months (Realcomp MLS, 90 days to Dec 10, 2026).",
+        uploadDate: "2026-12-10",
+        durationISO: "PT32S",
+      }}
       appDescription="A free interactive meter showing whether each Metro Detroit city is a buyer's or seller's market, using months of supply, sale-to-list ratio and days on market computed from Realcomp MLS data."
       sections={[
         {
