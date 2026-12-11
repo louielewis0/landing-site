@@ -1,18 +1,21 @@
 import type { Metadata } from "next";
-import { Geist, Cormorant_Garamond } from "next/font/google";
+import localFont from "next/font/local";
 import { company } from "@/lib/config";
 import ScrollInterceptor from "@/components/ScrollInterceptor";
 import "./globals.css";
 
-const geistSans = Geist({
+// Self-hosted (see src/lib/site-fonts.ts for why).
+const geistSans = localFont({
+  src: "../fonts/geist.woff2",
   variable: "--font-geist-sans",
-  subsets: ["latin"],
+  weight: "100 900",
 });
 
-const cormorant = Cormorant_Garamond({
+const cormorant = localFont({
+  src: "../fonts/cormorant-garamond.woff2",
   variable: "--font-display",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "300 700",
+  adjustFontFallback: "Times New Roman",
 });
 
 export const metadata: Metadata = {

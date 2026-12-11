@@ -1,36 +1,41 @@
-import { Fraunces, Inter, Manrope, Space_Grotesk } from "next/font/google";
+import localFont from "next/font/local";
 
 /**
  * Public-site font pair (parallax redesign). Loaded here — NOT in the
  * root layout — so the CRM keeps its Geist/Cormorant stack and these
  * families are only preloaded on public pages via SiteShell.
+ *
+ * Self-hosted (OFL variable fonts, latin subset, from Fontsource) instead of
+ * next/font/google: Vercel builds kept failing on a transient
+ * "next/font/google queries have exactly one entry" fetch error.
  */
-export const fraunces = Fraunces({
+export const fraunces = localFont({
+  src: "../fonts/fraunces.woff2",
   variable: "--font-fraunces",
-  subsets: ["latin"],
-  weight: ["300", "500", "600", "700"],
+  weight: "300 700",
   display: "swap",
+  adjustFontFallback: "Times New Roman",
 });
 
-export const inter = Inter({
+export const inter = localFont({
+  src: "../fonts/inter.woff2",
   variable: "--font-inter",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600", "700"],
+  weight: "300 700",
   display: "swap",
 });
 
 /** Body face for the user's template design system. */
-export const manrope = Manrope({
+export const manrope = localFont({
+  src: "../fonts/manrope.woff2",
   variable: "--font-manrope",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+  weight: "400 700",
   display: "swap",
 });
 
 /** Display face — huge light uppercase headlines (user's template). */
-export const grotesk = Space_Grotesk({
+export const grotesk = localFont({
+  src: "../fonts/space-grotesk.woff2",
   variable: "--font-grotesk",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: "300 600",
   display: "swap",
 });

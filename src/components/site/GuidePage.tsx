@@ -19,6 +19,8 @@ export type GuidePageData = {
   bullets: string[];
   publishedISO: string;
   publishedLabel: string;
+  /** Set only when the page content genuinely changed (real dateModified). */
+  modifiedISO?: string;
   sections: GuideSection[];
   faqs: GuideFAQ[];
   faqHeading: string;
@@ -52,7 +54,7 @@ export default function GuidePage({ data }: { data: GuidePageData }) {
     "@type": "Article",
     headline: data.h1Text,
     datePublished: data.publishedISO,
-    dateModified: data.publishedISO,
+    dateModified: data.modifiedISO ?? data.publishedISO,
     url,
     author: { "@type": "Organization", name: company.name, url: BASE },
     publisher: { "@type": "Organization", name: company.name, url: BASE },

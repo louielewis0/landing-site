@@ -110,7 +110,6 @@ export default function PipelineDashboard() {
   // Stats
   const total = requests.length;
   const completed = requests.filter((r) => r.status === "completed").length;
-  const fiveStars = requests.filter((r) => r.rating === 5).length;
   const feedbackCount = requests.filter((r) => r.status === "feedback").length;
   const responseRate = total > 0 ? Math.round(((completed + feedbackCount) / total) * 100) : 0;
 
@@ -147,7 +146,7 @@ export default function PipelineDashboard() {
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
           {[
             { label: "Total Clients", value: total, Icon: Users, color: "text-white" },
-            { label: "5-Star Reviews", value: fiveStars, Icon: Star, color: "text-orange-400" },
+            { label: "Went to Google", value: completed, Icon: Star, color: "text-orange-400" },
             { label: "Response Rate", value: `${responseRate}%`, Icon: TrendingUp, color: "text-emerald-400" },
             { label: "Private Feedback", value: feedbackCount, Icon: MessageSquare, color: "text-blue-400" },
           ].map((s) => (
@@ -354,7 +353,7 @@ function StatusBadge({ status }: { status: string }) {
         styles[status] ?? styles.pending
       }`}
     >
-      {status === "completed" ? "5★ Posted" : status.charAt(0).toUpperCase() + status.slice(1)}
+      {status === "completed" ? "Clicked to Google" : status.charAt(0).toUpperCase() + status.slice(1)}
     </span>
   );
 }

@@ -3,18 +3,9 @@
 import { useEffect, useState } from "react";
 import { useParams } from "next/navigation";
 import { supabase } from "@/lib/supabase";
-import { generateReviewOptions } from "@/lib/review-generator";
 import { company } from "@/lib/config";
 import { fraunces, inter, manrope, grotesk } from "@/lib/site-fonts";
-import {
-  Star,
-  Copy,
-  Check,
-  ExternalLink,
-  Phone,
-  MessageSquare,
-  RefreshCw,
-} from "lucide-react";
+import { Star, Check, ExternalLink, Phone, MessageSquare } from "lucide-react";
 import Image from "next/image";
 
 const GOOGLE_REVIEW_URL = "https://g.page/r/CedXUjtrh5QfEBM/review";
@@ -35,12 +26,10 @@ export default function ClientReviewPage() {
   const [req, setReq] = useState<ReviewRequest | null>(null);
   const [loading, setLoading] = useState(true);
   const [notFound, setNotFound] = useState(false);
-  const [step, setStep] = useState<"rate" | "five-star" | "feedback" | "done">("rate");
-  const [hoveredStar, setHoveredStar] = useState(0);
-  const [selectedRating, setSelectedRating] = useState(0);
-  const [reviews, setReviews] = useState<string[]>([]);
-  const [selectedReview, setSelectedReview] = useState(0);
-  const [copied, setCopied] = useState(false);
+  // No rating screen and no pre-written reviews: every customer gets the same
+  // Google review link (Google prohibits "review gating"), with optional
+  // private feedback alongside it.
+  const [step, setStep] = useState<"ask" | "feedback" | "done">("ask");
   const [feedback, setFeedback] = useState("");
   const [submitting, setSubmitting] = useState(false);
 
@@ -56,52 +45,16 @@ export default function ClientReviewPage() {
         setNotFound(true);
       } else {
         setReq(data);
-        if (data.status === "completed" || data.status === "feedback") {
-          setStep("done");
-        }
       }
       setLoading(false);
     }
     load();
   }, [id]);
 
-  async function handleRating(rating: number) {
+  function markGoogleClicked() {
     if (!req) return;
-    setSelectedRating(rating);
-
-    await supabase
-      .from("review_requests")
-      .update({ rating, status: rating === 5 ? "completed" : "feedback" })
-      .eq("id", req.id);
-
-    if (rating === 5) {
-      const options = generateReviewOptions({
-        name: req.name,
-        serviceType: req.service_type,
-        serviceArea: req.service_area,
-      });
-      setReviews(options);
-      setStep("five-star");
-    } else {
-      setStep("feedback");
-    }
-  }
-
-  function regenerate() {
-    if (!req) return;
-    const options = generateReviewOptions({
-      name: req.name,
-      serviceType: req.service_type,
-      serviceArea: req.service_area,
-    });
-    setReviews(options);
-    setSelectedReview(0);
-  }
-
-  async function copyReview() {
-    await navigator.clipboard.writeText(reviews[selectedReview]);
-    setCopied(true);
-    setTimeout(() => setCopied(false), 2000);
+    // Fire-and-forget: never hold up the customer on the way to Google.
+    void supabase.from("review_requests").update({ status: "completed" }).eq("id", req.id);
   }
 
   async function submitFeedback() {
@@ -163,176 +116,72 @@ export default function ClientReviewPage() {
             </div>
           </div>
 
-          {/* Step: Rate */}
-          {step === "rate" && (
+          {/* Step: Ask (same for every customer) */}
+          {step === "ask" && (
             <div className="text-center" style={{ color: "var(--s-ink)" }}>
+              <div className="flex justify-center gap-1 mb-5" aria-hidden>
+                {[1, 2, 3, 4, 5].map((i) => (
+                  <Star key={i} className="w-7 h-7" style={{ color: "var(--s-gold)" }} fill="currentColor" strokeWidth={0} />
+                ))}
+              </div>
               <h1 style={{ fontSize: "clamp(30px, 5vw, 40px)", lineHeight: 1.15, marginBottom: 12 }}>
                 Hi {req?.name?.split(" ")[0]},
               </h1>
-              <p style={{ fontSize: 17, color: "var(--s-muted)", marginBottom: 40, lineHeight: 1.6 }}>
-                How was your experience with {company.name}?
+              <p style={{ fontSize: 17, color: "var(--s-muted)", marginBottom: 28, lineHeight: 1.6 }}>
+                Thank you for working with {company.name}. Would you share your honest experience on Google? It takes about a
+                minute and helps other families find us.
               </p>
 
-              <div className="flex justify-center gap-3 mb-8">
-                {[1, 2, 3, 4, 5].map((star) => (
-                  <button
-                    key={star}
-                    onMouseEnter={() => setHoveredStar(star)}
-                    onMouseLeave={() => setHoveredStar(0)}
-                    onClick={() => handleRating(star)}
-                    aria-label={`${star} star${star === 1 ? "" : "s"}`}
-                    className="transition-transform hover:scale-110 active:scale-95"
-                  >
-                    <Star
-                      className="w-14 h-14 sm:w-16 sm:h-16 transition-colors"
-                      style={{
-                        color:
-                          star <= (hoveredStar || selectedRating)
-                            ? "var(--s-gold)"
-                            : "rgba(25,26,28,0.15)",
-                      }}
-                      fill={star <= (hoveredStar || selectedRating) ? "currentColor" : "none"}
-                      strokeWidth={1.5}
-                    />
-                  </button>
-                ))}
-              </div>
-
-              <p style={{ fontSize: 13, color: "var(--s-muted)" }}>
-                Tap a star to rate your experience
-              </p>
-            </div>
-          )}
-
-          {/* Step: 5-star → AI review + Google link */}
-          {step === "five-star" && (
-            <div style={{ color: "var(--s-ink)" }}>
-              <div className="text-center mb-8">
-                <div className="flex justify-center gap-1 mb-4">
-                  {[1, 2, 3, 4, 5].map((i) => (
-                    <Star key={i} className="w-8 h-8" style={{ color: "var(--s-gold)" }} fill="currentColor" strokeWidth={0} />
-                  ))}
-                </div>
-                <h1 style={{ fontSize: "clamp(24px, 4vw, 32px)", marginBottom: 8 }}>
-                  Thank you!
-                </h1>
-                <p style={{ color: "var(--s-muted)" }}>
-                  We wrote a review you can use — edit it or paste it as-is.
-                </p>
-              </div>
-
-              {/* Review options */}
-              <div className="space-y-3 mb-6">
-                {reviews.map((r, i) => (
-                  <button
-                    key={i}
-                    onClick={() => setSelectedReview(i)}
-                    className="w-full text-left p-5 rounded-2xl transition-all"
-                    style={{
-                      background: "#fff",
-                      border:
-                        selectedReview === i
-                          ? "1px solid rgba(228,80,30,0.55)"
-                          : "1px solid var(--line)",
-                      boxShadow:
-                        selectedReview === i
-                          ? "0 12px 34px -14px rgba(228,80,30,0.35)"
-                          : "0 6px 20px -14px rgba(25,26,28,0.12)",
-                    }}
-                  >
-                    <div className="flex items-start gap-3">
-                      <div
-                        className="w-5 h-5 rounded-full flex-shrink-0 mt-0.5 flex items-center justify-center transition-colors"
-                        style={{
-                          border:
-                            selectedReview === i
-                              ? "2px solid var(--s-gold)"
-                              : "2px solid rgba(25,26,28,0.3)",
-                          background: selectedReview === i ? "var(--s-gold)" : "transparent",
-                        }}
-                      >
-                        {selectedReview === i && (
-                          <Check className="w-3 h-3 text-white" strokeWidth={3} />
-                        )}
-                      </div>
-                      <p style={{ fontSize: 15, lineHeight: 1.65, color: "var(--s-ink)" }}>{r}</p>
-                    </div>
-                  </button>
-                ))}
-              </div>
-
-              {/* Regenerate */}
-              <button
-                onClick={regenerate}
-                className="flex items-center gap-2 mx-auto mb-8 transition-colors"
-                style={{ fontSize: 13, color: "var(--s-muted)" }}
+              <a
+                href={GOOGLE_REVIEW_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={markGoogleClicked}
+                className="w-full flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-semibold text-base transition-all hover:scale-[1.01] active:scale-[0.99]"
+                style={{ background: "var(--s-gold)", color: "#fff", boxShadow: "0 12px 40px -12px rgba(228,80,30,0.55)" }}
               >
-                <RefreshCw className="w-3.5 h-3.5" />
-                Generate new options
-              </button>
+                <MessageSquare className="w-5 h-5" />
+                Leave a Google review
+                <ExternalLink className="w-4 h-4" />
+              </a>
 
-              {/* Actions */}
-              <div className="space-y-3">
-                <button
-                  onClick={copyReview}
-                  className="w-full flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-semibold text-base transition-all"
-                  style={
-                    copied
-                      ? { background: "#2f9e63", color: "#fff" }
-                      : { background: "var(--navy)", color: "#fff" }
-                  }
-                >
-                  {copied ? (
-                    <>
-                      <Check className="w-5 h-5" />
-                      Copied to clipboard!
-                    </>
-                  ) : (
-                    <>
-                      <Copy className="w-5 h-5" />
-                      Copy Review Text
-                    </>
-                  )}
-                </button>
-
-                <a
-                  href={GOOGLE_REVIEW_URL}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-full flex items-center justify-center gap-2 px-6 py-4 rounded-xl font-semibold text-base transition-all hover:scale-[1.01] active:scale-[0.99]"
-                  style={{
-                    background: "var(--s-gold)",
-                    color: "#fff",
-                    boxShadow: "0 12px 40px -12px rgba(228,80,30,0.55)",
-                  }}
-                >
-                  <MessageSquare className="w-5 h-5" />
-                  Paste on Google
-                  <ExternalLink className="w-4 h-4" />
-                </a>
+              <div
+                className="text-left mt-8 p-5 rounded-2xl"
+                style={{ background: "#fff", border: "1px solid var(--line)", fontSize: 14.5, lineHeight: 1.7, color: "var(--s-ink)" }}
+              >
+                <div style={{ fontWeight: 600, marginBottom: 6 }}>In your own words, it helps to mention:</div>
+                <ul style={{ paddingLeft: 18, margin: 0, color: "var(--s-muted)" }}>
+                  <li>The city you bought or sold in{req?.service_area ? ` (${req?.service_area})` : ""}</li>
+                  <li>Who you worked with</li>
+                  <li>What went well, or what could have gone better</li>
+                </ul>
               </div>
 
-              <p className="text-center mt-6" style={{ fontSize: 12, color: "var(--s-muted)" }}>
-                Step 1: Copy the review. Step 2: Click "Paste on Google" → paste it in.
-              </p>
+              <button
+                onClick={() => setStep("feedback")}
+                className="mt-6 underline underline-offset-4"
+                style={{ fontSize: 14, color: "var(--s-muted)" }}
+              >
+                Rather share something privately with our team?
+              </button>
             </div>
           )}
 
-          {/* Step: 1-4 stars → private feedback */}
+          {/* Optional private feedback (offered to everyone, never instead of Google) */}
           {step === "feedback" && (
             <div className="text-center" style={{ color: "var(--s-ink)" }}>
               <h1 style={{ fontSize: "clamp(24px, 4vw, 32px)", marginBottom: 12 }}>
-                We appreciate your honesty.
+                Tell us directly.
               </h1>
               <p style={{ color: "var(--s-muted)", marginBottom: 32 }}>
-                We'd love to know how we can improve. This goes directly to our
-                team — it won't be posted publicly.
+                This goes straight to our team and isn&rsquo;t posted anywhere. You&rsquo;re still welcome to leave a
+                public Google review too.
               </p>
 
               <textarea
                 value={feedback}
                 onChange={(e) => setFeedback(e.target.value)}
-                placeholder="What could we have done better?"
+                placeholder="What would you like us to know?"
                 aria-label="Your feedback"
                 rows={4}
                 className="w-full px-5 py-4 rounded-xl resize-none transition-all focus:ring-2 focus:ring-[#C8A24C] focus:outline-none"
@@ -353,8 +202,18 @@ export default function ClientReviewPage() {
               </button>
 
               <p className="mt-4" style={{ fontSize: 12, color: "var(--s-muted)" }}>
-                100% private. A team member will follow up personally.
+                Private. A team member will follow up personally.
               </p>
+              <a
+                href={GOOGLE_REVIEW_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                onClick={markGoogleClicked}
+                className="inline-flex items-center gap-2 mt-6 underline underline-offset-4"
+                style={{ fontSize: 14, color: "var(--s-muted)" }}
+              >
+                Leave a public Google review instead <ExternalLink className="w-3.5 h-3.5" />
+              </a>
             </div>
           )}
 

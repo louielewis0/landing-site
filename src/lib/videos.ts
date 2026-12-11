@@ -21,6 +21,24 @@ export type SiteVideo = {
 
 export const videos: SiteVideo[] = [
   {
+    "slug": "heirs-disagree-selling-inherited-house-michigan",
+    "youtubeId": "fIPhFWUxlgo",
+    "title": "Do All Heirs Have to Agree to Sell a House in Michigan? The New 2025 Law Explained",
+    "description": "Do all heirs have to agree to sell an inherited house in Michigan? Since April 2, 2025, Michigan's Uniform Partition of Heirs Property Act sets the process: a court appraisal, a 45-day right for the heirs who want to keep the home to buy out the one who wants to sell, and an open-market sale through a licensed broker if no one does.",
+    "uploadDate": "2026-12-11",
+    "durationISO": "PT24S",
+    "hostPage": "/heirs-disagree-selling-inherited-house-michigan",
+    "transcript": [
+      "Your sibling wants to sell Mom's house. You don't. Michigan changed the rules in 2025.",
+      "New law: Michigan's Uniform Partition of Heirs Property Act (2024 Public Act 215), in effect since April 2, 2025.",
+      "Step one: a court-ordered appraisal sets the price, unless every heir agrees on a value first.",
+      "Step two: 45 days for the heirs who want to keep it to buy out the one who wants to sell. [MCL 600.3407]",
+      "Step three: no buyout? It's listed with a broker. Open market, not a courthouse auction. [MCL 600.3410]",
+      "The court clock: 145+ days minimum after the appraisal is filed. Settling it as a family is faster.",
+      "So who gets Mom's house? Run the numbers before the fight. Free heir buyout calculator at marketcenterrealty.com."
+    ]
+  },
+  {
     "slug": "buyers-or-sellers-market-metro-detroit",
     "youtubeId": "pf6AxCXR1No",
     "title": "Is Metro Detroit a Buyer's or Seller's Market? It Depends on Price (Dec 2026 MLS Data)",

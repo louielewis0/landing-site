@@ -37,6 +37,14 @@ export default function Page() {
         </>
       }
       bullets={["Plain-English walk through the 2025 law", "Heir buyout calculator", "Free, no email required"]}
+      video={{
+        youtubeId: "fIPhFWUxlgo",
+        title: "Do All Heirs Have to Agree to Sell a House in Michigan? The New 2025 Law Explained",
+        description:
+          "Do all heirs have to agree to sell an inherited house in Michigan? Since April 2, 2025, Michigan's Uniform Partition of Heirs Property Act sets the process: a court appraisal, a 45-day right for the heirs who want to keep the home to buy out the one who wants to sell, and an open-market sale through a licensed broker if no one does.",
+        uploadDate: "2026-12-11",
+        durationISO: "PT24S",
+      }}
       appDescription="A free calculator for Michigan heirs that compares a court buyout price under the Uniform Partition of Heirs Property Act with each heir's net share of an open-market sale."
       sections={[
         {
