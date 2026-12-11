@@ -130,6 +130,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/detroit-duplex-multifamily-market", label: "Detroit duplex prices & rents by ZIP" },
     { href: "/real-estate-investment-sterling-heights", label: "Real estate investment in Sterling Heights" },
     { href: "/real-estate-investment-warren", label: "Real estate investment in Warren" },
     { href: "/keep-or-sell-rental-property-calculator", label: "Keep or sell rental property calculator" },

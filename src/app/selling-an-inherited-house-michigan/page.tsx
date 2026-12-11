@@ -68,6 +68,14 @@ const data: GuidePageData = {
             simplified procedures for smaller estates. The court appoints a <strong>personal representative</strong>{" "}
             (executor) who is then authorized to sell the home on the estate&rsquo;s behalf.
           </p>
+          <p style={{ marginTop: 12 }}>
+            Siblings can&rsquo;t agree? Since April 2025 Michigan has a specific process for that, including a buyout right
+            for the heirs who want to keep the house. See{" "}
+            <a href="/heirs-disagree-selling-inherited-house-michigan" style={{ color: "var(--s-gold-ink)", fontWeight: 600 }}>
+              what happens when heirs disagree about selling
+            </a>
+            .
+          </p>
         </>
       ),
     },
@@ -147,6 +155,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Inherited-house questions, answered",
   related: [
+    { href: "/heirs-disagree-selling-inherited-house-michigan", label: "When heirs disagree about selling" },
     { href: "/selling-a-house-during-divorce-michigan", label: "Selling a house during a divorce in Michigan" },
     { href: "/home-sale-proceeds-calculator", label: "Net proceeds calculator (sellers)" },
     { href: "/sell-rental-property-michigan", label: "Selling a rental property in Michigan" },

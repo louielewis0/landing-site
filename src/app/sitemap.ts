@@ -192,6 +192,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${base}/who-pays-realtor-commission-michigan`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/selling-a-house-during-divorce-michigan`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/sell-rental-property-michigan`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
+    { url: `${base}/detroit-duplex-multifamily-market`, lastModified: now, changeFrequency: "monthly", priority: 0.9 },
+    { url: `${base}/heirs-disagree-selling-inherited-house-michigan`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/selling-an-inherited-house-michigan`, lastModified: now, changeFrequency: "monthly", priority: 0.85 },
     { url: `${base}/luxury-homes-franklin-bingham-farms`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },
     { url: `${base}/locations`, lastModified: now, changeFrequency: "monthly", priority: 0.8 },

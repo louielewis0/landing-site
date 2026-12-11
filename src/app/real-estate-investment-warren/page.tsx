@@ -599,6 +599,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/detroit-duplex-multifamily-market", label: "Detroit duplex prices & rents by ZIP" },
     { href: "/real-estate-investment-sterling-heights", label: "Real estate investment in Sterling Heights" },
     { href: "/best-metro-detroit-suburbs-to-invest", label: "Best Metro Detroit suburbs to invest in" },
     { href: "/rental-property-roi-calculator", label: "Rental property ROI calculator" },

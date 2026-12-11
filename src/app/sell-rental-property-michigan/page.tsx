@@ -499,6 +499,7 @@ const data: GuidePageData = {
     },
   ],
   related: [
+    { href: "/detroit-duplex-multifamily-market", label: "Detroit duplex prices & rents by ZIP" },
     { href: "/keep-or-sell-rental-property-calculator", label: "Keep or sell rental property calculator" },
     { href: "/sell-or-rent-calculator", label: "Sell or rent calculator" },
     { href: "/1031-exchange-michigan", label: "1031 exchange in Michigan" },

@@ -163,6 +163,7 @@ const data: GuidePageData = {
   ],
   faqHeading: "Divorce home-sale questions, answered",
   related: [
+    { href: "/heirs-disagree-selling-inherited-house-michigan", label: "When heirs disagree about selling" },
     { href: "/home-sale-proceeds-calculator", label: "Net proceeds calculator (sellers)" },
     { href: "/selling-an-inherited-house-michigan", label: "Selling an inherited house in Michigan" },
     { href: "/sell-your-home-metro-detroit", label: "Sell your home for more" },
